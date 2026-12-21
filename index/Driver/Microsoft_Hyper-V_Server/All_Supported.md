@@ -5,8 +5,16 @@
 
 | Description | Product Version | Platform | Platform Version | Release Date | Actions |
 | --- | --- | --- | --- | --- | :---: |
+| Complete vGPU 21.1 DDA GPU driver package for Microsoft platforms | 21.1 | Microsoft Hyper-V Server | All Supported | 2026-11-24 | [View Details](/details/a617f7_Complete_vGPU_21.1_DDA_GPU_driver_package_for_Microsoft_platforms.md) |
+| Complete vGPU 21.0 DDA GPU driver package for Microsoft platforms | 21.0 | Microsoft Hyper-V Server | All Supported | 2026-11-05 | [View Details](/details/9989e2_Complete_vGPU_21.0_DDA_GPU_driver_package_for_Microsoft_platforms.md) |
+| Complete vGPU 20.4 DDA GPU driver package for Microsoft platforms | 20.4 | Microsoft Hyper-V Server | All Supported | 2026-11-23 | [View Details](/details/1f4be5_Complete_vGPU_20.4_DDA_GPU_driver_package_for_Microsoft_platforms.md) |
+| Complete vGPU 20.3 DDA GPU driver package for Microsoft platforms | 20.3 | Microsoft Hyper-V Server | All Supported | 2026-10-29 | [View Details](/details/77e1ed_Complete_vGPU_20.3_DDA_GPU_driver_package_for_Microsoft_platforms.md) |
+| Complete vGPU 20.2 DDA GPU driver package for Microsoft platforms | 20.2 | Microsoft Hyper-V Server | All Supported | 2026-08-03 | [View Details](/details/2285ff_Complete_vGPU_20.2_DDA_GPU_driver_package_for_Microsoft_platforms.md) |
 | Complete vGPU 20.1 DDA GPU driver package for Microsoft platforms | 20.1 | Microsoft Hyper-V Server | All Supported | 2026-04-28 | [View Details](/details/0c3998_Complete_vGPU_20.1_DDA_GPU_driver_package_for_Microsoft_platforms.md) |
 | Complete vGPU 20.0 DDA GPU driver package for Microsoft platforms | 20.0 | Microsoft Hyper-V Server | All Supported | 2026-03-24 | [View Details](/details/406642_Complete_vGPU_20.0_DDA_GPU_driver_package_for_Microsoft_platforms.md) |
+| Complete vGPU 19.8 DDA GPU driver package for Microsoft platforms | 19.8 | Microsoft Hyper-V Server | All Supported | 2026-11-23 | [View Details](/details/46fb11_Complete_vGPU_19.8_DDA_GPU_driver_package_for_Microsoft_platforms.md) |
+| Complete vGPU 19.7 DDA GPU driver package for Microsoft platforms | 19.7 | Microsoft Hyper-V Server | All Supported | 2026-10-29 | [View Details](/details/c1314c_Complete_vGPU_19.7_DDA_GPU_driver_package_for_Microsoft_platforms.md) |
+| Complete vGPU 19.6 DDA GPU driver package for Microsoft platforms | 19.6 | Microsoft Hyper-V Server | All Supported | 2026-08-03 | [View Details](/details/605ab2_Complete_vGPU_19.6_DDA_GPU_driver_package_for_Microsoft_platforms.md) |
 | Complete vGPU 19.5 DDA GPU driver package for Microsoft platforms | 19.5 | Microsoft Hyper-V Server | All Supported | 2026-04-28 | [View Details](/details/925d0a_Complete_vGPU_19.5_DDA_GPU_driver_package_for_Microsoft_platforms.md) |
 | Complete vGPU 19.4 DDA GPU driver package for Microsoft platforms | 19.4 | Microsoft Hyper-V Server | All Supported | 2026-01-13 | [View Details](/details/d98fcd_Complete_vGPU_19.4_DDA_GPU_driver_package_for_Microsoft_platforms.md) |
 | Complete vGPU 19.3 DDA GPU driver package for Microsoft platforms | 19.3 | Microsoft Hyper-V Server | All Supported | 2025-11-05 | [View Details](/details/5e0475_Complete_vGPU_19.3_DDA_GPU_driver_package_for_Microsoft_platforms.md) |

@@ -5,4 +5,4 @@
 
 | Platformversion | Last Updated |  Count | | 
 |---|:-------:|:-------:|:----:| 
-| All Supported | 2026-04-28|   59 |  [Browse](/index/Driver/Ubuntu_KVM/All_Supported.md) |
+| All Supported | 2026-11-24|   67 |  [Browse](/index/Driver/Ubuntu_KVM/All_Supported.md) |

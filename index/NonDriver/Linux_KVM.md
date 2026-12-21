@@ -6,6 +6,7 @@
 | Description | Product Version | Platform | Platform Version | Release Date | Actions |
 | --- | --- | --- | --- | --- | :---: |
 | NVIDIA vGPU for Linux KVM 8.2 | 11.0 | Linux KVM | 8.2 | 2020-07-08 | [View Details](/details/e0668a_NVIDIA_vGPU_for_Linux_KVM_8.2.md) |
+| NLS License Server (DLS) 4.0.0 for Linux KVM |  | Linux KVM |  | 2026-10-12 | [View Details](/details/9a070f_NLS_License_Server_(DLS)_4.0.0_for_Linux_KVM.md) |
 | NLS License Server (DLS) 3.6.1 for Linux KVM |  | Linux KVM |  | 2026-04-29 | [View Details](/details/d52a74_NLS_License_Server_(DLS)_3.6.1_for_Linux_KVM.md) |
 | NLS License Server (DLS) 3.6.0 for Linux KVM |  | Linux KVM |  | 2026-01-23 | [View Details](/details/ee6f12_NLS_License_Server_(DLS)_3.6.0_for_Linux_KVM.md) |
 | NLS License Server (DLS) 3.5.1 for Linux KVM |  | Linux KVM |  | 2025-08-22 | [View Details](/details/f62608_NLS_License_Server_(DLS)_3.5.1_for_Linux_KVM.md) |
@@ -23,6 +24,7 @@
 | NLS License Server (DLS) 3.1.4 for Linux KVM |  | Linux KVM |  | 2024-10-16 | [View Details](/details/e625fb_NLS_License_Server_(DLS)_3.1.4_for_Linux_KVM.md) |
 | NLS License Server (DLS) 3.1.3 for Linux KVM |  | Linux KVM |  | 2024-06-27 | [View Details](/details/64cf18_NLS_License_Server_(DLS)_3.1.3_for_Linux_KVM.md) |
 | NLS License Server Patch (3.1.2) for Linux KVM |  | Linux KVM |  | 2024-03-06 | [View Details](/details/a49db7_NLS_License_Server_Patch_(3.1.2)_for_Linux_KVM.md) |
+| NLS License Server (DLS) 3.1.10 for  Linux KVM |  | Linux KVM |  | 2026-10-12 | [View Details](/details/36c8e5_NLS_License_Server_(DLS)_3.1.10_for__Linux_KVM.md) |
 | NLS License Server Security Patch (DLS) 3.1.1 for Linux KVM |  | Linux KVM |  | 2023-10-18 | [View Details](/details/02822d_NLS_License_Server_Security_Patch_(DLS)_3.1.1_for_Linux_KVM.md) |
 | NLS License Server (DLS) 3.1 for Linux KVM |  | Linux KVM |  | 2023-06-21 | [View Details](/details/381984_NLS_License_Server_(DLS)_3.1_for_Linux_KVM.md) |
 | NLS License Server (DLS) 2.1 for Linux KVM |  | Linux KVM |  | 2023-01-04 | [View Details](/details/712e7d_NLS_License_Server_(DLS)_2.1_for_Linux_KVM.md) |

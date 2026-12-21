@@ -5,8 +5,16 @@
 
 | Description | Product Version | Platform | Platform Version | Release Date | Actions |
 | --- | --- | --- | --- | --- | :---: |
+| Complete vGPU 21.1 package for Ubuntu KVM including supported guest drivers | 21.1 | Ubuntu KVM | All Supported | 2026-11-24 | [View Details](/details/e3efb6_Complete_vGPU_21.1_package_for_Ubuntu_KVM_including_supported_guest_drivers.md) |
+| Complete vGPU 21.0 package for Ubuntu KVM including supported guest drivers | 21.0 | Ubuntu KVM | All Supported | 2026-11-05 | [View Details](/details/dcbeb9_Complete_vGPU_21.0_package_for_Ubuntu_KVM_including_supported_guest_drivers.md) |
+| Complete vGPU 20.4 package for Ubuntu KVM including supported guest drivers | 20.4 | Ubuntu KVM | All Supported | 2026-11-23 | [View Details](/details/c09281_Complete_vGPU_20.4_package_for_Ubuntu_KVM_including_supported_guest_drivers.md) |
+| Complete vGPU 20.3 package for Ubuntu KVM including supported guest drivers | 20.3 | Ubuntu KVM | All Supported | 2026-10-29 | [View Details](/details/0fe96f_Complete_vGPU_20.3_package_for_Ubuntu_KVM_including_supported_guest_drivers.md) |
+| Complete vGPU 20.2 package for Ubuntu KVM including supported guest drivers | 20.2 | Ubuntu KVM | All Supported | 2026-08-03 | [View Details](/details/4ee26a_Complete_vGPU_20.2_package_for_Ubuntu_KVM_including_supported_guest_drivers.md) |
 | Complete vGPU 20.1 package for Ubuntu KVM including supported guest drivers | 20.1 | Ubuntu KVM | All Supported | 2026-04-28 | [View Details](/details/9da3a6_Complete_vGPU_20.1_package_for_Ubuntu_KVM_including_supported_guest_drivers.md) |
 | Complete vGPU 20.0 package for Ubuntu KVM including supported guest drivers | 20.0 | Ubuntu KVM | All Supported | 2026-03-24 | [View Details](/details/5771c8_Complete_vGPU_20.0_package_for_Ubuntu_KVM_including_supported_guest_drivers.md) |
+| Complete vGPU 19.8 package for Ubuntu KVM including supported guest drivers | 19.8 | Ubuntu KVM | All Supported | 2026-11-23 | [View Details](/details/51e20e_Complete_vGPU_19.8_package_for_Ubuntu_KVM_including_supported_guest_drivers.md) |
+| Complete vGPU 19.7 package for Ubuntu KVM including supported guest drivers | 19.7 | Ubuntu KVM | All Supported | 2026-10-29 | [View Details](/details/4a2777_Complete_vGPU_19.7_package_for_Ubuntu_KVM_including_supported_guest_drivers.md) |
+| Complete vGPU 19.6 package for Ubuntu KVM including supported guest drivers | 19.6 | Ubuntu KVM | All Supported | 2026-08-03 | [View Details](/details/e3de24_Complete_vGPU_19.6_package_for_Ubuntu_KVM_including_supported_guest_drivers.md) |
 | Complete vGPU 19.5 package for Ubuntu KVM including supported guest drivers | 19.5 | Ubuntu KVM | All Supported | 2026-04-28 | [View Details](/details/ff20c2_Complete_vGPU_19.5_package_for_Ubuntu_KVM_including_supported_guest_drivers.md) |
 | Complete vGPU 19.4 package for Ubuntu KVM including supported guest drivers | 19.4 | Ubuntu KVM | All Supported | 2026-01-13 | [View Details](/details/551d3b_Complete_vGPU_19.4_package_for_Ubuntu_KVM_including_supported_guest_drivers.md) |
 | Complete vGPU 19.3 package for Ubuntu KVM including supported guest drivers | 19.3 | Ubuntu KVM | All Supported | 2025-11-05 | [View Details](/details/f89e82_Complete_vGPU_19.3_package_for_Ubuntu_KVM_including_supported_guest_drivers.md) |

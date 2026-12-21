@@ -5,8 +5,8 @@
 
 | Platformversion | Last Updated |  Count | | 
 |---|:-------:|:-------:|:----:| 
-| 9.0 | 2026-04-28|   12 |  [Browse](/index/Driver/VMware_vSphere/9.0.md) |
-| 8.0 | 2026-04-28|   40 |  [Browse](/index/Driver/VMware_vSphere/8.0.md) |
+| 9.0 | 2026-11-24|   20 |  [Browse](/index/Driver/VMware_vSphere/9.0.md) |
+| 8.0 | 2026-11-24|   48 |  [Browse](/index/Driver/VMware_vSphere/8.0.md) |
 | 8 | 2026-01-13|   2 |  [Browse](/index/Driver/VMware_vSphere/8.md) |
 | 7.0 | 2025-04-17|   63 |  [Browse](/index/Driver/VMware_vSphere/7.0.md) |
 | 6.7 | 2022-08-02|   52 |  [Browse](/index/Driver/VMware_vSphere/6.7.md) |

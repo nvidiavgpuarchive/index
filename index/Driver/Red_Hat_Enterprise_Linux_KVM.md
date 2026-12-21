@@ -5,17 +5,19 @@
 
 | Platformversion | Last Updated |  Count | | 
 |---|:-------:|:-------:|:----:| 
-| 10.1 | 2026-04-28|   5 |  [Browse](/index/Driver/Red_Hat_Enterprise_Linux_KVM/10.1.md) |
-| 10.0 | 2026-04-28|   12 |  [Browse](/index/Driver/Red_Hat_Enterprise_Linux_KVM/10.0.md) |
+| 10.2 | 2026-11-24|   8 |  [Browse](/index/Driver/Red_Hat_Enterprise_Linux_KVM/10.2.md) |
+| 10.1 | 2026-08-03|   7 |  [Browse](/index/Driver/Red_Hat_Enterprise_Linux_KVM/10.1.md) |
+| 10.0 | 2026-11-24|   20 |  [Browse](/index/Driver/Red_Hat_Enterprise_Linux_KVM/10.0.md) |
+| 9.8 | 2026-11-24|   8 |  [Browse](/index/Driver/Red_Hat_Enterprise_Linux_KVM/9.8.md) |
 | 9.7 | 2026-04-28|   7 |  [Browse](/index/Driver/Red_Hat_Enterprise_Linux_KVM/9.7.md) |
-| 9.6 | 2026-04-28|   16 |  [Browse](/index/Driver/Red_Hat_Enterprise_Linux_KVM/9.6.md) |
+| 9.6 | 2026-11-24|   24 |  [Browse](/index/Driver/Red_Hat_Enterprise_Linux_KVM/9.6.md) |
 | 9.5 | 2025-05-27|   7 |  [Browse](/index/Driver/Red_Hat_Enterprise_Linux_KVM/9.5.md) |
-| 9.4 | 2026-04-28|   29 |  [Browse](/index/Driver/Red_Hat_Enterprise_Linux_KVM/9.4.md) |
+| 9.4 | 2026-08-03|   31 |  [Browse](/index/Driver/Red_Hat_Enterprise_Linux_KVM/9.4.md) |
 | 9.3 | 2024-03-26|   4 |  [Browse](/index/Driver/Red_Hat_Enterprise_Linux_KVM/9.3.md) |
 | 9.2 | 2025-05-27|   23 |  [Browse](/index/Driver/Red_Hat_Enterprise_Linux_KVM/9.2.md) |
 | 9.1 | 2023-03-30|   3 |  [Browse](/index/Driver/Red_Hat_Enterprise_Linux_KVM/9.1.md) |
 | 9.0 | 2024-03-26|   17 |  [Browse](/index/Driver/Red_Hat_Enterprise_Linux_KVM/9.0.md) |
-| 8.10 | 2026-04-28|   29 |  [Browse](/index/Driver/Red_Hat_Enterprise_Linux_KVM/8.10.md) |
+| 8.10 | 2026-11-24|   37 |  [Browse](/index/Driver/Red_Hat_Enterprise_Linux_KVM/8.10.md) |
 | 8.9 | 2024-03-26|   6 |  [Browse](/index/Driver/Red_Hat_Enterprise_Linux_KVM/8.9.md) |
 | 8.8 | 2025-06-17|   30 |  [Browse](/index/Driver/Red_Hat_Enterprise_Linux_KVM/8.8.md) |
 | 8.7 | 2023-03-30|   11 |  [Browse](/index/Driver/Red_Hat_Enterprise_Linux_KVM/8.7.md) |

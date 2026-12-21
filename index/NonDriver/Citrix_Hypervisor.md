@@ -5,6 +5,7 @@
 
 | Description | Platform | Release Date | Actions |
 | --- | --- | --- | :---: |
+| NLS License Server (DLS) 4.0.0 for Citrix Hypervisor | Citrix Hypervisor | 2026-10-12 | [View Details](/details/71f3ed_NLS_License_Server_(DLS)_4.0.0_for_Citrix_Hypervisor.md) |
 | NLS License Server (DLS) 3.6.1 for Citrix Hypervisor | Citrix Hypervisor | 2026-04-29 | [View Details](/details/9b83ab_NLS_License_Server_(DLS)_3.6.1_for_Citrix_Hypervisor.md) |
 | NLS License Server (DLS) 3.6.0 for Citrix Hypervisor | Citrix Hypervisor | 2026-01-23 | [View Details](/details/b12f81_NLS_License_Server_(DLS)_3.6.0_for_Citrix_Hypervisor.md) |
 | NLS License Server (DLS) 3.5.1 for Citrix Hypervisor | Citrix Hypervisor | 2025-08-22 | [View Details](/details/6b3a7f_NLS_License_Server_(DLS)_3.5.1_for_Citrix_Hypervisor.md) |
@@ -22,6 +23,7 @@
 | NLS License Server (DLS) 3.1.4 for Citrix Hypervisor | Citrix Hypervisor | 2024-10-16 | [View Details](/details/58468c_NLS_License_Server_(DLS)_3.1.4_for_Citrix_Hypervisor.md) |
 | NLS License Server (DLS) 3.1.3 for Citrix Hypervisor | Citrix Hypervisor | 2024-06-27 | [View Details](/details/0665f4_NLS_License_Server_(DLS)_3.1.3_for_Citrix_Hypervisor.md) |
 | NLS License Server Security Patch (DLS) 3.1.2 for Citrix Hypervisor | Citrix Hypervisor | 2024-03-06 | [View Details](/details/d922cb_NLS_License_Server_Security_Patch_(DLS)_3.1.2_for_Citrix_Hypervisor.md) |
+| NLS License Server (DLS) 3.1.10 for Citrix Hypervisor | Citrix Hypervisor | 2026-10-12 | [View Details](/details/94873b_NLS_License_Server_(DLS)_3.1.10_for_Citrix_Hypervisor.md) |
 | NLS License Server Security Patch (DLS) 3.1.1 for Citrix Hypervisor | Citrix Hypervisor | 2023-10-18 | [View Details](/details/769105_NLS_License_Server_Security_Patch_(DLS)_3.1.1_for_Citrix_Hypervisor.md) |
 | NLS License Server (DLS) 3.1 for Citrix Hypervisor | Citrix Hypervisor | 2023-06-21 | [View Details](/details/5aec0d_NLS_License_Server_(DLS)_3.1_for_Citrix_Hypervisor.md) |
 | NLS License Server (DLS) 2.1 for Citrix Hypervisor | Citrix Hypervisor | 2023-01-04 | [View Details](/details/da4de1_NLS_License_Server_(DLS)_2.1_for_Citrix_Hypervisor.md) |

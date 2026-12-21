@@ -5,6 +5,7 @@
 
 | Description | Platform | Release Date | Actions |
 | --- | --- | --- | :---: |
+| NLS License Server (DLS) 4.0.0 for Microsoft Hyper-V | Microsoft Hyper-V | 2026-10-12 | [View Details](/details/e18d39_NLS_License_Server_(DLS)_4.0.0_for_Microsoft_Hyper-V.md) |
 | NLS License Server (DLS) 3.6.1 for Microsoft Hyper-V | Microsoft Hyper-V | 2026-04-29 | [View Details](/details/fa895b_NLS_License_Server_(DLS)_3.6.1_for_Microsoft_Hyper-V.md) |
 | NLS License Server (DLS) 3.6.0 for Microsoft Hyper-V | Microsoft Hyper-V | 2026-01-23 | [View Details](/details/79e884_NLS_License_Server_(DLS)_3.6.0_for_Microsoft_Hyper-V.md) |
 | NLS License Server (DLS) 3.5.1 for Microsoft Hyper-V | Microsoft Hyper-V | 2025-08-22 | [View Details](/details/6cea47_NLS_License_Server_(DLS)_3.5.1_for_Microsoft_Hyper-V.md) |
@@ -22,6 +23,7 @@
 | NLS License Server (DLS) 3.1.4 for Microsoft Hyper-V | Microsoft Hyper-V | 2024-10-16 | [View Details](/details/e47a61_NLS_License_Server_(DLS)_3.1.4_for_Microsoft_Hyper-V.md) |
 | NLS License Server (DLS) 3.1.3 for Microsoft Hyper-V | Microsoft Hyper-V | 2024-06-27 | [View Details](/details/5b1941_NLS_License_Server_(DLS)_3.1.3_for_Microsoft_Hyper-V.md) |
 | NLS License Server Security Patch (DLS) 3.1.2 for Microsoft Hyper-V | Microsoft Hyper-V | 2024-03-06 | [View Details](/details/f824a8_NLS_License_Server_Security_Patch_(DLS)_3.1.2_for_Microsoft_Hyper-V.md) |
+| NLS License Server (DLS) 3.1.10 for Microsoft Hyper-V | Microsoft Hyper-V | 2026-10-12 | [View Details](/details/e5d3b1_NLS_License_Server_(DLS)_3.1.10_for_Microsoft_Hyper-V.md) |
 | NLS License Server Security Patch (DLS) 3.1.1 for Microsoft Hyper-V | Microsoft Hyper-V | 2023-10-18 | [View Details](/details/9b27ff_NLS_License_Server_Security_Patch_(DLS)_3.1.1_for_Microsoft_Hyper-V.md) |
 | NLS License Server (DLS) 3.1 for Microsoft Hyper-V | Microsoft Hyper-V | 2023-06-21 | [View Details](/details/4aba42_NLS_License_Server_(DLS)_3.1_for_Microsoft_Hyper-V.md) |
 | NLS License Server (DLS) 2.1 for Microsoft Hyper-V | Microsoft Hyper-V | 2023-01-04 | [View Details](/details/14a679_NLS_License_Server_(DLS)_2.1_for_Microsoft_Hyper-V.md) |

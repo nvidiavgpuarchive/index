@@ -5,6 +5,7 @@
 
 | Description | Platform | Release Date | Actions |
 | --- | --- | --- | :---: |
+| NLS License Server (DLS) 4.0.0 for VMware vSphere | VMware vSphere | 2026-10-12 | [View Details](/details/4f9d1c_NLS_License_Server_(DLS)_4.0.0_for_VMware_vSphere.md) |
 | NLS License Server (DLS) 3.6.1 for VMware vSphere | VMware vSphere | 2026-04-29 | [View Details](/details/0bc48f_NLS_License_Server_(DLS)_3.6.1_for_VMware_vSphere.md) |
 | NLS License Server (DLS) 3.6.0 for VMware vSphere | VMware vSphere | 2026-01-23 | [View Details](/details/7ebff9_NLS_License_Server_(DLS)_3.6.0_for_VMware_vSphere.md) |
 | NLS License Server (DLS) 3.5.1 for VMware vSphere | VMware vSphere | 2025-08-22 | [View Details](/details/3775f5_NLS_License_Server_(DLS)_3.5.1_for_VMware_vSphere.md) |
@@ -22,6 +23,7 @@
 | NLS License Server (DLS) 3.1.4 for VMware vSphere | VMware vSphere | 2024-10-16 | [View Details](/details/4180b9_NLS_License_Server_(DLS)_3.1.4_for_VMware_vSphere.md) |
 | NLS License Server (DLS) 3.1.3 for VMware vSphere | VMware vSphere | 2024-06-27 | [View Details](/details/2792d6_NLS_License_Server_(DLS)_3.1.3_for_VMware_vSphere.md) |
 | NLS License Server Security Patch (DLS) 3.1.2 for VMware vSphere | VMware vSphere | 2024-03-06 | [View Details](/details/d79a65_NLS_License_Server_Security_Patch_(DLS)_3.1.2_for_VMware_vSphere.md) |
+| NLS License Server (DLS) 3.1.10 for VMware vSphere | VMware vSphere | 2026-10-12 | [View Details](/details/c0c0b7_NLS_License_Server_(DLS)_3.1.10_for_VMware_vSphere.md) |
 | NLS License Server Security Patch (DLS) 3.1.1 for VMware vSphere | VMware vSphere | 2023-10-18 | [View Details](/details/864849_NLS_License_Server_Security_Patch_(DLS)_3.1.1_for_VMware_vSphere.md) |
 | NLS License Server (DLS) 3.1 for VMware vSphere | VMware vSphere | 2023-06-21 | [View Details](/details/caffe6_NLS_License_Server_(DLS)_3.1_for_VMware_vSphere.md) |
 | NLS License Server (DLS) 2.1 for VMware vSphere | VMware vSphere | 2023-01-04 | [View Details](/details/f41535_NLS_License_Server_(DLS)_2.1_for_VMware_vSphere.md) |

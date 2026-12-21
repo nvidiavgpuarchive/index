@@ -5,8 +5,16 @@
 
 | Description | Product Version | Platform | Platform Version | Release Date | Actions |
 | --- | --- | --- | --- | --- | :---: |
+| Complete vGPU 21.1 package for Linux KVM including supported guest drivers | 21.1 | Linux KVM | All Supported | 2026-11-24 | [View Details](/details/b0a347_Complete_vGPU_21.1_package_for_Linux_KVM_including_supported_guest_drivers.md) |
+| Complete vGPU 21.0 package for Linux KVM including supported guest drivers | 21.0 | Linux KVM | All Supported | 2026-11-05 | [View Details](/details/9d7890_Complete_vGPU_21.0_package_for_Linux_KVM_including_supported_guest_drivers.md) |
+| Complete vGPU 20.4 package for Linux KVM including supported guest drivers | 20.4 | Linux KVM | All Supported | 2026-11-23 | [View Details](/details/c0940e_Complete_vGPU_20.4_package_for_Linux_KVM_including_supported_guest_drivers.md) |
+| Complete vGPU 20.3 package for Linux KVM including supported guest drivers | 20.3 | Linux KVM | All Supported | 2026-10-29 | [View Details](/details/9b681a_Complete_vGPU_20.3_package_for_Linux_KVM_including_supported_guest_drivers.md) |
+| Complete vGPU 20.2 package for Linux KVM including supported guest drivers | 20.2 | Linux KVM | All Supported | 2026-08-03 | [View Details](/details/e05432_Complete_vGPU_20.2_package_for_Linux_KVM_including_supported_guest_drivers.md) |
 | Complete vGPU 20.1 package for Linux KVM including supported guest drivers | 20.1 | Linux KVM | All Supported | 2026-04-28 | [View Details](/details/6679a9_Complete_vGPU_20.1_package_for_Linux_KVM_including_supported_guest_drivers.md) |
 | Complete vGPU 20.0 package for Linux KVM including supported guest drivers | 20.0 | Linux KVM | All Supported | 2026-03-24 | [View Details](/details/c337df_Complete_vGPU_20.0_package_for_Linux_KVM_including_supported_guest_drivers.md) |
+| Complete vGPU 19.8 package for Linux KVM including supported guest drivers | 19.8 | Linux KVM | All Supported | 2026-11-23 | [View Details](/details/a791c2_Complete_vGPU_19.8_package_for_Linux_KVM_including_supported_guest_drivers.md) |
+| Complete vGPU 19.7 package for Linux KVM including supported guest drivers | 19.7 | Linux KVM | All Supported | 2026-10-29 | [View Details](/details/515716_Complete_vGPU_19.7_package_for_Linux_KVM_including_supported_guest_drivers.md) |
+| Complete vGPU 19.6 package for Linux KVM including supported guest drivers | 19.6 | Linux KVM | All Supported | 2026-08-03 | [View Details](/details/e3ea4d_Complete_vGPU_19.6_package_for_Linux_KVM_including_supported_guest_drivers.md) |
 | Complete vGPU 19.5 package for Linux KVM including supported guest drivers | 19.5 | Linux KVM | All Supported | 2026-04-28 | [View Details](/details/16bf62_Complete_vGPU_19.5_package_for_Linux_KVM_including_supported_guest_drivers.md) |
 | Complete vGPU 19.4 package for Linux KVM including supported guest drivers | 19.4 | Linux KVM | All Supported | 2026-01-13 | [View Details](/details/411e03_Complete_vGPU_19.4_package_for_Linux_KVM_including_supported_guest_drivers.md) |
 | Complete vGPU 19.3 package for Linux KVM including supported guest drivers | 19.3 | Linux KVM | All Supported | 2025-11-05 | [View Details](/details/4c8230_Complete_vGPU_19.3_package_for_Linux_KVM_including_supported_guest_drivers.md) |
