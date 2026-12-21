@@ -19,6 +19,11 @@
 | NVIDIA-Linux-x86_64-440.48-grid.run | Linux | 2020-02-07 | [查看详情](/i18n/zh-CN/details/6fc3f7_NVIDIA-Linux-x86_64-440.48-grid.run.md) |
 | NVIDIA-Linux-x86_64-440.43-grid.run | Linux | 2020-01-06 | [查看详情](/i18n/zh-CN/details/e2a89e_NVIDIA-Linux-x86_64-440.43-grid.run.md) |
 | NVIDIA-Linux-x86_64-440.28-grid.run | Linux | 2019-12-19 | [查看详情](/i18n/zh-CN/details/11b2c8_NVIDIA-Linux-x86_64-440.28-grid.run.md) |
+| 620.85.02-December2026-Cloud_Gaming-Linux-Guest-Drivers.zip | Linux | 2026-12-04 | [查看详情](/i18n/zh-CN/details/c865b5_620.85.02-December2026-Cloud_Gaming-Linux-Guest-Drivers.zip.md) |
+| 620.70.06-November2026-Cloud_Gaming-Linux-Guest-Drivers.zip | Linux | 2026-12-04 | [查看详情](/i18n/zh-CN/details/2f8f40_620.70.06-November2026-Cloud_Gaming-Linux-Guest-Drivers.zip.md) |
+| 615.71.09-September2026-Cloud_Gaming-Linux-Guest-Drivers.zip | Linux | 2026-11-05 | [查看详情](/i18n/zh-CN/details/c8ba5b_615.71.09-September2026-Cloud_Gaming-Linux-Guest-Drivers.zip.md) |
+| 610.57.02-July2026-Cloud_Gaming-Linux-Guest-Drivers.zip | Linux | 2026-09-10 | [查看详情](/i18n/zh-CN/details/0d56e4_610.57.02-July2026-Cloud_Gaming-Linux-Guest-Drivers.zip.md) |
+| 610.43.02-May2026-Cloud_Gaming-Linux-Guest-Drivers.zip | Linux | 2026-07-30 | [查看详情](/i18n/zh-CN/details/ab7acb_610.43.02-May2026-Cloud_Gaming-Linux-Guest-Drivers.zip.md) |
 | 610.43.02-May2026-Cloud_Gaming-Linux-Guest-Drivers.zip | Linux | 2026-05-29 | [查看详情](/i18n/zh-CN/details/3ec58f_610.43.02-May2026-Cloud_Gaming-Linux-Guest-Drivers.zip.md) |
 | 595.71.05-April2026-Cloud_Gaming-Linux-Guest-Drivers.zip | Linux | 2026-05-29 | [查看详情](/i18n/zh-CN/details/25c4ae_595.71.05-April2026-Cloud_Gaming-Linux-Guest-Drivers.zip.md) |
 | 595.58.03-Mar2026-Cloud_Gaming-Linux-Guest-Drivers.zip | Linux | 2026-04-30 | [查看详情](/i18n/zh-CN/details/446d98_595.58.03-Mar2026-Cloud_Gaming-Linux-Guest-Drivers.zip.md) |

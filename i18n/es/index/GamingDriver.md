@@ -5,8 +5,8 @@
 
 | Plataforma | Última actualización |  Cantidad | | 
 |---|:-------:|:-------:|:----:| 
-| Linux | 2026-05-29|   61 |  [Explorar](/i18n/es/index/GamingDriver/Linux.md) |
-| Windows | 2026-05-29|   62 |  [Explorar](/i18n/es/index/GamingDriver/Windows.md) |
+| Linux | 2026-12-04|   66 |  [Explorar](/i18n/es/index/GamingDriver/Linux.md) |
+| Windows | 2026-12-04|   67 |  [Explorar](/i18n/es/index/GamingDriver/Windows.md) |
 
 
 

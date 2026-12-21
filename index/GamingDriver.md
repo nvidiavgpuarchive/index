@@ -5,8 +5,8 @@
 
 | Platform Name | Last Updated |  Count | | 
 |---|:-------:|:-------:|:----:| 
-| Linux | 2026-05-29|   61 |  [Browse](/index/GamingDriver/Linux.md) |
-| Windows | 2026-05-29|   62 |  [Browse](/index/GamingDriver/Windows.md) |
+| Linux | 2026-12-04|   66 |  [Browse](/index/GamingDriver/Linux.md) |
+| Windows | 2026-12-04|   67 |  [Browse](/index/GamingDriver/Windows.md) |
 
 
 

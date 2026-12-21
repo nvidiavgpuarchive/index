@@ -16,6 +16,11 @@
 | GRID-445.87-Apr2020-vGaming-Windows-Guest-Drivers.zip | Windows | 2021-02-05 | [Ver detalles](/i18n/es/details/b1dc28_GRID-445.87-Apr2020-vGaming-Windows-Guest-Drivers.zip.md) |
 | GRID-442.59-Mar2020-vGaming-Windows-Guest-Drivers.zip | Windows | 2020-04-17 | [Ver detalles](/i18n/es/details/a3386a_GRID-442.59-Mar2020-vGaming-Windows-Guest-Drivers.zip.md) |
 | GRID-442.19-Feb2020-vGaming-Windows-Guest-Drivers.zip | Windows | 2020-03-13 | [Ver detalles](/i18n/es/details/021467_GRID-442.19-Feb2020-vGaming-Windows-Guest-Drivers.zip.md) |
+| 621.47_Cloud_Gaming_win10_win11_server2022_dch_64bit_international.exe | Windows | 2026-12-04 | [Ver detalles](/i18n/es/details/2d4932_621.47_Cloud_Gaming_win10_win11_server2022_dch_64bit_international.exe.md) |
+| 621.14_Cloud_Gaming_win10_win11_server2022_dch_64bit_international.exe | Windows | 2026-12-04 | [Ver detalles](/i18n/es/details/73b52f_621.14_Cloud_Gaming_win10_win11_server2022_dch_64bit_international.exe.md) |
+| 616.92_Cloud_Gaming_win10_win11_server2022_dch_64bit_international.exe | Windows | 2026-11-05 | [Ver detalles](/i18n/es/details/e56f4a_616.92_Cloud_Gaming_win10_win11_server2022_dch_64bit_international.exe.md) |
+| 610.88_Cloud_Gaming_win10_win11_server2022_dch_64bit_international.exe | Windows | 2026-09-10 | [Ver detalles](/i18n/es/details/5820a3_610.88_Cloud_Gaming_win10_win11_server2022_dch_64bit_international.exe.md) |
+| 610.47_Cloud_Gaming_win10_win11_server2022_dch_64bit_international.exe | Windows | 2026-07-30 | [Ver detalles](/i18n/es/details/de45d9_610.47_Cloud_Gaming_win10_win11_server2022_dch_64bit_international.exe.md) |
 | 610.47_Cloud_Gaming_win10_win11_server2022_dch_64bit_international.exe | Windows | 2026-05-29 | [Ver detalles](/i18n/es/details/495e94_610.47_Cloud_Gaming_win10_win11_server2022_dch_64bit_international.exe.md) |
 | 596.36_Cloud_Gaming_win10_win11_server2022_dch_64bit_international.exe | Windows | 2026-05-29 | [Ver detalles](/i18n/es/details/179cfd_596.36_Cloud_Gaming_win10_win11_server2022_dch_64bit_international.exe.md) |
 | 595.97_Cloud_Gaming_win10_win11_server2022_dch_64bit_international.exe | Windows | 2026-04-30 | [Ver detalles](/i18n/es/details/842116_595.97_Cloud_Gaming_win10_win11_server2022_dch_64bit_international.exe.md) |

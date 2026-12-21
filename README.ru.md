@@ -3,8 +3,8 @@
   <br/>
   <p><i> NVIDIA vGPU Archive — проект, вдохновлённый <a href = "https://msdn.itellyou.cn/" >MSDN ITellYou</a> </i></p>
 
-<img src="https://flat.badgen.net/static/%D0%9F%D0%BE%D1%81%D0%BB%D0%B5%D0%B4%D0%BD%D0%B5%D0%B5 %D0%BE%D0%B1%D0%BD%D0%BE%D0%B2%D0%BB%D0%B5%D0%BD%D0%B8%D0%B5/2026-12-04/green" /> <img src="https://flat.badgen.net/static/%D0%9E%D0%B1%D1%89%D0%B8%D0%B9 %D1%80%D0%B0%D0%B7%D0%BC%D0%B5%D1%80/2.75 TB/red" /> <img src="https://flat.badgen.net/static/%D0%94%D0%BE%D0%BB%D1%8F %D0%B4%D1%83%D0%B1%D0%BB%D0%B8%D0%BA%D0%B0%D1%82%D0%BE%D0%B2/10.44%25/orange" />  
-<img src="https://flat.badgen.net/static/%D0%94%D1%80%D0%B0%D0%B9%D0%B2%D0%B5%D1%80%D0%BE%D0%B2/1726/blue" /> <img src="https://flat.badgen.net/static/%D0%94%D1%80%D0%B0%D0%B9%D0%B2%D0%B5%D1%80%D0%BE%D0%B2 %D0%BE%D0%B1%D0%BB%D0%B0%D1%87%D0%BD%D0%BE%D0%B3%D0%BE %D0%B3%D0%B5%D0%B9%D0%BC%D0%B8%D0%BD%D0%B3%D0%B0/123/purple" /> <img src="https://flat.badgen.net/static/%D0%9F%D1%80%D0%BE%D1%87%D0%B8%D1%85 %D1%84%D0%B0%D0%B9%D0%BB%D0%BE%D0%B2/192/black" /> 
+<img src="https://flat.badgen.net/static/%D0%9F%D0%BE%D1%81%D0%BB%D0%B5%D0%B4%D0%BD%D0%B5%D0%B5 %D0%BE%D0%B1%D0%BD%D0%BE%D0%B2%D0%BB%D0%B5%D0%BD%D0%B8%D0%B5/2026-12-04/green" /> <img src="https://flat.badgen.net/static/%D0%9E%D0%B1%D1%89%D0%B8%D0%B9 %D1%80%D0%B0%D0%B7%D0%BC%D0%B5%D1%80/2.76 TB/red" /> <img src="https://flat.badgen.net/static/%D0%94%D0%BE%D0%BB%D1%8F %D0%B4%D1%83%D0%B1%D0%BB%D0%B8%D0%BA%D0%B0%D1%82%D0%BE%D0%B2/10.48%25/orange" />  
+<img src="https://flat.badgen.net/static/%D0%94%D1%80%D0%B0%D0%B9%D0%B2%D0%B5%D1%80%D0%BE%D0%B2/1726/blue" /> <img src="https://flat.badgen.net/static/%D0%94%D1%80%D0%B0%D0%B9%D0%B2%D0%B5%D1%80%D0%BE%D0%B2 %D0%BE%D0%B1%D0%BB%D0%B0%D1%87%D0%BD%D0%BE%D0%B3%D0%BE %D0%B3%D0%B5%D0%B9%D0%BC%D0%B8%D0%BD%D0%B3%D0%B0/133/purple" /> <img src="https://flat.badgen.net/static/%D0%9F%D1%80%D0%BE%D1%87%D0%B8%D1%85 %D1%84%D0%B0%D0%B9%D0%BB%D0%BE%D0%B2/192/black" /> 
 
 [English](/README.md) · [简体中文](/README.zh-CN.md) · [Français](/README.fr.md) · [Español](/README.es.md) · **Русский**
 
@@ -80,6 +80,6 @@
 
 | Платформа | Последнее обновление |   Последняя запись |  Количество | | 
 |---|:-------:|:-------:|:----:|:---:|  
-| Linux | 2026-05-29|    [Последний выпуск](/i18n/ru/details/3ec58f_610.43.02-May2026-Cloud_Gaming-Linux-Guest-Drivers.zip.md) |  61 |  [Открыть](/i18n/ru/index/GamingDriver/Linux.md) |
-| Windows | 2026-05-29|    [Последний выпуск](/i18n/ru/details/495e94_610.47_Cloud_Gaming_win10_win11_server2022_dch_64bit_international.exe.md) |  62 |  [Открыть](/i18n/ru/index/GamingDriver/Windows.md) |
+| Linux | 2026-12-04|    [Последний выпуск](/i18n/ru/details/c865b5_620.85.02-December2026-Cloud_Gaming-Linux-Guest-Drivers.zip.md) |  66 |  [Открыть](/i18n/ru/index/GamingDriver/Linux.md) |
+| Windows | 2026-12-04|    [Последний выпуск](/i18n/ru/details/2d4932_621.47_Cloud_Gaming_win10_win11_server2022_dch_64bit_international.exe.md) |  67 |  [Открыть](/i18n/ru/index/GamingDriver/Windows.md) |
 

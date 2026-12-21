@@ -3,8 +3,8 @@
   <br/>
   <p><i> NVIDIA vGPU Archive 是一个受 <a href = "https://msdn.itellyou.cn/" >MSDN, 我告诉你</a> 启发的项目 </i></p>
 
-<img src="https://flat.badgen.net/static/%E6%9C%80%E5%90%8E%E6%9B%B4%E6%96%B0/2026-12-04/green" /> <img src="https://flat.badgen.net/static/%E6%80%BB%E5%A4%A7%E5%B0%8F/2.75 TB/red" /> <img src="https://flat.badgen.net/static/%E9%87%8D%E5%A4%8D%E7%8E%87/10.44%25/orange" />  
-<img src="https://flat.badgen.net/static/%E9%A9%B1%E5%8A%A8%E6%95%B0%E9%87%8F/1726/blue" /> <img src="https://flat.badgen.net/static/%E4%BA%91%E6%B8%B8%E6%88%8F%E9%A9%B1%E5%8A%A8%E6%95%B0%E9%87%8F/123/purple" /> <img src="https://flat.badgen.net/static/%E9%9D%9E%E9%A9%B1%E5%8A%A8%E6%95%B0%E9%87%8F/192/black" /> 
+<img src="https://flat.badgen.net/static/%E6%9C%80%E5%90%8E%E6%9B%B4%E6%96%B0/2026-12-04/green" /> <img src="https://flat.badgen.net/static/%E6%80%BB%E5%A4%A7%E5%B0%8F/2.76 TB/red" /> <img src="https://flat.badgen.net/static/%E9%87%8D%E5%A4%8D%E7%8E%87/10.48%25/orange" />  
+<img src="https://flat.badgen.net/static/%E9%A9%B1%E5%8A%A8%E6%95%B0%E9%87%8F/1726/blue" /> <img src="https://flat.badgen.net/static/%E4%BA%91%E6%B8%B8%E6%88%8F%E9%A9%B1%E5%8A%A8%E6%95%B0%E9%87%8F/133/purple" /> <img src="https://flat.badgen.net/static/%E9%9D%9E%E9%A9%B1%E5%8A%A8%E6%95%B0%E9%87%8F/192/black" /> 
 
 [English](/README.md) · **简体中文** · [Français](/README.fr.md) · [Español](/README.es.md) · [Русский](/README.ru.md)
 
@@ -80,6 +80,6 @@
 
 | 平台名称 | 最后更新 |   最新条目 |  数量 | | 
 |---|:-------:|:-------:|:----:|:---:|  
-| Linux | 2026-05-29|    [查看最新](/i18n/zh-CN/details/3ec58f_610.43.02-May2026-Cloud_Gaming-Linux-Guest-Drivers.zip.md) |  61 |  [浏览](/i18n/zh-CN/index/GamingDriver/Linux.md) |
-| Windows | 2026-05-29|    [查看最新](/i18n/zh-CN/details/495e94_610.47_Cloud_Gaming_win10_win11_server2022_dch_64bit_international.exe.md) |  62 |  [浏览](/i18n/zh-CN/index/GamingDriver/Windows.md) |
+| Linux | 2026-12-04|    [查看最新](/i18n/zh-CN/details/c865b5_620.85.02-December2026-Cloud_Gaming-Linux-Guest-Drivers.zip.md) |  66 |  [浏览](/i18n/zh-CN/index/GamingDriver/Linux.md) |
+| Windows | 2026-12-04|    [查看最新](/i18n/zh-CN/details/2d4932_621.47_Cloud_Gaming_win10_win11_server2022_dch_64bit_international.exe.md) |  67 |  [浏览](/i18n/zh-CN/index/GamingDriver/Windows.md) |
 

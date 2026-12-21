@@ -115253,5 +115253,577 @@
                 "nls-4.0.0-bios-XenServer.zip"
             ]
         }
+    },
+    "nvgpu_621.47_Cloud_Gaming_win10_win11_server2022_dch_64bit_international.exe_36lu7gb7": {
+        "identifier": "nvgpu_621.47_Cloud_Gaming_win10_win11_server2022_dch_64bit_international.exe_36lu7gb7",
+        "ia_meta": {
+            "addeddate": "2026-12-21 22:54:25",
+            "category": "GamingDriver",
+            "checksum-blake2b": "672c3cb6de87e295345dc2a3f535dbc98b701eb5219e52554bddfe2fcfcf796e274b2aa2f26d12e45b13558ec25316d83d12047ebbdef55ebb80141bd36e85da",
+            "checksum-md5": "5423a1a9e3235189a5d02f89528f42e9",
+            "checksum-sha1": "5396242f259ea6c9e5d933a514e3993c61a4fbf1",
+            "checksum-sha256": "b6bc46ec84059e4e7512fe749209d7db86f325986ba26d0ebecd740ca28f9ad5",
+            "checksum-sha512": "7bf05c5f71c74f6c0838de8c263794ce967fc31453cb79f901dc1ddb11de35f9b400515ae12fa98a6fd915b6152b9bdda013ac93c327a21e2c600381b1f34b0c",
+            "collection": "open_source_software",
+            "description": "<p>This item contains a specific version of the NVIDIA vGPU driver for a particular platform, preserved for archival and reference purposes only. You can find metadata for this item below and download options to the right.</p>\n<p><i>Downloading via torrent is encouraged.</i></p>\n<p>For more information about this project and a complete list of all archived drivers, please visit <a href=\"https://github.com/nvidiavgpuarchive/hub\" rel=\"ugc nofollow\">nvidiavgpuarchive/hub</a>.</p>\n<hr />\n",
+            "downloadid": "04328c7dc80ffbe7a792b58c52b0bc6e-48",
+            "extra": "{'content': {'ChecksumAlgorithm': ['CRC64NVME'], 'ChecksumType': 'FULL_OBJECT', 'ETag': '\"04328c7dc80ffbe7a792b58c52b0bc6e-48\"', 'Key': 'windows/latest/621.47_Cloud_Gaming_win10_win11_server2022_dch_64bit_international.exe', 'LastModified': '2026-12-04T21:08:41+00:00', 'Size': 814615360, 'StorageClass': 'STANDARD'}, 'type': 'S3 Gaming'}",
+            "identifier": "nvgpu_621.47_Cloud_Gaming_win10_win11_server2022_dch_64bit_international.exe_36lu7gb7",
+            "mediatype": "software",
+            "name": "621.47_Cloud_Gaming_win10_win11_server2022_dch_64bit_international.exe",
+            "platformname": "Windows",
+            "publicdate": "2026-12-21 22:54:25",
+            "releasedate": "2026-12-04",
+            "title": "621.47_Cloud_Gaming_win10_win11_server2022_dch_64bit_international.exe",
+            "uploader": "nvidiavgpuarchive@protonmail.com"
+        },
+        "meta": {
+            "downloadId": "04328c7dc80ffbe7a792b58c52b0bc6e-48",
+            "description": "621.47_Cloud_Gaming_win10_win11_server2022_dch_64bit_international.exe",
+            "name": "621.47_Cloud_Gaming_win10_win11_server2022_dch_64bit_international.exe",
+            "releaseDate": "2026-12-04",
+            "platformName": "Windows",
+            "category": "GamingDriver",
+            "extra": {
+                "content": {
+                    "ChecksumAlgorithm": [
+                        "CRC64NVME"
+                    ],
+                    "ChecksumType": "FULL_OBJECT",
+                    "ETag": "\"04328c7dc80ffbe7a792b58c52b0bc6e-48\"",
+                    "Key": "windows/latest/621.47_Cloud_Gaming_win10_win11_server2022_dch_64bit_international.exe",
+                    "LastModified": "2026-12-04T21:08:41+00:00",
+                    "Size": 814615360,
+                    "StorageClass": "STANDARD"
+                },
+                "type": "S3 Gaming"
+            }
+        },
+        "file": {
+            "size": 814615360,
+            "md5": "5423a1a9e3235189a5d02f89528f42e9",
+            "sha1": "5396242f259ea6c9e5d933a514e3993c61a4fbf1",
+            "sha256": "b6bc46ec84059e4e7512fe749209d7db86f325986ba26d0ebecd740ca28f9ad5",
+            "sha512": "7bf05c5f71c74f6c0838de8c263794ce967fc31453cb79f901dc1ddb11de35f9b400515ae12fa98a6fd915b6152b9bdda013ac93c327a21e2c600381b1f34b0c",
+            "blake2b": "672c3cb6de87e295345dc2a3f535dbc98b701eb5219e52554bddfe2fcfcf796e274b2aa2f26d12e45b13558ec25316d83d12047ebbdef55ebb80141bd36e85da",
+            "filenames": [
+                "621.47_Cloud_Gaming_win10_win11_server2022_dch_64bit_international.exe"
+            ]
+        }
+    },
+    "nvgpu_616.92_Cloud_Gaming_win10_win11_server2022_dch_64bit_international.exe_qr1gzcbu": {
+        "identifier": "nvgpu_616.92_Cloud_Gaming_win10_win11_server2022_dch_64bit_international.exe_qr1gzcbu",
+        "ia_meta": {
+            "addeddate": "2026-12-21 22:58:03",
+            "category": "GamingDriver",
+            "checksum-blake2b": "61d7a85df24d27f84b6f5bdde17ee402e31763543fe67381a493231ed661500c11ee4af372855f2a6178a9656696de126955e7dc5cc8ef016341b33fe9bca473",
+            "checksum-md5": "457d5552f694657b2892aafd322f692b",
+            "checksum-sha1": "b63dc1089d5f88fa9e66374da4bb174e1a735b77",
+            "checksum-sha256": "21c58de48060602f6ce49ff07b44a36912cff1622d5607d5eb19642bed7b34cd",
+            "checksum-sha512": "3a3312cf8d12c664393366aeb6ffcdc46c4389d9b758d3707991d693323fc4da48977f6b44834b5af2584d05c88d5603b44e81ac135f920437de9dc8f4887af2",
+            "collection": "open_source_software",
+            "curation": "[curator]validator@archive.org[/curator][date]20261221225930[/date][comment]checked for malware[/comment]",
+            "description": "<p>This item contains a specific version of the NVIDIA vGPU driver for a particular platform, preserved for archival and reference purposes only. You can find metadata for this item below and download options to the right.</p>\n<p><i>Downloading via torrent is encouraged.</i></p>\n<p>For more information about this project and a complete list of all archived drivers, please visit <a href=\"https://github.com/nvidiavgpuarchive/hub\" rel=\"ugc nofollow\">nvidiavgpuarchive/hub</a>.</p>\n<hr />\n",
+            "downloadid": "457d5552f694657b2892aafd322f692b",
+            "extra": "{'content': {'ChecksumAlgorithm': ['CRC64NVME'], 'ChecksumType': 'FULL_OBJECT', 'ETag': '\"457d5552f694657b2892aafd322f692b\"', 'Key': 'windows/616.92_Cloud_Gaming_win10_win11_server2022_dch_64bit_international.exe', 'LastModified': '2026-11-05T21:32:01+00:00', 'Size': 772940920, 'StorageClass': 'STANDARD'}, 'type': 'S3 Gaming'}",
+            "identifier": "nvgpu_616.92_Cloud_Gaming_win10_win11_server2022_dch_64bit_international.exe_qr1gzcbu",
+            "mediatype": "software",
+            "name": "616.92_Cloud_Gaming_win10_win11_server2022_dch_64bit_international.exe",
+            "platformname": "Windows",
+            "publicdate": "2026-12-21 22:58:03",
+            "releasedate": "2026-11-05",
+            "title": "616.92_Cloud_Gaming_win10_win11_server2022_dch_64bit_international.exe",
+            "uploader": "nvidiavgpuarchive@protonmail.com"
+        },
+        "meta": {
+            "downloadId": "457d5552f694657b2892aafd322f692b",
+            "description": "616.92_Cloud_Gaming_win10_win11_server2022_dch_64bit_international.exe",
+            "name": "616.92_Cloud_Gaming_win10_win11_server2022_dch_64bit_international.exe",
+            "releaseDate": "2026-11-05",
+            "platformName": "Windows",
+            "category": "GamingDriver",
+            "extra": {
+                "content": {
+                    "ChecksumAlgorithm": [
+                        "CRC64NVME"
+                    ],
+                    "ChecksumType": "FULL_OBJECT",
+                    "ETag": "\"457d5552f694657b2892aafd322f692b\"",
+                    "Key": "windows/616.92_Cloud_Gaming_win10_win11_server2022_dch_64bit_international.exe",
+                    "LastModified": "2026-11-05T21:32:01+00:00",
+                    "Size": 772940920,
+                    "StorageClass": "STANDARD"
+                },
+                "type": "S3 Gaming"
+            }
+        },
+        "file": {
+            "size": 772940920,
+            "md5": "457d5552f694657b2892aafd322f692b",
+            "sha1": "b63dc1089d5f88fa9e66374da4bb174e1a735b77",
+            "sha256": "21c58de48060602f6ce49ff07b44a36912cff1622d5607d5eb19642bed7b34cd",
+            "sha512": "3a3312cf8d12c664393366aeb6ffcdc46c4389d9b758d3707991d693323fc4da48977f6b44834b5af2584d05c88d5603b44e81ac135f920437de9dc8f4887af2",
+            "blake2b": "61d7a85df24d27f84b6f5bdde17ee402e31763543fe67381a493231ed661500c11ee4af372855f2a6178a9656696de126955e7dc5cc8ef016341b33fe9bca473",
+            "filenames": [
+                "616.92_Cloud_Gaming_win10_win11_server2022_dch_64bit_international.exe"
+            ]
+        }
+    },
+    "nvgpu_610.47_Cloud_Gaming_win10_win11_server2022_dch_64bit_international.exe_llwcpbbe": {
+        "identifier": "nvgpu_610.47_Cloud_Gaming_win10_win11_server2022_dch_64bit_international.exe_llwcpbbe",
+        "ia_meta": {
+            "addeddate": "2026-12-21 22:54:40",
+            "category": "GamingDriver",
+            "checksum-blake2b": "404328ed401970070355ffbe3ef631d73c2917fb415f4c9240bfd8e9d997ec087cec153b4a8173ab5020220b6ed6655d6d22d86919df573e00b0c4cdbd7c2560",
+            "checksum-md5": "65b116095d0779eb14f25cb9501b0653",
+            "checksum-sha1": "2d4c856fb4af5da3b22e479989b2f1901d077ca5",
+            "checksum-sha256": "59ad5a7cfaf4e89f63bdee6907283361e474f5cc524e894d33d7a7f035a98b00",
+            "checksum-sha512": "1482f62219b4fd037c56ec8921db64354d258ec95785e7d1f4ecc3a0c35aef97ecd3f028b243d54917a5110a297e5bfecf02e61a33c1f98f401a6b0ee21750fc",
+            "collection": "open_source_software",
+            "description": "<p>This item contains a specific version of the NVIDIA vGPU driver for a particular platform, preserved for archival and reference purposes only. You can find metadata for this item below and download options to the right.</p>\n<p><i>Downloading via torrent is encouraged.</i></p>\n<p>For more information about this project and a complete list of all archived drivers, please visit <a href=\"https://github.com/nvidiavgpuarchive/hub\" rel=\"ugc nofollow\">nvidiavgpuarchive/hub</a>.</p>\n<hr />\n",
+            "downloadid": "65b116095d0779eb14f25cb9501b0653",
+            "extra": "{'content': {'ChecksumAlgorithm': ['CRC64NVME'], 'ChecksumType': 'FULL_OBJECT', 'ETag': '\"65b116095d0779eb14f25cb9501b0653\"', 'Key': 'windows/610.47_Cloud_Gaming_win10_win11_server2022_dch_64bit_international.exe', 'LastModified': '2026-07-30T02:24:28+00:00', 'Size': 768827856, 'StorageClass': 'STANDARD'}, 'type': 'S3 Gaming'}",
+            "identifier": "nvgpu_610.47_Cloud_Gaming_win10_win11_server2022_dch_64bit_international.exe_llwcpbbe",
+            "mediatype": "software",
+            "name": "610.47_Cloud_Gaming_win10_win11_server2022_dch_64bit_international.exe",
+            "platformname": "Windows",
+            "publicdate": "2026-12-21 22:54:40",
+            "releasedate": "2026-07-30",
+            "title": "610.47_Cloud_Gaming_win10_win11_server2022_dch_64bit_international.exe",
+            "uploader": "nvidiavgpuarchive@protonmail.com"
+        },
+        "meta": {
+            "downloadId": "65b116095d0779eb14f25cb9501b0653",
+            "description": "610.47_Cloud_Gaming_win10_win11_server2022_dch_64bit_international.exe",
+            "name": "610.47_Cloud_Gaming_win10_win11_server2022_dch_64bit_international.exe",
+            "releaseDate": "2026-07-30",
+            "platformName": "Windows",
+            "category": "GamingDriver",
+            "extra": {
+                "content": {
+                    "ChecksumAlgorithm": [
+                        "CRC64NVME"
+                    ],
+                    "ChecksumType": "FULL_OBJECT",
+                    "ETag": "\"65b116095d0779eb14f25cb9501b0653\"",
+                    "Key": "windows/610.47_Cloud_Gaming_win10_win11_server2022_dch_64bit_international.exe",
+                    "LastModified": "2026-07-30T02:24:28+00:00",
+                    "Size": 768827856,
+                    "StorageClass": "STANDARD"
+                },
+                "type": "S3 Gaming"
+            }
+        },
+        "file": {
+            "size": 768827856,
+            "md5": "65b116095d0779eb14f25cb9501b0653",
+            "sha1": "2d4c856fb4af5da3b22e479989b2f1901d077ca5",
+            "sha256": "59ad5a7cfaf4e89f63bdee6907283361e474f5cc524e894d33d7a7f035a98b00",
+            "sha512": "1482f62219b4fd037c56ec8921db64354d258ec95785e7d1f4ecc3a0c35aef97ecd3f028b243d54917a5110a297e5bfecf02e61a33c1f98f401a6b0ee21750fc",
+            "blake2b": "404328ed401970070355ffbe3ef631d73c2917fb415f4c9240bfd8e9d997ec087cec153b4a8173ab5020220b6ed6655d6d22d86919df573e00b0c4cdbd7c2560",
+            "filenames": [
+                "610.47_Cloud_Gaming_win10_win11_server2022_dch_64bit_international.exe"
+            ]
+        }
+    },
+    "nvgpu_620.85.02-December2026-Cloud_Gaming-Linux-Guest-Drivers.zip_g773z48y": {
+        "identifier": "nvgpu_620.85.02-December2026-Cloud_Gaming-Linux-Guest-Drivers.zip_g773z48y",
+        "ia_meta": {
+            "addeddate": "2026-12-21 22:54:31",
+            "category": "GamingDriver",
+            "checksum-blake2b": "bcc675b31764263ce80e1669464c5d26d33eb861a27ba118a858cacafe98b84102e3c419950f8eff70ae9428cd4bf3504aa3c575888b119c46cae25e04d53fc9",
+            "checksum-md5": "4ff0812d3b40d51093b630592192f496",
+            "checksum-sha1": "64d0f096c84cb0417b901fbe1d9ca361105bde61",
+            "checksum-sha256": "a419fc10d650942157f8b47f24336d3a78233eeb19a29f9bf6b29d3e8983ee9f",
+            "checksum-sha512": "27d29f3e39a1c8d1eeb38b7df94dfa9c7296ccc87b9c70a81cdaa81b6c4594e34e613f9c6c46a67cccfe857a2079cd921dd2b5acfd1ae3b6d81989ce56bb9dfa",
+            "collection": "open_source_software",
+            "description": "<p>This item contains a specific version of the NVIDIA vGPU driver for a particular platform, preserved for archival and reference purposes only. You can find metadata for this item below and download options to the right.</p>\n<p><i>Downloading via torrent is encouraged.</i></p>\n<p>For more information about this project and a complete list of all archived drivers, please visit <a href=\"https://github.com/nvidiavgpuarchive/hub\" rel=\"ugc nofollow\">nvidiavgpuarchive/hub</a>.</p>\n<hr />\n<br /><p><strong>Files</strong></p><pre><code>NVIDIA-Linux-x86_64-620.85.02-grid.run\n621.47-620.85.02_December2026-Cloud_Gaming-application-note.pdf</code></pre><br /><hr />",
+            "downloadid": "6b4c741dc7628818ab614cbf4ba176e5-33",
+            "extra": "{'content': {'ChecksumAlgorithm': ['CRC64NVME'], 'ChecksumType': 'FULL_OBJECT', 'ETag': '\"6b4c741dc7628818ab614cbf4ba176e5-33\"', 'Key': 'linux/latest/620.85.02-December2026-Cloud_Gaming-Linux-Guest-Drivers.zip', 'LastModified': '2026-12-04T21:50:09+00:00', 'Size': 553574893, 'StorageClass': 'STANDARD'}, 'type': 'S3 Gaming'}",
+            "identifier": "nvgpu_620.85.02-December2026-Cloud_Gaming-Linux-Guest-Drivers.zip_g773z48y",
+            "mediatype": "software",
+            "name": "620.85.02-December2026-Cloud_Gaming-Linux-Guest-Drivers.zip",
+            "platformname": "Linux",
+            "publicdate": "2026-12-21 22:54:31",
+            "releasedate": "2026-12-04",
+            "title": "620.85.02-December2026-Cloud_Gaming-Linux-Guest-Drivers.zip",
+            "uploader": "nvidiavgpuarchive@protonmail.com"
+        },
+        "meta": {
+            "downloadId": "6b4c741dc7628818ab614cbf4ba176e5-33",
+            "description": "620.85.02-December2026-Cloud_Gaming-Linux-Guest-Drivers.zip",
+            "name": "620.85.02-December2026-Cloud_Gaming-Linux-Guest-Drivers.zip",
+            "releaseDate": "2026-12-04",
+            "platformName": "Linux",
+            "category": "GamingDriver",
+            "extra": {
+                "content": {
+                    "ChecksumAlgorithm": [
+                        "CRC64NVME"
+                    ],
+                    "ChecksumType": "FULL_OBJECT",
+                    "ETag": "\"6b4c741dc7628818ab614cbf4ba176e5-33\"",
+                    "Key": "linux/latest/620.85.02-December2026-Cloud_Gaming-Linux-Guest-Drivers.zip",
+                    "LastModified": "2026-12-04T21:50:09+00:00",
+                    "Size": 553574893,
+                    "StorageClass": "STANDARD"
+                },
+                "type": "S3 Gaming"
+            }
+        },
+        "file": {
+            "size": 553574893,
+            "md5": "4ff0812d3b40d51093b630592192f496",
+            "sha1": "64d0f096c84cb0417b901fbe1d9ca361105bde61",
+            "sha256": "a419fc10d650942157f8b47f24336d3a78233eeb19a29f9bf6b29d3e8983ee9f",
+            "sha512": "27d29f3e39a1c8d1eeb38b7df94dfa9c7296ccc87b9c70a81cdaa81b6c4594e34e613f9c6c46a67cccfe857a2079cd921dd2b5acfd1ae3b6d81989ce56bb9dfa",
+            "blake2b": "bcc675b31764263ce80e1669464c5d26d33eb861a27ba118a858cacafe98b84102e3c419950f8eff70ae9428cd4bf3504aa3c575888b119c46cae25e04d53fc9",
+            "filenames": [
+                "620.85.02-December2026-Cloud_Gaming-Linux-Guest-Drivers.zip"
+            ]
+        }
+    },
+    "nvgpu_610.57.02-July2026-Cloud_Gaming-Linux-Guest-Drivers.zip_o0rfpxoo": {
+        "identifier": "nvgpu_610.57.02-July2026-Cloud_Gaming-Linux-Guest-Drivers.zip_o0rfpxoo",
+        "ia_meta": {
+            "addeddate": "2026-12-21 22:54:23",
+            "category": "GamingDriver",
+            "checksum-blake2b": "56dc9bed9b6df06d81a3d921a8f8e9131e3810e23c19cc4a96aba23e07725ec915a55010d586841ea3304c781ac47ec29eb54790e3e2270242b00380bca4d4f0",
+            "checksum-md5": "8aa131648965a74e008fa67e0458899a",
+            "checksum-sha1": "ff5463a677815e5b0761f3cf6d3410880e799778",
+            "checksum-sha256": "5e8c89454670528c1d1c40468b42360c6c7e6a14086677a8c93ba177ed052a66",
+            "checksum-sha512": "0c908795c2956ebd5907007678c8131972546a0dcc7d629bbe13a72c273d4a502724b0d8731e2a05285288bf37baff643c24b16dcafe9dffb49ce0e73030625b",
+            "collection": "open_source_software",
+            "description": "<p>This item contains a specific version of the NVIDIA vGPU driver for a particular platform, preserved for archival and reference purposes only. You can find metadata for this item below and download options to the right.</p>\n<p><i>Downloading via torrent is encouraged.</i></p>\n<p>For more information about this project and a complete list of all archived drivers, please visit <a href=\"https://github.com/nvidiavgpuarchive/hub\" rel=\"ugc nofollow\">nvidiavgpuarchive/hub</a>.</p>\n<hr />\n<br /><p><strong>Files</strong></p><pre><code>610.88-610.57.02_July2026-Cloud_Gaming-applicaton-note.pdf\nNVIDIA-Linux-x86_64-610.57.02-grid.run</code></pre><br /><hr />",
+            "downloadid": "8aa131648965a74e008fa67e0458899a",
+            "extra": "{'content': {'ChecksumAlgorithm': ['CRC64NVME'], 'ChecksumType': 'FULL_OBJECT', 'ETag': '\"8aa131648965a74e008fa67e0458899a\"', 'Key': 'linux/610.57.02-July2026-Cloud_Gaming-Linux-Guest-Drivers.zip', 'LastModified': '2026-09-10T21:38:58+00:00', 'Size': 467017628, 'StorageClass': 'STANDARD'}, 'type': 'S3 Gaming'}",
+            "identifier": "nvgpu_610.57.02-July2026-Cloud_Gaming-Linux-Guest-Drivers.zip_o0rfpxoo",
+            "mediatype": "software",
+            "name": "610.57.02-July2026-Cloud_Gaming-Linux-Guest-Drivers.zip",
+            "platformname": "Linux",
+            "publicdate": "2026-12-21 22:54:23",
+            "releasedate": "2026-09-10",
+            "title": "610.57.02-July2026-Cloud_Gaming-Linux-Guest-Drivers.zip",
+            "uploader": "nvidiavgpuarchive@protonmail.com"
+        },
+        "meta": {
+            "downloadId": "8aa131648965a74e008fa67e0458899a",
+            "description": "610.57.02-July2026-Cloud_Gaming-Linux-Guest-Drivers.zip",
+            "name": "610.57.02-July2026-Cloud_Gaming-Linux-Guest-Drivers.zip",
+            "releaseDate": "2026-09-10",
+            "platformName": "Linux",
+            "category": "GamingDriver",
+            "extra": {
+                "content": {
+                    "ChecksumAlgorithm": [
+                        "CRC64NVME"
+                    ],
+                    "ChecksumType": "FULL_OBJECT",
+                    "ETag": "\"8aa131648965a74e008fa67e0458899a\"",
+                    "Key": "linux/610.57.02-July2026-Cloud_Gaming-Linux-Guest-Drivers.zip",
+                    "LastModified": "2026-09-10T21:38:58+00:00",
+                    "Size": 467017628,
+                    "StorageClass": "STANDARD"
+                },
+                "type": "S3 Gaming"
+            }
+        },
+        "file": {
+            "size": 467017628,
+            "md5": "8aa131648965a74e008fa67e0458899a",
+            "sha1": "ff5463a677815e5b0761f3cf6d3410880e799778",
+            "sha256": "5e8c89454670528c1d1c40468b42360c6c7e6a14086677a8c93ba177ed052a66",
+            "sha512": "0c908795c2956ebd5907007678c8131972546a0dcc7d629bbe13a72c273d4a502724b0d8731e2a05285288bf37baff643c24b16dcafe9dffb49ce0e73030625b",
+            "blake2b": "56dc9bed9b6df06d81a3d921a8f8e9131e3810e23c19cc4a96aba23e07725ec915a55010d586841ea3304c781ac47ec29eb54790e3e2270242b00380bca4d4f0",
+            "filenames": [
+                "610.57.02-July2026-Cloud_Gaming-Linux-Guest-Drivers.zip"
+            ]
+        }
+    },
+    "nvgpu_610.43.02-May2026-Cloud_Gaming-Linux-Guest-Drivers.zip_jsmho6nf": {
+        "identifier": "nvgpu_610.43.02-May2026-Cloud_Gaming-Linux-Guest-Drivers.zip_jsmho6nf",
+        "ia_meta": {
+            "addeddate": "2026-12-21 22:54:23",
+            "category": "GamingDriver",
+            "checksum-blake2b": "9578098d08cf514e0d01d89e2d5fc4425db046d73618a992fcf06ebcdd21637a391f8185cdb0aab461764a8dfcf350a6e3d7aa107c9efce21eca9218ac4c7f51",
+            "checksum-md5": "a189ed39c30f210dfbb271420e36c3b5",
+            "checksum-sha1": "644ec28af226920052092eac8ea6a6ca8b49ad2c",
+            "checksum-sha256": "0ee41e3e2ea95642754ee0458ccaeda1cbfecfb61d15e76063b03c6726dc0ea5",
+            "checksum-sha512": "1b9729840e54adfb52338c56172abc5f519eefe0b144ecfba87c14b917a86c01a0ae8d52449262dfba98574e2027c929e30695b0196aa2685354e351f456cbba",
+            "collection": "open_source_software",
+            "description": "<p>This item contains a specific version of the NVIDIA vGPU driver for a particular platform, preserved for archival and reference purposes only. You can find metadata for this item below and download options to the right.</p>\n<p><i>Downloading via torrent is encouraged.</i></p>\n<p>For more information about this project and a complete list of all archived drivers, please visit <a href=\"https://github.com/nvidiavgpuarchive/hub\" rel=\"ugc nofollow\">nvidiavgpuarchive/hub</a>.</p>\n<hr />\n<br /><p><strong>Files</strong></p><pre><code>NVIDIA-Linux-x86_64-610.43.02-grid.run\n610.47-610.43.02_May2026-Cloud_Gaming-applicaton-note.pdf</code></pre><br /><hr />",
+            "downloadid": "a189ed39c30f210dfbb271420e36c3b5",
+            "extra": "{'content': {'ChecksumAlgorithm': ['CRC64NVME'], 'ChecksumType': 'FULL_OBJECT', 'ETag': '\"a189ed39c30f210dfbb271420e36c3b5\"', 'Key': 'linux/610.43.02-May2026-Cloud_Gaming-Linux-Guest-Drivers.zip', 'LastModified': '2026-07-30T02:26:48+00:00', 'Size': 465384303, 'StorageClass': 'STANDARD'}, 'type': 'S3 Gaming'}",
+            "identifier": "nvgpu_610.43.02-May2026-Cloud_Gaming-Linux-Guest-Drivers.zip_jsmho6nf",
+            "mediatype": "software",
+            "name": "610.43.02-May2026-Cloud_Gaming-Linux-Guest-Drivers.zip",
+            "platformname": "Linux",
+            "publicdate": "2026-12-21 22:54:23",
+            "releasedate": "2026-07-30",
+            "title": "610.43.02-May2026-Cloud_Gaming-Linux-Guest-Drivers.zip",
+            "uploader": "nvidiavgpuarchive@protonmail.com"
+        },
+        "meta": {
+            "downloadId": "a189ed39c30f210dfbb271420e36c3b5",
+            "description": "610.43.02-May2026-Cloud_Gaming-Linux-Guest-Drivers.zip",
+            "name": "610.43.02-May2026-Cloud_Gaming-Linux-Guest-Drivers.zip",
+            "releaseDate": "2026-07-30",
+            "platformName": "Linux",
+            "category": "GamingDriver",
+            "extra": {
+                "content": {
+                    "ChecksumAlgorithm": [
+                        "CRC64NVME"
+                    ],
+                    "ChecksumType": "FULL_OBJECT",
+                    "ETag": "\"a189ed39c30f210dfbb271420e36c3b5\"",
+                    "Key": "linux/610.43.02-May2026-Cloud_Gaming-Linux-Guest-Drivers.zip",
+                    "LastModified": "2026-07-30T02:26:48+00:00",
+                    "Size": 465384303,
+                    "StorageClass": "STANDARD"
+                },
+                "type": "S3 Gaming"
+            }
+        },
+        "file": {
+            "size": 465384303,
+            "md5": "a189ed39c30f210dfbb271420e36c3b5",
+            "sha1": "644ec28af226920052092eac8ea6a6ca8b49ad2c",
+            "sha256": "0ee41e3e2ea95642754ee0458ccaeda1cbfecfb61d15e76063b03c6726dc0ea5",
+            "sha512": "1b9729840e54adfb52338c56172abc5f519eefe0b144ecfba87c14b917a86c01a0ae8d52449262dfba98574e2027c929e30695b0196aa2685354e351f456cbba",
+            "blake2b": "9578098d08cf514e0d01d89e2d5fc4425db046d73618a992fcf06ebcdd21637a391f8185cdb0aab461764a8dfcf350a6e3d7aa107c9efce21eca9218ac4c7f51",
+            "filenames": [
+                "610.43.02-May2026-Cloud_Gaming-Linux-Guest-Drivers.zip"
+            ]
+        }
+    },
+    "nvgpu_615.71.09-September2026-Cloud_Gaming-Linux-Guest-Drivers.zip_032lcr3a": {
+        "identifier": "nvgpu_615.71.09-September2026-Cloud_Gaming-Linux-Guest-Drivers.zip_032lcr3a",
+        "ia_meta": {
+            "addeddate": "2026-12-21 22:54:26",
+            "category": "GamingDriver",
+            "checksum-blake2b": "b996abfe3e9e7bc64ce400b3abdf7c23615594fdeb7b5ad379fc2f6d88909809ab0a71e088289cf8210eb6f8d89d468b0e601c973bb6d92b0d75fad64ff61177",
+            "checksum-md5": "af07b029bbff6c392dc975a72a5cef11",
+            "checksum-sha1": "e150bb2cb975108276275bc6ff9a4916e95f1283",
+            "checksum-sha256": "78ca24a16bf741f873435d49773050d0619e4a765d157801c2e0ec33de2bb46d",
+            "checksum-sha512": "ecd443948946ba7bf19a09390e78f06728855d3f460efeae2f36435b05a3bde5264a4d03aee392a204e9ee64830527e01a243fee0c0a8151b8828c54cac78a42",
+            "collection": "open_source_software",
+            "description": "<p>This item contains a specific version of the NVIDIA vGPU driver for a particular platform, preserved for archival and reference purposes only. You can find metadata for this item below and download options to the right.</p>\n<p><i>Downloading via torrent is encouraged.</i></p>\n<p>For more information about this project and a complete list of all archived drivers, please visit <a href=\"https://github.com/nvidiavgpuarchive/hub\" rel=\"ugc nofollow\">nvidiavgpuarchive/hub</a>.</p>\n<hr />\n<br /><p><strong>Files</strong></p><pre><code>NVIDIA-Linux-x86_64-615.71.09-grid.run\n616.92-615.71.09_September2026-Cloud_Gaming-application-note.pdf</code></pre><br /><hr />",
+            "downloadid": "af07b029bbff6c392dc975a72a5cef11",
+            "extra": "{'content': {'ChecksumAlgorithm': ['CRC64NVME'], 'ChecksumType': 'FULL_OBJECT', 'ETag': '\"af07b029bbff6c392dc975a72a5cef11\"', 'Key': 'linux/615.71.09-September2026-Cloud_Gaming-Linux-Guest-Drivers.zip', 'LastModified': '2026-11-05T21:33:52+00:00', 'Size': 533593570, 'StorageClass': 'STANDARD'}, 'type': 'S3 Gaming'}",
+            "identifier": "nvgpu_615.71.09-September2026-Cloud_Gaming-Linux-Guest-Drivers.zip_032lcr3a",
+            "mediatype": "software",
+            "name": "615.71.09-September2026-Cloud_Gaming-Linux-Guest-Drivers.zip",
+            "platformname": "Linux",
+            "publicdate": "2026-12-21 22:54:26",
+            "releasedate": "2026-11-05",
+            "title": "615.71.09-September2026-Cloud_Gaming-Linux-Guest-Drivers.zip",
+            "uploader": "nvidiavgpuarchive@protonmail.com"
+        },
+        "meta": {
+            "downloadId": "af07b029bbff6c392dc975a72a5cef11",
+            "description": "615.71.09-September2026-Cloud_Gaming-Linux-Guest-Drivers.zip",
+            "name": "615.71.09-September2026-Cloud_Gaming-Linux-Guest-Drivers.zip",
+            "releaseDate": "2026-11-05",
+            "platformName": "Linux",
+            "category": "GamingDriver",
+            "extra": {
+                "content": {
+                    "ChecksumAlgorithm": [
+                        "CRC64NVME"
+                    ],
+                    "ChecksumType": "FULL_OBJECT",
+                    "ETag": "\"af07b029bbff6c392dc975a72a5cef11\"",
+                    "Key": "linux/615.71.09-September2026-Cloud_Gaming-Linux-Guest-Drivers.zip",
+                    "LastModified": "2026-11-05T21:33:52+00:00",
+                    "Size": 533593570,
+                    "StorageClass": "STANDARD"
+                },
+                "type": "S3 Gaming"
+            }
+        },
+        "file": {
+            "size": 533593570,
+            "md5": "af07b029bbff6c392dc975a72a5cef11",
+            "sha1": "e150bb2cb975108276275bc6ff9a4916e95f1283",
+            "sha256": "78ca24a16bf741f873435d49773050d0619e4a765d157801c2e0ec33de2bb46d",
+            "sha512": "ecd443948946ba7bf19a09390e78f06728855d3f460efeae2f36435b05a3bde5264a4d03aee392a204e9ee64830527e01a243fee0c0a8151b8828c54cac78a42",
+            "blake2b": "b996abfe3e9e7bc64ce400b3abdf7c23615594fdeb7b5ad379fc2f6d88909809ab0a71e088289cf8210eb6f8d89d468b0e601c973bb6d92b0d75fad64ff61177",
+            "filenames": [
+                "615.71.09-September2026-Cloud_Gaming-Linux-Guest-Drivers.zip"
+            ]
+        }
+    },
+    "nvgpu_621.14_Cloud_Gaming_win10_win11_server2022_dch_64bit_international.exe_pwaflj8e": {
+        "identifier": "nvgpu_621.14_Cloud_Gaming_win10_win11_server2022_dch_64bit_international.exe_pwaflj8e",
+        "ia_meta": {
+            "addeddate": "2026-12-21 22:56:32",
+            "category": "GamingDriver",
+            "checksum-blake2b": "32097e70762e969376cbf43d365a17d3816f59fae274dd98ea48113098dce247275243694b0a3eac07a06b138b5edc737406e82a4c85987a4472d3e62a7ad8f7",
+            "checksum-md5": "cb663d1b72512203162b400428939e33",
+            "checksum-sha1": "d412327c607d957d00cae84755650ac44c86fa8a",
+            "checksum-sha256": "8803d504830eed7981b9573b5bd1a2bf76a9909042baba894634398e358e1dd7",
+            "checksum-sha512": "cc5f4b18c8c75c12db1b92a49a6f34d0f67c9bc632d20c0d03c66b96ec0a27b9b3497daf108dbbc8f15f4ca91cafff718d009f855164447473221c083ade2d78",
+            "collection": "open_source_software",
+            "description": "<p>This item contains a specific version of the NVIDIA vGPU driver for a particular platform, preserved for archival and reference purposes only. You can find metadata for this item below and download options to the right.</p>\n<p><i>Downloading via torrent is encouraged.</i></p>\n<p>For more information about this project and a complete list of all archived drivers, please visit <a href=\"https://github.com/nvidiavgpuarchive/hub\" rel=\"ugc nofollow\">nvidiavgpuarchive/hub</a>.</p>\n<hr />\n",
+            "downloadid": "cb663d1b72512203162b400428939e33",
+            "extra": "{'content': {'ChecksumAlgorithm': ['CRC64NVME'], 'ChecksumType': 'FULL_OBJECT', 'ETag': '\"cb663d1b72512203162b400428939e33\"', 'Key': 'windows/621.14_Cloud_Gaming_win10_win11_server2022_dch_64bit_international.exe', 'LastModified': '2026-12-04T21:31:54+00:00', 'Size': 821420736, 'StorageClass': 'STANDARD'}, 'type': 'S3 Gaming'}",
+            "identifier": "nvgpu_621.14_Cloud_Gaming_win10_win11_server2022_dch_64bit_international.exe_pwaflj8e",
+            "mediatype": "software",
+            "name": "621.14_Cloud_Gaming_win10_win11_server2022_dch_64bit_international.exe",
+            "platformname": "Windows",
+            "publicdate": "2026-12-21 22:56:32",
+            "releasedate": "2026-12-04",
+            "title": "621.14_Cloud_Gaming_win10_win11_server2022_dch_64bit_international.exe",
+            "uploader": "nvidiavgpuarchive@protonmail.com"
+        },
+        "meta": {
+            "downloadId": "cb663d1b72512203162b400428939e33",
+            "description": "621.14_Cloud_Gaming_win10_win11_server2022_dch_64bit_international.exe",
+            "name": "621.14_Cloud_Gaming_win10_win11_server2022_dch_64bit_international.exe",
+            "releaseDate": "2026-12-04",
+            "platformName": "Windows",
+            "category": "GamingDriver",
+            "extra": {
+                "content": {
+                    "ChecksumAlgorithm": [
+                        "CRC64NVME"
+                    ],
+                    "ChecksumType": "FULL_OBJECT",
+                    "ETag": "\"cb663d1b72512203162b400428939e33\"",
+                    "Key": "windows/621.14_Cloud_Gaming_win10_win11_server2022_dch_64bit_international.exe",
+                    "LastModified": "2026-12-04T21:31:54+00:00",
+                    "Size": 821420736,
+                    "StorageClass": "STANDARD"
+                },
+                "type": "S3 Gaming"
+            }
+        },
+        "file": {
+            "size": 821420736,
+            "md5": "cb663d1b72512203162b400428939e33",
+            "sha1": "d412327c607d957d00cae84755650ac44c86fa8a",
+            "sha256": "8803d504830eed7981b9573b5bd1a2bf76a9909042baba894634398e358e1dd7",
+            "sha512": "cc5f4b18c8c75c12db1b92a49a6f34d0f67c9bc632d20c0d03c66b96ec0a27b9b3497daf108dbbc8f15f4ca91cafff718d009f855164447473221c083ade2d78",
+            "blake2b": "32097e70762e969376cbf43d365a17d3816f59fae274dd98ea48113098dce247275243694b0a3eac07a06b138b5edc737406e82a4c85987a4472d3e62a7ad8f7",
+            "filenames": [
+                "621.14_Cloud_Gaming_win10_win11_server2022_dch_64bit_international.exe"
+            ]
+        }
+    },
+    "nvgpu_620.70.06-November2026-Cloud_Gaming-Linux-Guest-Drivers.zip_hfyfd4xy": {
+        "identifier": "nvgpu_620.70.06-November2026-Cloud_Gaming-Linux-Guest-Drivers.zip_hfyfd4xy",
+        "ia_meta": {
+            "addeddate": "2026-12-21 22:58:42",
+            "category": "GamingDriver",
+            "checksum-blake2b": "b2771424f6b463ff4aa20e27d401e5c08c26854843f1a1142575c4f70e132a73d860526848de6ec9d68b3336e2e8990d74aeb712642d9f4c7e1c8666a56afdef",
+            "checksum-md5": "ec5405698ff7b54370cc5d1f7f0a0528",
+            "checksum-sha1": "28db87c5c10db8ce93bd46bc879c0c9449a6bf11",
+            "checksum-sha256": "7e131d77758b6a2393877c950e43f9f5cdbfb28047c63296a6b1e1cbc1f98c1e",
+            "checksum-sha512": "45bdc5fddab985584ac013df4ef4288f354d0263f7d2b2a477e88fcb9d07a2530f7089e671182b20c69d0359e063efd89b767a7dbe53d9988ae499fd84b72471",
+            "collection": "open_source_software",
+            "description": "<p>This item contains a specific version of the NVIDIA vGPU driver for a particular platform, preserved for archival and reference purposes only. You can find metadata for this item below and download options to the right.</p>\n<p><i>Downloading via torrent is encouraged.</i></p>\n<p>For more information about this project and a complete list of all archived drivers, please visit <a href=\"https://github.com/nvidiavgpuarchive/hub\" rel=\"ugc nofollow\">nvidiavgpuarchive/hub</a>.</p>\n<hr />\n<br /><p><strong>Files</strong></p><pre><code>621.14-620.70.04_November2026-Cloud_Gaming-application-note.pdf\nNVIDIA-Linux-x86_64-620.70.06-grid.run</code></pre><br /><hr />",
+            "downloadid": "ec5405698ff7b54370cc5d1f7f0a0528",
+            "extra": "{'content': {'ChecksumAlgorithm': ['CRC64NVME'], 'ChecksumType': 'FULL_OBJECT', 'ETag': '\"ec5405698ff7b54370cc5d1f7f0a0528\"', 'Key': 'linux/620.70.06-November2026-Cloud_Gaming-Linux-Guest-Drivers.zip', 'LastModified': '2026-12-04T22:00:25+00:00', 'Size': 553650626, 'StorageClass': 'STANDARD'}, 'type': 'S3 Gaming'}",
+            "identifier": "nvgpu_620.70.06-November2026-Cloud_Gaming-Linux-Guest-Drivers.zip_hfyfd4xy",
+            "mediatype": "software",
+            "name": "620.70.06-November2026-Cloud_Gaming-Linux-Guest-Drivers.zip",
+            "platformname": "Linux",
+            "publicdate": "2026-12-21 22:58:42",
+            "releasedate": "2026-12-04",
+            "title": "620.70.06-November2026-Cloud_Gaming-Linux-Guest-Drivers.zip",
+            "uploader": "nvidiavgpuarchive@protonmail.com"
+        },
+        "meta": {
+            "downloadId": "ec5405698ff7b54370cc5d1f7f0a0528",
+            "description": "620.70.06-November2026-Cloud_Gaming-Linux-Guest-Drivers.zip",
+            "name": "620.70.06-November2026-Cloud_Gaming-Linux-Guest-Drivers.zip",
+            "releaseDate": "2026-12-04",
+            "platformName": "Linux",
+            "category": "GamingDriver",
+            "extra": {
+                "content": {
+                    "ChecksumAlgorithm": [
+                        "CRC64NVME"
+                    ],
+                    "ChecksumType": "FULL_OBJECT",
+                    "ETag": "\"ec5405698ff7b54370cc5d1f7f0a0528\"",
+                    "Key": "linux/620.70.06-November2026-Cloud_Gaming-Linux-Guest-Drivers.zip",
+                    "LastModified": "2026-12-04T22:00:25+00:00",
+                    "Size": 553650626,
+                    "StorageClass": "STANDARD"
+                },
+                "type": "S3 Gaming"
+            }
+        },
+        "file": {
+            "size": 553650626,
+            "md5": "ec5405698ff7b54370cc5d1f7f0a0528",
+            "sha1": "28db87c5c10db8ce93bd46bc879c0c9449a6bf11",
+            "sha256": "7e131d77758b6a2393877c950e43f9f5cdbfb28047c63296a6b1e1cbc1f98c1e",
+            "sha512": "45bdc5fddab985584ac013df4ef4288f354d0263f7d2b2a477e88fcb9d07a2530f7089e671182b20c69d0359e063efd89b767a7dbe53d9988ae499fd84b72471",
+            "blake2b": "b2771424f6b463ff4aa20e27d401e5c08c26854843f1a1142575c4f70e132a73d860526848de6ec9d68b3336e2e8990d74aeb712642d9f4c7e1c8666a56afdef",
+            "filenames": [
+                "620.70.06-November2026-Cloud_Gaming-Linux-Guest-Drivers.zip"
+            ]
+        }
+    },
+    "nvgpu_610.88_Cloud_Gaming_win10_win11_server2022_dch_64bit_international.exe_rrf7k9v7": {
+        "identifier": "nvgpu_610.88_Cloud_Gaming_win10_win11_server2022_dch_64bit_international.exe_rrf7k9v7",
+        "ia_meta": {
+            "addeddate": "2026-12-21 22:58:44",
+            "category": "GamingDriver",
+            "checksum-blake2b": "aff86a7ea45c91807238d8328f31399e0ed6c3bae72a35cba21a79c65b06aee9d29f365b3343a3d3af6cbc8250f02e634da74bc16751b00e9edfd7a4663bcafd",
+            "checksum-md5": "ecb9ab86c0b7b2918b8d82bb99f29432",
+            "checksum-sha1": "d00a8f041eae97bedbf5e2f772e3e7a2839b1196",
+            "checksum-sha256": "1a85e9767932fc540e3492c720192189f0200f01c1fe80f27adc7f6aba1df385",
+            "checksum-sha512": "16cb2fd9519058282494624f727f142deeb97f6f232051c6588f6a23c81f88159ddde470e92a95ead4d038bc5ddfea4ba6508c9ef4fd0c021b0515284fe6fdbd",
+            "collection": "open_source_software",
+            "curation": "[curator]validator@archive.org[/curator][date]20261221230808[/date][comment]checked for malware[/comment]",
+            "description": "<p>This item contains a specific version of the NVIDIA vGPU driver for a particular platform, preserved for archival and reference purposes only. You can find metadata for this item below and download options to the right.</p>\n<p><i>Downloading via torrent is encouraged.</i></p>\n<p>For more information about this project and a complete list of all archived drivers, please visit <a href=\"https://github.com/nvidiavgpuarchive/hub\" rel=\"ugc nofollow\">nvidiavgpuarchive/hub</a>.</p>\n<hr />\n",
+            "downloadid": "ecb9ab86c0b7b2918b8d82bb99f29432",
+            "extra": "{'content': {'ChecksumAlgorithm': ['CRC64NVME'], 'ChecksumType': 'FULL_OBJECT', 'ETag': '\"ecb9ab86c0b7b2918b8d82bb99f29432\"', 'Key': 'windows/610.88_Cloud_Gaming_win10_win11_server2022_dch_64bit_international.exe', 'LastModified': '2026-09-10T21:37:19+00:00', 'Size': 769626776, 'StorageClass': 'STANDARD'}, 'type': 'S3 Gaming'}",
+            "identifier": "nvgpu_610.88_Cloud_Gaming_win10_win11_server2022_dch_64bit_international.exe_rrf7k9v7",
+            "mediatype": "software",
+            "name": "610.88_Cloud_Gaming_win10_win11_server2022_dch_64bit_international.exe",
+            "platformname": "Windows",
+            "publicdate": "2026-12-21 22:58:44",
+            "releasedate": "2026-09-10",
+            "title": "610.88_Cloud_Gaming_win10_win11_server2022_dch_64bit_international.exe",
+            "uploader": "nvidiavgpuarchive@protonmail.com"
+        },
+        "meta": {
+            "downloadId": "ecb9ab86c0b7b2918b8d82bb99f29432",
+            "description": "610.88_Cloud_Gaming_win10_win11_server2022_dch_64bit_international.exe",
+            "name": "610.88_Cloud_Gaming_win10_win11_server2022_dch_64bit_international.exe",
+            "releaseDate": "2026-09-10",
+            "platformName": "Windows",
+            "category": "GamingDriver",
+            "extra": {
+                "content": {
+                    "ChecksumAlgorithm": [
+                        "CRC64NVME"
+                    ],
+                    "ChecksumType": "FULL_OBJECT",
+                    "ETag": "\"ecb9ab86c0b7b2918b8d82bb99f29432\"",
+                    "Key": "windows/610.88_Cloud_Gaming_win10_win11_server2022_dch_64bit_international.exe",
+                    "LastModified": "2026-09-10T21:37:19+00:00",
+                    "Size": 769626776,
+                    "StorageClass": "STANDARD"
+                },
+                "type": "S3 Gaming"
+            }
+        },
+        "file": {
+            "size": 769626776,
+            "md5": "ecb9ab86c0b7b2918b8d82bb99f29432",
+            "sha1": "d00a8f041eae97bedbf5e2f772e3e7a2839b1196",
+            "sha256": "1a85e9767932fc540e3492c720192189f0200f01c1fe80f27adc7f6aba1df385",
+            "sha512": "16cb2fd9519058282494624f727f142deeb97f6f232051c6588f6a23c81f88159ddde470e92a95ead4d038bc5ddfea4ba6508c9ef4fd0c021b0515284fe6fdbd",
+            "blake2b": "aff86a7ea45c91807238d8328f31399e0ed6c3bae72a35cba21a79c65b06aee9d29f365b3343a3d3af6cbc8250f02e634da74bc16751b00e9edfd7a4663bcafd",
+            "filenames": [
+                "610.88_Cloud_Gaming_win10_win11_server2022_dch_64bit_international.exe"
+            ]
+        }
     }
 }

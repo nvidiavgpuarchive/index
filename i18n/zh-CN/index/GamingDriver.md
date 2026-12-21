@@ -5,8 +5,8 @@
 
 | 平台名称 | 最后更新 |  数量 | | 
 |---|:-------:|:-------:|:----:| 
-| Linux | 2026-05-29|   61 |  [浏览](/i18n/zh-CN/index/GamingDriver/Linux.md) |
-| Windows | 2026-05-29|   62 |  [浏览](/i18n/zh-CN/index/GamingDriver/Windows.md) |
+| Linux | 2026-12-04|   66 |  [浏览](/i18n/zh-CN/index/GamingDriver/Linux.md) |
+| Windows | 2026-12-04|   67 |  [浏览](/i18n/zh-CN/index/GamingDriver/Windows.md) |
 
 
 

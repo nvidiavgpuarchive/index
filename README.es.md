@@ -3,8 +3,8 @@
   <br/>
   <p><i> NVIDIA vGPU Archive es un proyecto inspirado en <a href = "https://msdn.itellyou.cn/" >MSDN ITellYou</a> </i></p>
 
-<img src="https://flat.badgen.net/static/%C3%9Altima actualizaci%C3%B3n/2026-12-04/green" /> <img src="https://flat.badgen.net/static/Tama%C3%B1o total/2.75 TB/red" /> <img src="https://flat.badgen.net/static/Proporci%C3%B3n de duplicados/10.44%25/orange" />  
-<img src="https://flat.badgen.net/static/Controladores/1726/blue" /> <img src="https://flat.badgen.net/static/Controladores de cloud gaming/123/purple" /> <img src="https://flat.badgen.net/static/Otros archivos/192/black" /> 
+<img src="https://flat.badgen.net/static/%C3%9Altima actualizaci%C3%B3n/2026-12-04/green" /> <img src="https://flat.badgen.net/static/Tama%C3%B1o total/2.76 TB/red" /> <img src="https://flat.badgen.net/static/Proporci%C3%B3n de duplicados/10.48%25/orange" />  
+<img src="https://flat.badgen.net/static/Controladores/1726/blue" /> <img src="https://flat.badgen.net/static/Controladores de cloud gaming/133/purple" /> <img src="https://flat.badgen.net/static/Otros archivos/192/black" /> 
 
 [English](/README.md) · [简体中文](/README.zh-CN.md) · [Français](/README.fr.md) · **Español** · [Русский](/README.ru.md)
 
@@ -80,6 +80,6 @@ Estos controladores proceden de la [lista pública de controladores de juegos en
 
 | Plataforma | Última actualización |   Última entrada |  Cantidad | | 
 |---|:-------:|:-------:|:----:|:---:|  
-| Linux | 2026-05-29|    [Ver la más reciente](/i18n/es/details/3ec58f_610.43.02-May2026-Cloud_Gaming-Linux-Guest-Drivers.zip.md) |  61 |  [Explorar](/i18n/es/index/GamingDriver/Linux.md) |
-| Windows | 2026-05-29|    [Ver la más reciente](/i18n/es/details/495e94_610.47_Cloud_Gaming_win10_win11_server2022_dch_64bit_international.exe.md) |  62 |  [Explorar](/i18n/es/index/GamingDriver/Windows.md) |
+| Linux | 2026-12-04|    [Ver la más reciente](/i18n/es/details/c865b5_620.85.02-December2026-Cloud_Gaming-Linux-Guest-Drivers.zip.md) |  66 |  [Explorar](/i18n/es/index/GamingDriver/Linux.md) |
+| Windows | 2026-12-04|    [Ver la más reciente](/i18n/es/details/2d4932_621.47_Cloud_Gaming_win10_win11_server2022_dch_64bit_international.exe.md) |  67 |  [Explorar](/i18n/es/index/GamingDriver/Windows.md) |
 

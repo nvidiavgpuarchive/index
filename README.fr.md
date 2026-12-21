@@ -3,8 +3,8 @@
   <br/>
   <p><i> NVIDIA vGPU Archive est un projet inspiré par <a href = "https://msdn.itellyou.cn/" >MSDN ITellYou</a> </i></p>
 
-<img src="https://flat.badgen.net/static/Derni%C3%A8re mise %C3%A0 jour/2026-12-04/green" /> <img src="https://flat.badgen.net/static/Taille totale/2.75 TB/red" /> <img src="https://flat.badgen.net/static/Taux de doublons/10.44%25/orange" />  
-<img src="https://flat.badgen.net/static/Pilotes/1726/blue" /> <img src="https://flat.badgen.net/static/Pilotes cloud gaming/123/purple" /> <img src="https://flat.badgen.net/static/Autres fichiers/192/black" /> 
+<img src="https://flat.badgen.net/static/Derni%C3%A8re mise %C3%A0 jour/2026-12-04/green" /> <img src="https://flat.badgen.net/static/Taille totale/2.76 TB/red" /> <img src="https://flat.badgen.net/static/Taux de doublons/10.48%25/orange" />  
+<img src="https://flat.badgen.net/static/Pilotes/1726/blue" /> <img src="https://flat.badgen.net/static/Pilotes cloud gaming/133/purple" /> <img src="https://flat.badgen.net/static/Autres fichiers/192/black" /> 
 
 [English](/README.md) · [简体中文](/README.zh-CN.md) · **Français** · [Español](/README.es.md) · [Русский](/README.ru.md)
 
@@ -80,6 +80,6 @@ Ces pilotes proviennent de la [liste publique des pilotes de jeu sur AWS S3](htt
 
 | Plateforme | Dernière mise à jour |   Dernière entrée |  Nombre | | 
 |---|:-------:|:-------:|:----:|:---:|  
-| Linux | 2026-05-29|    [Voir la plus récente](/i18n/fr/details/3ec58f_610.43.02-May2026-Cloud_Gaming-Linux-Guest-Drivers.zip.md) |  61 |  [Parcourir](/i18n/fr/index/GamingDriver/Linux.md) |
-| Windows | 2026-05-29|    [Voir la plus récente](/i18n/fr/details/495e94_610.47_Cloud_Gaming_win10_win11_server2022_dch_64bit_international.exe.md) |  62 |  [Parcourir](/i18n/fr/index/GamingDriver/Windows.md) |
+| Linux | 2026-12-04|    [Voir la plus récente](/i18n/fr/details/c865b5_620.85.02-December2026-Cloud_Gaming-Linux-Guest-Drivers.zip.md) |  66 |  [Parcourir](/i18n/fr/index/GamingDriver/Linux.md) |
+| Windows | 2026-12-04|    [Voir la plus récente](/i18n/fr/details/2d4932_621.47_Cloud_Gaming_win10_win11_server2022_dch_64bit_international.exe.md) |  67 |  [Parcourir](/i18n/fr/index/GamingDriver/Windows.md) |
 
