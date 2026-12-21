@@ -6,18 +6,18 @@
 
 | **File Size** | **Torrent**  | **HTTP Link** | **Internet Archive** |
 |:-------------:|:------------:|:-------------:|:--------------------:|
-| 856.02 MB |  [Download](https://archive.org/download/nvgpu_nls-4.0.0-bios.zip_d1xd5g1f/nvgpu_nls-4.0.0-bios.zip_d1xd5g1f_archive.torrent)       | [Download](https://archive.org/compress/nvgpu_nls-4.0.0-bios.zip_d1xd5g1f) | [View Page](https://archive.org/details/nvgpu_nls-4.0.0-bios.zip_d1xd5g1f)       |
+| 856.02 MB |  [Download](https://archive.org/download/nvgpu_nls-4.0.0-bios.zip_d1xd5g1f/nvgpu_nls-4.0.0-bios.zip_d1xd5g1f_archive.torrent)       | [Download](https://archive.org/download/nvgpu_nls-4.0.0-bios.zip_d1xd5g1f/nls-4.0.0-bios.zip) | [View Page](https://archive.org/details/nvgpu_nls-4.0.0-bios.zip_d1xd5g1f)       |
 
 #### Meta
 
 <table>
 <tr><td><strong>Name</strong></td><td>DLS 4.0.0 for Containers</td></tr>
-<tr><td><strong>Releasedate</strong></td><td>2026-10-12</td></tr>
-<tr><td><strong>Downloadtype</strong></td><td>Image</td></tr>
-<tr><td><strong>Linktype</strong></td><td>Preferred</td></tr>
-<tr><td><strong>Platformname</strong></td><td>Container</td></tr>
+<tr><td><strong>Release Date</strong></td><td>2026-10-12</td></tr>
+<tr><td><strong>Download Type</strong></td><td>Image</td></tr>
+<tr><td><strong>Link Type</strong></td><td>Preferred</td></tr>
+<tr><td><strong>Platform Name</strong></td><td>Container</td></tr>
 <tr><td><strong>Category</strong></td><td>NonDriver</td></tr>
-<tr><td><strong>Checksumformat</strong></td><td>MD5</td></tr>
+<tr><td><strong>Checksum Format</strong></td><td>MD5</td></tr>
 </table>
 
 #### Zip Content
@@ -163,3 +163,5 @@ nls-4.0.0-bios/upgrade/applicationStartup.sh
 nls-4.0.0-bios/upgrade/upgradeContainer.service
 nls-4.0.0-bios/upgrade/confirm_dls_upgrade.sh
 ```
+
+<sub>Also in: [简体中文](/i18n/zh-CN/details/c691b5_NLS_License_Server_(DLS)_4.0.0_for_Container_Platforms.md) · [Français](/i18n/fr/details/c691b5_NLS_License_Server_(DLS)_4.0.0_for_Container_Platforms.md) · [Español](/i18n/es/details/c691b5_NLS_License_Server_(DLS)_4.0.0_for_Container_Platforms.md) · [Русский](/i18n/ru/details/c691b5_NLS_License_Server_(DLS)_4.0.0_for_Container_Platforms.md)</sub>

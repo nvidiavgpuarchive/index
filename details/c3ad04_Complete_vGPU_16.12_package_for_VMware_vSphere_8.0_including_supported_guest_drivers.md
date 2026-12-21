@@ -1,27 +1,27 @@
 
-[Driver](/README.md)  >  [VMware vSphere](/index/Driver/VMware_vSphere.md)  >  [platformVersion : 8](/index/Driver/VMware_vSphere/8.md)  >  **Complete vGPU 16.12 package for VMware vSphere 8.0 including supported guest drivers**
+[Driver](/README.md)  >  [VMware vSphere](/index/Driver/VMware_vSphere.md)  >  [Platform Version : 8](/index/Driver/VMware_vSphere/8.md)  >  **Complete vGPU 16.12 package for VMware vSphere 8.0 including supported guest drivers**
 
 
 ### NVIDIA-GRID-vSphere-8.0-535.274.03-535.274.02-539.56.zip
 
 | **File Size** | **Torrent**  | **HTTP Link** | **Internet Archive** |
 |:-------------:|:------------:|:-------------:|:--------------------:|
-| 1.74 GB |  [Download](https://archive.org/download/nvgpu_NVIDIA-GRID-vSphere-8.0-535.274.03-535.274.02-539.56.zip_h9qianft/nvgpu_NVIDIA-GRID-vSphere-8.0-535.274.03-535.274.02-539.56.zip_h9qianft_archive.torrent)       | [Download](https://archive.org/compress/nvgpu_NVIDIA-GRID-vSphere-8.0-535.274.03-535.274.02-539.56.zip_h9qianft) | [View Page](https://archive.org/details/nvgpu_NVIDIA-GRID-vSphere-8.0-535.274.03-535.274.02-539.56.zip_h9qianft)       |
+| 1.74 GB |  [Download](https://archive.org/download/nvgpu_NVIDIA-GRID-vSphere-8.0-535.274.03-535.274.02-539.56.zip_h9qianft/nvgpu_NVIDIA-GRID-vSphere-8.0-535.274.03-535.274.02-539.56.zip_h9qianft_archive.torrent)       | [Download](https://archive.org/download/nvgpu_NVIDIA-GRID-vSphere-8.0-535.274.03-535.274.02-539.56.zip_h9qianft/NVIDIA-GRID-vSphere-8.0-535.274.03-535.274.02-539.56.zip) | [View Page](https://archive.org/details/nvgpu_NVIDIA-GRID-vSphere-8.0-535.274.03-535.274.02-539.56.zip_h9qianft)       |
 
 #### Meta
 
 <table>
 <tr><td><strong>Name</strong></td><td>vGPU Driver</td></tr>
-<tr><td><strong>Releasedate</strong></td><td>2025-09-30</td></tr>
+<tr><td><strong>Release Date</strong></td><td>2025-09-30</td></tr>
 <tr><td><strong>Version</strong></td><td>16.12</td></tr>
-<tr><td><strong>Downloadtype</strong></td><td>Image</td></tr>
-<tr><td><strong>Linktype</strong></td><td>Preferred</td></tr>
-<tr><td><strong>Platformname</strong></td><td>VMware vSphere</td></tr>
-<tr><td><strong>Platformversion</strong></td><td>8</td></tr>
-<tr><td><strong>Productname</strong></td><td>vGPU</td></tr>
+<tr><td><strong>Download Type</strong></td><td>Image</td></tr>
+<tr><td><strong>Link Type</strong></td><td>Preferred</td></tr>
+<tr><td><strong>Platform Name</strong></td><td>VMware vSphere</td></tr>
+<tr><td><strong>Platform Version</strong></td><td>8</td></tr>
+<tr><td><strong>Product Name</strong></td><td>vGPU</td></tr>
 <tr><td><strong>Category</strong></td><td>Driver</td></tr>
-<tr><td><strong>Checksumformat</strong></td><td>SHA256</td></tr>
-<tr><td><strong>Productfamilies</strong></td><td><code>['vGPU']</code></td></tr>
+<tr><td><strong>Checksum Format</strong></td><td>SHA256</td></tr>
+<tr><td><strong>Product Families</strong></td><td><code>['vGPU']</code></td></tr>
 </table>
 
 #### Zip Content
@@ -47,3 +47,5 @@ Signing_Keys/
 Signing_Keys/vgpu_debian_publickey.pub
 Signing_Keys/vgpu_rpm_publickey.pub
 ```
+
+<sub>Also in: [简体中文](/i18n/zh-CN/details/c3ad04_Complete_vGPU_16.12_package_for_VMware_vSphere_8.0_including_supported_guest_drivers.md) · [Français](/i18n/fr/details/c3ad04_Complete_vGPU_16.12_package_for_VMware_vSphere_8.0_including_supported_guest_drivers.md) · [Español](/i18n/es/details/c3ad04_Complete_vGPU_16.12_package_for_VMware_vSphere_8.0_including_supported_guest_drivers.md) · [Русский](/i18n/ru/details/c3ad04_Complete_vGPU_16.12_package_for_VMware_vSphere_8.0_including_supported_guest_drivers.md)</sub>

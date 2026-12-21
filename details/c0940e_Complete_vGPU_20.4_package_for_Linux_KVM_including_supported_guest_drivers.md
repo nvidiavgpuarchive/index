@@ -6,22 +6,22 @@
 
 | **File Size** | **Torrent**  | **HTTP Link** | **Internet Archive** |
 |:-------------:|:------------:|:-------------:|:--------------------:|
-| 2.28 GB |  [Download](https://archive.org/download/nvgpu_NVIDIA-GRID-Linux-KVM-595.112.08-595.112.13-597.30.zip_stph5ur9/nvgpu_NVIDIA-GRID-Linux-KVM-595.112.08-595.112.13-597.30.zip_stph5ur9_archive.torrent)       | [Download](https://archive.org/compress/nvgpu_NVIDIA-GRID-Linux-KVM-595.112.08-595.112.13-597.30.zip_stph5ur9) | [View Page](https://archive.org/details/nvgpu_NVIDIA-GRID-Linux-KVM-595.112.08-595.112.13-597.30.zip_stph5ur9)       |
+| 2.28 GB |  [Download](https://archive.org/download/nvgpu_NVIDIA-GRID-Linux-KVM-595.112.08-595.112.13-597.30.zip_stph5ur9/nvgpu_NVIDIA-GRID-Linux-KVM-595.112.08-595.112.13-597.30.zip_stph5ur9_archive.torrent)       | [Download](https://archive.org/download/nvgpu_NVIDIA-GRID-Linux-KVM-595.112.08-595.112.13-597.30.zip_stph5ur9/NVIDIA-GRID-Linux-KVM-595.112.08-595.112.13-597.30.zip) | [View Page](https://archive.org/details/nvgpu_NVIDIA-GRID-Linux-KVM-595.112.08-595.112.13-597.30.zip_stph5ur9)       |
 
 #### Meta
 
 <table>
 <tr><td><strong>Name</strong></td><td>vGPU Driver</td></tr>
-<tr><td><strong>Releasedate</strong></td><td>2026-11-23</td></tr>
+<tr><td><strong>Release Date</strong></td><td>2026-11-23</td></tr>
 <tr><td><strong>Version</strong></td><td>20.4</td></tr>
-<tr><td><strong>Downloadtype</strong></td><td>Image</td></tr>
-<tr><td><strong>Linktype</strong></td><td>Preferred</td></tr>
-<tr><td><strong>Platformname</strong></td><td>Linux KVM</td></tr>
-<tr><td><strong>Platformversion</strong></td><td>All Supported</td></tr>
-<tr><td><strong>Productname</strong></td><td>vGPU</td></tr>
+<tr><td><strong>Download Type</strong></td><td>Image</td></tr>
+<tr><td><strong>Link Type</strong></td><td>Preferred</td></tr>
+<tr><td><strong>Platform Name</strong></td><td>Linux KVM</td></tr>
+<tr><td><strong>Platform Version</strong></td><td>All Supported</td></tr>
+<tr><td><strong>Product Name</strong></td><td>vGPU</td></tr>
 <tr><td><strong>Category</strong></td><td>Driver</td></tr>
-<tr><td><strong>Checksumformat</strong></td><td>SHA256</td></tr>
-<tr><td><strong>Productfamilies</strong></td><td><code>['vGPU']</code></td></tr>
+<tr><td><strong>Checksum Format</strong></td><td>SHA256</td></tr>
+<tr><td><strong>Product Families</strong></td><td><code>['vGPU']</code></td></tr>
 </table>
 
 #### Zip Content
@@ -45,3 +45,5 @@ Signing_Keys/
 Signing_Keys/vgpu_debian_publickey.pub
 Signing_Keys/vgpu_rpm_publickey.pub
 ```
+
+<sub>Also in: [简体中文](/i18n/zh-CN/details/c0940e_Complete_vGPU_20.4_package_for_Linux_KVM_including_supported_guest_drivers.md) · [Français](/i18n/fr/details/c0940e_Complete_vGPU_20.4_package_for_Linux_KVM_including_supported_guest_drivers.md) · [Español](/i18n/es/details/c0940e_Complete_vGPU_20.4_package_for_Linux_KVM_including_supported_guest_drivers.md) · [Русский](/i18n/ru/details/c0940e_Complete_vGPU_20.4_package_for_Linux_KVM_including_supported_guest_drivers.md)</sub>

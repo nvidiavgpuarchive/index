@@ -6,16 +6,16 @@
 
 | **File Size** | **Torrent**  | **HTTP Link** | **Internet Archive** |
 |:-------------:|:------------:|:-------------:|:--------------------:|
-| 565.33 MB |  [Download](https://archive.org/download/nvgpu_nls-3.2.0-bios-Hybrid-RHEL-8.zip/nvgpu_nls-3.2.0-bios-Hybrid-RHEL-8.zip_archive.torrent)       | [Download](https://archive.org/compress/nvgpu_nls-3.2.0-bios-Hybrid-RHEL-8.zip) | [View Page](https://archive.org/details/nvgpu_nls-3.2.0-bios-Hybrid-RHEL-8.zip)       |
+| 565.33 MB |  [Download](https://archive.org/download/nvgpu_nls-3.2.0-bios-Hybrid-RHEL-8.zip/nvgpu_nls-3.2.0-bios-Hybrid-RHEL-8.zip_archive.torrent)       | [Download](https://archive.org/download/nvgpu_nls-3.2.0-bios-Hybrid-RHEL-8.zip/nls-3.2.0-bios-Hybrid-RHEL-8.zip) | [View Page](https://archive.org/details/nvgpu_nls-3.2.0-bios-Hybrid-RHEL-8.zip)       |
 
 #### Meta
 
 <table>
 <tr><td><strong>Name</strong></td><td>DLS 3.2 Appliance as a Container for RHEL 8 OS</td></tr>
-<tr><td><strong>Releasedate</strong></td><td>2023-10-27</td></tr>
-<tr><td><strong>Downloadtype</strong></td><td>Image</td></tr>
-<tr><td><strong>Linktype</strong></td><td>Preferred</td></tr>
-<tr><td><strong>Platformname</strong></td><td>Red Hat Enterprise Linux OS</td></tr>
+<tr><td><strong>Release Date</strong></td><td>2023-10-27</td></tr>
+<tr><td><strong>Download Type</strong></td><td>Image</td></tr>
+<tr><td><strong>Link Type</strong></td><td>Preferred</td></tr>
+<tr><td><strong>Platform Name</strong></td><td>Red Hat Enterprise Linux OS</td></tr>
 <tr><td><strong>Category</strong></td><td>NonDriver</td></tr>
 </table>
 
@@ -51,3 +51,5 @@ appliance_rhel_8/installAppliance.sh
 appliance_rhel_8/Readme.MD
 appliance_rhel_8/VERSION
 ```
+
+<sub>Also in: [简体中文](/i18n/zh-CN/details/2d808c_NLS_License_Server_(DLS)_3.2_-_Container_with_Orchestrator_Platform_for_Red_Hat_Enterprise_Linux_8_OS.md) · [Français](/i18n/fr/details/2d808c_NLS_License_Server_(DLS)_3.2_-_Container_with_Orchestrator_Platform_for_Red_Hat_Enterprise_Linux_8_OS.md) · [Español](/i18n/es/details/2d808c_NLS_License_Server_(DLS)_3.2_-_Container_with_Orchestrator_Platform_for_Red_Hat_Enterprise_Linux_8_OS.md) · [Русский](/i18n/ru/details/2d808c_NLS_License_Server_(DLS)_3.2_-_Container_with_Orchestrator_Platform_for_Red_Hat_Enterprise_Linux_8_OS.md)</sub>

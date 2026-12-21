@@ -6,16 +6,16 @@
 
 | **File Size** | **Torrent**  | **HTTP Link** | **Internet Archive** |
 |:-------------:|:------------:|:-------------:|:--------------------:|
-| 368.15 MB |  [Download](https://archive.org/download/nvgpu_nls-2.0.1-bios.zip/nvgpu_nls-2.0.1-bios.zip_archive.torrent)       | [Download](https://archive.org/compress/nvgpu_nls-2.0.1-bios.zip) | [View Page](https://archive.org/details/nvgpu_nls-2.0.1-bios.zip)       |
+| 368.15 MB |  [Download](https://archive.org/download/nvgpu_nls-2.0.1-bios.zip/nvgpu_nls-2.0.1-bios.zip_archive.torrent)       | [Download](https://archive.org/download/nvgpu_nls-2.0.1-bios.zip/nls-2.0.1-bios.zip) | [View Page](https://archive.org/details/nvgpu_nls-2.0.1-bios.zip)       |
 
 #### Meta
 
 <table>
 <tr><td><strong>Name</strong></td><td>DLS 2.0.1 for Containers</td></tr>
-<tr><td><strong>Releasedate</strong></td><td>2022-08-29</td></tr>
-<tr><td><strong>Downloadtype</strong></td><td>Image</td></tr>
-<tr><td><strong>Linktype</strong></td><td>Current</td></tr>
-<tr><td><strong>Platformname</strong></td><td>DLS 2.0.1 Container</td></tr>
+<tr><td><strong>Release Date</strong></td><td>2022-08-29</td></tr>
+<tr><td><strong>Download Type</strong></td><td>Image</td></tr>
+<tr><td><strong>Link Type</strong></td><td>Current</td></tr>
+<tr><td><strong>Platform Name</strong></td><td>DLS 2.0.1 Container</td></tr>
 <tr><td><strong>Category</strong></td><td>NonDriver</td></tr>
 </table>
 
@@ -40,3 +40,5 @@ nls-2.0.1-bios/kubernetes/components/rabbitmq-data-persistentvolumeclaim.yaml
 nls-2.0.1-bios/kubernetes/nls-si-0-deployment.yaml
 nls-2.0.1-bios/kubernetes/postgres-nls-si-0-deployment.yaml
 ```
+
+<sub>Also in: [简体中文](/i18n/zh-CN/details/80bb39_NLS_License_Server_(DLS)_2.0.1_for_Container_Platforms.md) · [Français](/i18n/fr/details/80bb39_NLS_License_Server_(DLS)_2.0.1_for_Container_Platforms.md) · [Español](/i18n/es/details/80bb39_NLS_License_Server_(DLS)_2.0.1_for_Container_Platforms.md) · [Русский](/i18n/ru/details/80bb39_NLS_License_Server_(DLS)_2.0.1_for_Container_Platforms.md)</sub>

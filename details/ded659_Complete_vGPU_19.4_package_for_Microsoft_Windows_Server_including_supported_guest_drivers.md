@@ -6,22 +6,22 @@
 
 | **File Size** | **Torrent**  | **HTTP Link** | **Internet Archive** |
 |:-------------:|:------------:|:-------------:|:--------------------:|
-| 2.29 GB |  [Download](https://archive.org/download/nvgpu_NVIDIA-GRID-Windows_Server_Host-580.126.09-582.16.zip_j0585qm2/nvgpu_NVIDIA-GRID-Windows_Server_Host-580.126.09-582.16.zip_j0585qm2_archive.torrent)       | [Download](https://archive.org/compress/nvgpu_NVIDIA-GRID-Windows_Server_Host-580.126.09-582.16.zip_j0585qm2) | [View Page](https://archive.org/details/nvgpu_NVIDIA-GRID-Windows_Server_Host-580.126.09-582.16.zip_j0585qm2)       |
+| 2.29 GB |  [Download](https://archive.org/download/nvgpu_NVIDIA-GRID-Windows_Server_Host-580.126.09-582.16.zip_j0585qm2/nvgpu_NVIDIA-GRID-Windows_Server_Host-580.126.09-582.16.zip_j0585qm2_archive.torrent)       | [Download](https://archive.org/download/nvgpu_NVIDIA-GRID-Windows_Server_Host-580.126.09-582.16.zip_j0585qm2/NVIDIA-GRID-Windows_Server_Host-580.126.09-582.16.zip) | [View Page](https://archive.org/details/nvgpu_NVIDIA-GRID-Windows_Server_Host-580.126.09-582.16.zip_j0585qm2)       |
 
 #### Meta
 
 <table>
 <tr><td><strong>Name</strong></td><td>vGPU Driver</td></tr>
-<tr><td><strong>Releasedate</strong></td><td>2026-01-13</td></tr>
+<tr><td><strong>Release Date</strong></td><td>2026-01-13</td></tr>
 <tr><td><strong>Version</strong></td><td>19.4</td></tr>
-<tr><td><strong>Downloadtype</strong></td><td>Image</td></tr>
-<tr><td><strong>Linktype</strong></td><td>Preferred</td></tr>
-<tr><td><strong>Platformname</strong></td><td>Microsoft Windows Server</td></tr>
-<tr><td><strong>Platformversion</strong></td><td>All Supported</td></tr>
-<tr><td><strong>Productname</strong></td><td>vGPU</td></tr>
+<tr><td><strong>Download Type</strong></td><td>Image</td></tr>
+<tr><td><strong>Link Type</strong></td><td>Preferred</td></tr>
+<tr><td><strong>Platform Name</strong></td><td>Microsoft Windows Server</td></tr>
+<tr><td><strong>Platform Version</strong></td><td>All Supported</td></tr>
+<tr><td><strong>Product Name</strong></td><td>vGPU</td></tr>
 <tr><td><strong>Category</strong></td><td>Driver</td></tr>
-<tr><td><strong>Checksumformat</strong></td><td>SHA256</td></tr>
-<tr><td><strong>Productfamilies</strong></td><td><code>['vGPU']</code></td></tr>
+<tr><td><strong>Checksum Format</strong></td><td>SHA256</td></tr>
+<tr><td><strong>Product Families</strong></td><td><code>['vGPU']</code></td></tr>
 </table>
 
 #### Zip Content
@@ -68,3 +68,5 @@ Signing_Keys/
 Signing_Keys/vgpu_debian_publickey.pub
 Signing_Keys/vgpu_rpm_publickey.pub
 ```
+
+<sub>Also in: [简体中文](/i18n/zh-CN/details/ded659_Complete_vGPU_19.4_package_for_Microsoft_Windows_Server_including_supported_guest_drivers.md) · [Français](/i18n/fr/details/ded659_Complete_vGPU_19.4_package_for_Microsoft_Windows_Server_including_supported_guest_drivers.md) · [Español](/i18n/es/details/ded659_Complete_vGPU_19.4_package_for_Microsoft_Windows_Server_including_supported_guest_drivers.md) · [Русский](/i18n/ru/details/ded659_Complete_vGPU_19.4_package_for_Microsoft_Windows_Server_including_supported_guest_drivers.md)</sub>

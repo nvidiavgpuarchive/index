@@ -3,7 +3,7 @@
 
 
 
-| Description | Platform | Release Date | Actions |
+| Description | Platform Name | Release Date | Actions |
 | --- | --- | --- | :---: |
 | vGPUSW-497.09-Nov2021-vGaming-Windows-Guest-Drivers.zip | Windows | 2022-04-06 | [View Details](/details/0325c4_vGPUSW-497.09-Nov2021-vGaming-Windows-Guest-Drivers.zip.md) |
 | vGPUSW-471.96-August2021-vGaming-Windows-Guest-Drivers.zip | Windows | 2021-12-01 | [View Details](/details/b80975_vGPUSW-471.96-August2021-vGaming-Windows-Guest-Drivers.zip.md) |
@@ -67,3 +67,7 @@
 | 441.66_grid_vgaming_server2008R2_server2012R2_64bit_international.exe | Windows | 2020-01-06 | [View Details](/details/ceaebe_441.66_grid_vgaming_server2008R2_server2012R2_64bit_international.exe.md) |
 | 441.12_grid_vgaming_server2016_server2019_64bit_international.exe | Windows | 2019-12-19 | [View Details](/details/d3b202_441.12_grid_vgaming_server2016_server2019_64bit_international.exe.md) |
 | 441.12_grid_vgaming_server2008R2_server2012R2_64bit_international.exe | Windows | 2019-12-19 | [View Details](/details/06c2df_441.12_grid_vgaming_server2008R2_server2012R2_64bit_international.exe.md) |
+
+
+
+<sub>Also in: [简体中文](/i18n/zh-CN/index/GamingDriver/Windows.md) · [Français](/i18n/fr/index/GamingDriver/Windows.md) · [Español](/i18n/es/index/GamingDriver/Windows.md) · [Русский](/i18n/ru/index/GamingDriver/Windows.md)</sub>

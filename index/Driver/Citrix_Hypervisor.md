@@ -3,7 +3,7 @@
 
 
 
-| Platformversion | Last Updated |  Count | | 
+| Platform Version | Last Updated |  Count | | 
 |---|:-------:|:-------:|:----:| 
 | 8.2 | 2025-06-17|   64 |  [Browse](/index/Driver/Citrix_Hypervisor/8.2.md) |
 | 8.1 | 2020-11-05|   8 |  [Browse](/index/Driver/Citrix_Hypervisor/8.1.md) |
@@ -16,3 +16,7 @@
 | 7.1 | 2022-02-02|   54 |  [Browse](/index/Driver/Citrix_Hypervisor/7.1.md) |
 | 7.0 | 2021-04-30|   47 |  [Browse](/index/Driver/Citrix_Hypervisor/7.0.md) |
 | 6.5 | 2018-05-09|   6 |  [Browse](/index/Driver/Citrix_Hypervisor/6.5.md) |
+
+
+
+<sub>Also in: [简体中文](/i18n/zh-CN/index/Driver/Citrix_Hypervisor.md) · [Français](/i18n/fr/index/Driver/Citrix_Hypervisor.md) · [Español](/i18n/es/index/Driver/Citrix_Hypervisor.md) · [Русский](/i18n/ru/index/Driver/Citrix_Hypervisor.md)</sub>

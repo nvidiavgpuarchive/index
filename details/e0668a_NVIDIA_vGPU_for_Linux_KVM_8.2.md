@@ -6,18 +6,18 @@
 
 | **File Size** | **Torrent**  | **HTTP Link** | **Internet Archive** |
 |:-------------:|:------------:|:-------------:|:--------------------:|
-| 857.13 MB |  [Download](https://archive.org/download/nvgpu_NVIDIA-GRID-Linux-KVM-450.55-450.51.05-451.48.zip/nvgpu_NVIDIA-GRID-Linux-KVM-450.55-450.51.05-451.48.zip_archive.torrent)       | [Download](https://archive.org/compress/nvgpu_NVIDIA-GRID-Linux-KVM-450.55-450.51.05-451.48.zip) | [View Page](https://archive.org/details/nvgpu_NVIDIA-GRID-Linux-KVM-450.55-450.51.05-451.48.zip)       |
+| 857.13 MB |  [Download](https://archive.org/download/nvgpu_NVIDIA-GRID-Linux-KVM-450.55-450.51.05-451.48.zip/nvgpu_NVIDIA-GRID-Linux-KVM-450.55-450.51.05-451.48.zip_archive.torrent)       | [Download](https://archive.org/download/nvgpu_NVIDIA-GRID-Linux-KVM-450.55-450.51.05-451.48.zip/NVIDIA-GRID-Linux-KVM-450.55-450.51.05-451.48.zip) | [View Page](https://archive.org/details/nvgpu_NVIDIA-GRID-Linux-KVM-450.55-450.51.05-451.48.zip)       |
 
 #### Meta
 
 <table>
 <tr><td><strong>Name</strong></td><td>vGPU+422:448 Driver</td></tr>
-<tr><td><strong>Releasedate</strong></td><td>2020-07-08</td></tr>
+<tr><td><strong>Release Date</strong></td><td>2020-07-08</td></tr>
 <tr><td><strong>Version</strong></td><td>11.0</td></tr>
-<tr><td><strong>Downloadtype</strong></td><td>Image</td></tr>
-<tr><td><strong>Linktype</strong></td><td>Current</td></tr>
-<tr><td><strong>Platformname</strong></td><td>Linux KVM</td></tr>
-<tr><td><strong>Platformversion</strong></td><td>8.2</td></tr>
+<tr><td><strong>Download Type</strong></td><td>Image</td></tr>
+<tr><td><strong>Link Type</strong></td><td>Current</td></tr>
+<tr><td><strong>Platform Name</strong></td><td>Linux KVM</td></tr>
+<tr><td><strong>Platform Version</strong></td><td>8.2</td></tr>
 <tr><td><strong>Category</strong></td><td>NonDriver</td></tr>
 </table>
 
@@ -37,3 +37,5 @@
 NVIDIA-Linux-x86_64-450.51.05-grid.run
 NVIDIA-Linux-x86_64-450.55-vgpu-kvm.run
 ```
+
+<sub>Also in: [简体中文](/i18n/zh-CN/details/e0668a_NVIDIA_vGPU_for_Linux_KVM_8.2.md) · [Français](/i18n/fr/details/e0668a_NVIDIA_vGPU_for_Linux_KVM_8.2.md) · [Español](/i18n/es/details/e0668a_NVIDIA_vGPU_for_Linux_KVM_8.2.md) · [Русский](/i18n/ru/details/e0668a_NVIDIA_vGPU_for_Linux_KVM_8.2.md)</sub>

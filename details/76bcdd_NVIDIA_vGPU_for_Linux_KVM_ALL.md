@@ -6,21 +6,21 @@
 
 | **File Size** | **Torrent**  | **HTTP Link** | **Internet Archive** |
 |:-------------:|:------------:|:-------------:|:--------------------:|
-| 1.04 GB |  [Download](https://archive.org/download/nvgpu_NVIDIA-GRID-RHEL-7.5-390.57-391.58.zip/nvgpu_NVIDIA-GRID-RHEL-7.5-390.57-391.58.zip_archive.torrent)       | [Download](https://archive.org/compress/nvgpu_NVIDIA-GRID-RHEL-7.5-390.57-391.58.zip) | [View Page](https://archive.org/details/nvgpu_NVIDIA-GRID-RHEL-7.5-390.57-391.58.zip)       |
+| 1.04 GB |  [Download](https://archive.org/download/nvgpu_NVIDIA-GRID-RHEL-7.5-390.57-391.58.zip/nvgpu_NVIDIA-GRID-RHEL-7.5-390.57-391.58.zip_archive.torrent)       | [Download](https://archive.org/download/nvgpu_NVIDIA-GRID-RHEL-7.5-390.57-391.58.zip/NVIDIA-GRID-RHEL-7.5-390.57-391.58.zip) | [View Page](https://archive.org/details/nvgpu_NVIDIA-GRID-RHEL-7.5-390.57-391.58.zip)       |
 
 #### Meta
 
 <table>
 <tr><td><strong>Name</strong></td><td>vGPU Driver</td></tr>
-<tr><td><strong>Releasedate</strong></td><td>2018-05-15</td></tr>
+<tr><td><strong>Release Date</strong></td><td>2018-05-15</td></tr>
 <tr><td><strong>Version</strong></td><td>6.1</td></tr>
-<tr><td><strong>Downloadtype</strong></td><td>Image</td></tr>
-<tr><td><strong>Linktype</strong></td><td>Current</td></tr>
-<tr><td><strong>Platformname</strong></td><td>Linux KVM</td></tr>
-<tr><td><strong>Platformversion</strong></td><td>All Supported</td></tr>
-<tr><td><strong>Productname</strong></td><td>vGPU</td></tr>
+<tr><td><strong>Download Type</strong></td><td>Image</td></tr>
+<tr><td><strong>Link Type</strong></td><td>Current</td></tr>
+<tr><td><strong>Platform Name</strong></td><td>Linux KVM</td></tr>
+<tr><td><strong>Platform Version</strong></td><td>All Supported</td></tr>
+<tr><td><strong>Product Name</strong></td><td>vGPU</td></tr>
 <tr><td><strong>Category</strong></td><td>Driver</td></tr>
-<tr><td><strong>Productfamilies</strong></td><td><code>['vGPU']</code></td></tr>
+<tr><td><strong>Product Families</strong></td><td><code>['vGPU']</code></td></tr>
 </table>
 
 #### Zip Content
@@ -42,3 +42,5 @@
 NVIDIA-Linux-x86_64-390.57-grid.run
 NVIDIA-vGPU-rhel-7.5-390.57.x86_64.rpm
 ```
+
+<sub>Also in: [简体中文](/i18n/zh-CN/details/76bcdd_NVIDIA_vGPU_for_Linux_KVM_ALL.md) · [Français](/i18n/fr/details/76bcdd_NVIDIA_vGPU_for_Linux_KVM_ALL.md) · [Español](/i18n/es/details/76bcdd_NVIDIA_vGPU_for_Linux_KVM_ALL.md) · [Русский](/i18n/ru/details/76bcdd_NVIDIA_vGPU_for_Linux_KVM_ALL.md)</sub>

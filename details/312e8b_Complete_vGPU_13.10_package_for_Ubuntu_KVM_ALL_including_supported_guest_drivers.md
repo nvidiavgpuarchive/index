@@ -6,21 +6,21 @@
 
 | **File Size** | **Torrent**  | **HTTP Link** | **Internet Archive** |
 |:-------------:|:------------:|:-------------:|:--------------------:|
-| 839.00 MB |  [Download](https://archive.org/download/nvgpu_NVIDIA-GRID-Ubuntu-KVM-470.239.01-470.239.06-474.82.zip/nvgpu_NVIDIA-GRID-Ubuntu-KVM-470.239.01-470.239.06-474.82.zip_archive.torrent)       | [Download](https://archive.org/compress/nvgpu_NVIDIA-GRID-Ubuntu-KVM-470.239.01-470.239.06-474.82.zip) | [View Page](https://archive.org/details/nvgpu_NVIDIA-GRID-Ubuntu-KVM-470.239.01-470.239.06-474.82.zip)       |
+| 839.00 MB |  [Download](https://archive.org/download/nvgpu_NVIDIA-GRID-Ubuntu-KVM-470.239.01-470.239.06-474.82.zip/nvgpu_NVIDIA-GRID-Ubuntu-KVM-470.239.01-470.239.06-474.82.zip_archive.torrent)       | [Download](https://archive.org/download/nvgpu_NVIDIA-GRID-Ubuntu-KVM-470.239.01-470.239.06-474.82.zip/NVIDIA-GRID-Ubuntu-KVM-470.239.01-470.239.06-474.82.zip) | [View Page](https://archive.org/details/nvgpu_NVIDIA-GRID-Ubuntu-KVM-470.239.01-470.239.06-474.82.zip)       |
 
 #### Meta
 
 <table>
 <tr><td><strong>Name</strong></td><td>vGPU Driver</td></tr>
-<tr><td><strong>Releasedate</strong></td><td>2024-02-22</td></tr>
+<tr><td><strong>Release Date</strong></td><td>2024-02-22</td></tr>
 <tr><td><strong>Version</strong></td><td>13.10</td></tr>
-<tr><td><strong>Downloadtype</strong></td><td>Image</td></tr>
-<tr><td><strong>Linktype</strong></td><td>Current</td></tr>
-<tr><td><strong>Platformname</strong></td><td>Ubuntu KVM</td></tr>
-<tr><td><strong>Platformversion</strong></td><td>All Supported</td></tr>
-<tr><td><strong>Productname</strong></td><td>vGPU</td></tr>
+<tr><td><strong>Download Type</strong></td><td>Image</td></tr>
+<tr><td><strong>Link Type</strong></td><td>Current</td></tr>
+<tr><td><strong>Platform Name</strong></td><td>Ubuntu KVM</td></tr>
+<tr><td><strong>Platform Version</strong></td><td>All Supported</td></tr>
+<tr><td><strong>Product Name</strong></td><td>vGPU</td></tr>
 <tr><td><strong>Category</strong></td><td>Driver</td></tr>
-<tr><td><strong>Productfamilies</strong></td><td><code>['vGPU']</code></td></tr>
+<tr><td><strong>Product Families</strong></td><td><code>['vGPU']</code></td></tr>
 </table>
 
 #### Zip Content
@@ -42,3 +42,5 @@ Host_Drivers/nvidia-vgpu-ubuntu-470_470.239.01_amd64.deb
 Signing_Keys/
 Signing_Keys/vgpu_debian_publickey.pub
 ```
+
+<sub>Also in: [简体中文](/i18n/zh-CN/details/312e8b_Complete_vGPU_13.10_package_for_Ubuntu_KVM_ALL_including_supported_guest_drivers.md) · [Français](/i18n/fr/details/312e8b_Complete_vGPU_13.10_package_for_Ubuntu_KVM_ALL_including_supported_guest_drivers.md) · [Español](/i18n/es/details/312e8b_Complete_vGPU_13.10_package_for_Ubuntu_KVM_ALL_including_supported_guest_drivers.md) · [Русский](/i18n/ru/details/312e8b_Complete_vGPU_13.10_package_for_Ubuntu_KVM_ALL_including_supported_guest_drivers.md)</sub>

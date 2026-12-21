@@ -3,7 +3,7 @@
 
 
 
-| Description | Platform | Release Date | Actions |
+| Description | Platform Name | Release Date | Actions |
 | --- | --- | --- | :---: |
 | NLS License Server (DLS) 4.0.0 for Citrix Hypervisor | Citrix Hypervisor | 2026-10-12 | [View Details](/details/71f3ed_NLS_License_Server_(DLS)_4.0.0_for_Citrix_Hypervisor.md) |
 | NLS License Server (DLS) 3.6.1 for Citrix Hypervisor | Citrix Hypervisor | 2026-04-29 | [View Details](/details/9b83ab_NLS_License_Server_(DLS)_3.6.1_for_Citrix_Hypervisor.md) |
@@ -30,3 +30,7 @@
 | NLS License Server (DLS) 2.0.1 for Citrix Hypervisor | Citrix Hypervisor | 2022-08-29 | [View Details](/details/ebf30c_NLS_License_Server_(DLS)_2.0.1_for_Citrix_Hypervisor.md) |
 | NLS License Server (DLS) 1.1 for Citrix Hypervisor | Citrix Hypervisor | 2022-02-14 | [View Details](/details/25c087_NLS_License_Server_(DLS)_1.1_for_Citrix_Hypervisor.md) |
 | NLS License Server (DLS) 1.0 for Citrix Hypervisor | Citrix Hypervisor | 2021-08-24 | [View Details](/details/b2652f_NLS_License_Server_(DLS)_1.0_for_Citrix_Hypervisor.md) |
+
+
+
+<sub>Also in: [简体中文](/i18n/zh-CN/index/NonDriver/Citrix_Hypervisor.md) · [Français](/i18n/fr/index/NonDriver/Citrix_Hypervisor.md) · [Español](/i18n/es/index/NonDriver/Citrix_Hypervisor.md) · [Русский](/i18n/ru/index/NonDriver/Citrix_Hypervisor.md)</sub>

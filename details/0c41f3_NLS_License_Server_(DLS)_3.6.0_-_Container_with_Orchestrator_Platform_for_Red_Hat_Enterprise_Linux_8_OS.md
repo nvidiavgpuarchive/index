@@ -6,18 +6,18 @@
 
 | **File Size** | **Torrent**  | **HTTP Link** | **Internet Archive** |
 |:-------------:|:------------:|:-------------:|:--------------------:|
-| 558.45 MB |  [Download](https://archive.org/download/nvgpu_nls-3.6.0-bios-RHEL-8-Hybrid.zip_yj1eca7s/nvgpu_nls-3.6.0-bios-RHEL-8-Hybrid.zip_yj1eca7s_archive.torrent)       | [Download](https://archive.org/compress/nvgpu_nls-3.6.0-bios-RHEL-8-Hybrid.zip_yj1eca7s) | [View Page](https://archive.org/details/nvgpu_nls-3.6.0-bios-RHEL-8-Hybrid.zip_yj1eca7s)       |
+| 558.45 MB |  [Download](https://archive.org/download/nvgpu_nls-3.6.0-bios-RHEL-8-Hybrid.zip_yj1eca7s/nvgpu_nls-3.6.0-bios-RHEL-8-Hybrid.zip_yj1eca7s_archive.torrent)       | [Download](https://archive.org/download/nvgpu_nls-3.6.0-bios-RHEL-8-Hybrid.zip_yj1eca7s/nls-3.6.0-bios-RHEL-8-Hybrid.zip) | [View Page](https://archive.org/details/nvgpu_nls-3.6.0-bios-RHEL-8-Hybrid.zip_yj1eca7s)       |
 
 #### Meta
 
 <table>
 <tr><td><strong>Name</strong></td><td>DLS 3.6.0 Appliance as a Container for RHEL 8</td></tr>
-<tr><td><strong>Releasedate</strong></td><td>2026-01-23</td></tr>
-<tr><td><strong>Downloadtype</strong></td><td>Image</td></tr>
-<tr><td><strong>Linktype</strong></td><td>Preferred</td></tr>
-<tr><td><strong>Platformname</strong></td><td>Red Hat Enterprise Linux OS</td></tr>
+<tr><td><strong>Release Date</strong></td><td>2026-01-23</td></tr>
+<tr><td><strong>Download Type</strong></td><td>Image</td></tr>
+<tr><td><strong>Link Type</strong></td><td>Preferred</td></tr>
+<tr><td><strong>Platform Name</strong></td><td>Red Hat Enterprise Linux OS</td></tr>
 <tr><td><strong>Category</strong></td><td>NonDriver</td></tr>
-<tr><td><strong>Checksumformat</strong></td><td>MD5</td></tr>
+<tr><td><strong>Checksum Format</strong></td><td>MD5</td></tr>
 </table>
 
 #### Zip Content
@@ -56,3 +56,5 @@ nls-3.6.0-bios-RHEL-8-Hybrid/applicationStartup.sh
 nls-3.6.0-bios-RHEL-8-Hybrid/VERSION
 nls-3.6.0-bios-RHEL-8-Hybrid/enable_ipv6_when_br_alive.sh
 ```
+
+<sub>Also in: [简体中文](/i18n/zh-CN/details/0c41f3_NLS_License_Server_(DLS)_3.6.0_-_Container_with_Orchestrator_Platform_for_Red_Hat_Enterprise_Linux_8_OS.md) · [Français](/i18n/fr/details/0c41f3_NLS_License_Server_(DLS)_3.6.0_-_Container_with_Orchestrator_Platform_for_Red_Hat_Enterprise_Linux_8_OS.md) · [Español](/i18n/es/details/0c41f3_NLS_License_Server_(DLS)_3.6.0_-_Container_with_Orchestrator_Platform_for_Red_Hat_Enterprise_Linux_8_OS.md) · [Русский](/i18n/ru/details/0c41f3_NLS_License_Server_(DLS)_3.6.0_-_Container_with_Orchestrator_Platform_for_Red_Hat_Enterprise_Linux_8_OS.md)</sub>

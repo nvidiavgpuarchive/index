@@ -6,21 +6,21 @@
 
 | **File Size** | **Torrent**  | **HTTP Link** | **Internet Archive** |
 |:-------------:|:------------:|:-------------:|:--------------------:|
-| 1.70 GB |  [Download](https://archive.org/download/nvgpu_NVIDIA-GRID-Linux-KVM-535.129.03-537.70.zip/nvgpu_NVIDIA-GRID-Linux-KVM-535.129.03-537.70.zip_archive.torrent)       | [Download](https://archive.org/compress/nvgpu_NVIDIA-GRID-Linux-KVM-535.129.03-537.70.zip) | [View Page](https://archive.org/details/nvgpu_NVIDIA-GRID-Linux-KVM-535.129.03-537.70.zip)       |
+| 1.70 GB |  [Download](https://archive.org/download/nvgpu_NVIDIA-GRID-Linux-KVM-535.129.03-537.70.zip/nvgpu_NVIDIA-GRID-Linux-KVM-535.129.03-537.70.zip_archive.torrent)       | [Download](https://archive.org/download/nvgpu_NVIDIA-GRID-Linux-KVM-535.129.03-537.70.zip/NVIDIA-GRID-Linux-KVM-535.129.03-537.70.zip) | [View Page](https://archive.org/details/nvgpu_NVIDIA-GRID-Linux-KVM-535.129.03-537.70.zip)       |
 
 #### Meta
 
 <table>
 <tr><td><strong>Name</strong></td><td>vGPU Driver</td></tr>
-<tr><td><strong>Releasedate</strong></td><td>2023-10-31</td></tr>
+<tr><td><strong>Release Date</strong></td><td>2023-10-31</td></tr>
 <tr><td><strong>Version</strong></td><td>16.2</td></tr>
-<tr><td><strong>Downloadtype</strong></td><td>Image</td></tr>
-<tr><td><strong>Linktype</strong></td><td>Preferred</td></tr>
-<tr><td><strong>Platformname</strong></td><td>Linux KVM</td></tr>
-<tr><td><strong>Platformversion</strong></td><td>All Supported</td></tr>
-<tr><td><strong>Productname</strong></td><td>vGPU</td></tr>
+<tr><td><strong>Download Type</strong></td><td>Image</td></tr>
+<tr><td><strong>Link Type</strong></td><td>Preferred</td></tr>
+<tr><td><strong>Platform Name</strong></td><td>Linux KVM</td></tr>
+<tr><td><strong>Platform Version</strong></td><td>All Supported</td></tr>
+<tr><td><strong>Product Name</strong></td><td>vGPU</td></tr>
 <tr><td><strong>Category</strong></td><td>Driver</td></tr>
-<tr><td><strong>Productfamilies</strong></td><td><code>['vGPU']</code></td></tr>
+<tr><td><strong>Product Families</strong></td><td><code>['vGPU']</code></td></tr>
 </table>
 
 #### Zip Content
@@ -45,3 +45,5 @@ Signing_Keys/
 Signing_Keys/vgpu_debian_publickey.pub
 Signing_Keys/vgpu_rpm_publickey.pub
 ```
+
+<sub>Also in: [简体中文](/i18n/zh-CN/details/400a3c_Complete_vGPU_16.2_package_for_Linux_KVM_ALL_including_supported_guest_drivers.md) · [Français](/i18n/fr/details/400a3c_Complete_vGPU_16.2_package_for_Linux_KVM_ALL_including_supported_guest_drivers.md) · [Español](/i18n/es/details/400a3c_Complete_vGPU_16.2_package_for_Linux_KVM_ALL_including_supported_guest_drivers.md) · [Русский](/i18n/ru/details/400a3c_Complete_vGPU_16.2_package_for_Linux_KVM_ALL_including_supported_guest_drivers.md)</sub>

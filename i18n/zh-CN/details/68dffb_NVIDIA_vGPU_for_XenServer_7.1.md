@@ -1,0 +1,44 @@
+
+[Driver](/README.zh-CN.md)  >  [Citrix XenServer](/i18n/zh-CN/index/Driver/Citrix_XenServer.md)  >  [平台版本 : 7.1](/i18n/zh-CN/index/Driver/Citrix_XenServer/7.1.md)  >  **NVIDIA vGPU for XenServer 7.1**
+
+
+### NVIDIA-GRID-XenServer-7.1-460.107-460.106.00-463.15.zip
+
+| **文件大小** | **种子**  | **HTTP 链接** | **互联网档案馆** |
+|:-------------:|:------------:|:-------------:|:--------------------:|
+| 1.04 GB |  [下载](https://archive.org/download/nvgpu_NVIDIA-GRID-XenServer-7.1-460.107-460.106.00-463.15.zip/nvgpu_NVIDIA-GRID-XenServer-7.1-460.107-460.106.00-463.15.zip_archive.torrent)       | [下载](https://archive.org/download/nvgpu_NVIDIA-GRID-XenServer-7.1-460.107-460.106.00-463.15.zip/NVIDIA-GRID-XenServer-7.1-460.107-460.106.00-463.15.zip) | [查看页面](https://archive.org/details/nvgpu_NVIDIA-GRID-XenServer-7.1-460.107-460.106.00-463.15.zip)       |
+
+#### 元数据
+
+<table>
+<tr><td><strong>名称</strong></td><td>vGPU Driver</td></tr>
+<tr><td><strong>发布日期</strong></td><td>2021-10-26</td></tr>
+<tr><td><strong>版本</strong></td><td>12.4</td></tr>
+<tr><td><strong>下载类型</strong></td><td>Image</td></tr>
+<tr><td><strong>链接类型</strong></td><td>Current</td></tr>
+<tr><td><strong>平台名称</strong></td><td>Citrix XenServer</td></tr>
+<tr><td><strong>平台版本</strong></td><td>7.1</td></tr>
+<tr><td><strong>产品名称</strong></td><td>vGPU</td></tr>
+<tr><td><strong>分类</strong></td><td>Driver</td></tr>
+<tr><td><strong>产品系列</strong></td><td><code>['vGPU']</code></td></tr>
+</table>
+
+#### 压缩包内容
+
+*MD5 校验和: `a348c47db416c41e0ad86622987e4ae8`*
+
+```text
+460.107-460.106.00-463.15-grid-gpumodeswitch-user-guide.pdf
+460.107-460.106.00-463.15-grid-licensing-user-guide.pdf
+460.107-460.106.00-463.15-grid-software-quick-start-guide.pdf
+460.107-460.106.00-463.15-grid-vgpu-release-notes-citrix-xenserver.pdf
+460.107-460.106.00-463.15-grid-vgpu-user-guide.pdf
+460.107-460.106.00-463.15-whats-new-vgpu.pdf
+463.15_grid_server2012R2_64bit_international.exe
+463.15_grid_win10_server2016_server2019_64bit_international.exe
+NVIDIA-Linux-x86_64-460.106.00-grid.run
+NVIDIA-vGPU-xenserver-7.1-460.107.x86_64.iso
+NVIDIA-vGPU-xenserver-7.1-460.107.x86_64.rpm
+```
+
+<sub>其他语言： [English](/details/68dffb_NVIDIA_vGPU_for_XenServer_7.1.md) · [Français](/i18n/fr/details/68dffb_NVIDIA_vGPU_for_XenServer_7.1.md) · [Español](/i18n/es/details/68dffb_NVIDIA_vGPU_for_XenServer_7.1.md) · [Русский](/i18n/ru/details/68dffb_NVIDIA_vGPU_for_XenServer_7.1.md)</sub>

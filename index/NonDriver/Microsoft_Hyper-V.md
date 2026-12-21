@@ -3,7 +3,7 @@
 
 
 
-| Description | Platform | Release Date | Actions |
+| Description | Platform Name | Release Date | Actions |
 | --- | --- | --- | :---: |
 | NLS License Server (DLS) 4.0.0 for Microsoft Hyper-V | Microsoft Hyper-V | 2026-10-12 | [View Details](/details/e18d39_NLS_License_Server_(DLS)_4.0.0_for_Microsoft_Hyper-V.md) |
 | NLS License Server (DLS) 3.6.1 for Microsoft Hyper-V | Microsoft Hyper-V | 2026-04-29 | [View Details](/details/fa895b_NLS_License_Server_(DLS)_3.6.1_for_Microsoft_Hyper-V.md) |
@@ -30,3 +30,7 @@
 | NLS License Server (DLS) 2.0.1 for Microsoft Hyper-V | Microsoft Hyper-V | 2022-08-29 | [View Details](/details/ab8a31_NLS_License_Server_(DLS)_2.0.1_for_Microsoft_Hyper-V.md) |
 | NLS License Server (DLS) 1.1 for Microsoft Hyper-V | Microsoft Hyper-V | 2022-02-14 | [View Details](/details/fb8868_NLS_License_Server_(DLS)_1.1_for_Microsoft_Hyper-V.md) |
 | NLS License Server (DLS) 1.0 for Microsoft Hyper-V | Microsoft Hyper-V | 2021-08-24 | [View Details](/details/752a10_NLS_License_Server_(DLS)_1.0_for_Microsoft_Hyper-V.md) |
+
+
+
+<sub>Also in: [简体中文](/i18n/zh-CN/index/NonDriver/Microsoft_Hyper-V.md) · [Français](/i18n/fr/index/NonDriver/Microsoft_Hyper-V.md) · [Español](/i18n/es/index/NonDriver/Microsoft_Hyper-V.md) · [Русский](/i18n/ru/index/NonDriver/Microsoft_Hyper-V.md)</sub>

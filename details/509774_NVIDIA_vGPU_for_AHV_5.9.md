@@ -1,26 +1,26 @@
 
-[Driver](/README.md)  >  [Nutanix AHV](/index/Driver/Nutanix_AHV.md)  >  [platformVersion : 5.9](/index/Driver/Nutanix_AHV/5.9.md)  >  **NVIDIA vGPU for AHV 5.9**
+[Driver](/README.md)  >  [Nutanix AHV](/index/Driver/Nutanix_AHV.md)  >  [Platform Version : 5.9](/index/Driver/Nutanix_AHV/5.9.md)  >  **NVIDIA vGPU for AHV 5.9**
 
 
 ### NVIDIA-GRID-AHV-5.x-410.92-410.91-412.16.zip
 
 | **File Size** | **Torrent**  | **HTTP Link** | **Internet Archive** |
 |:-------------:|:------------:|:-------------:|:--------------------:|
-| 816.59 MB |  [Download](https://archive.org/download/nvgpu_NVIDIA-GRID-AHV-5.x-410.92-410.91-412.16.zip/nvgpu_NVIDIA-GRID-AHV-5.x-410.92-410.91-412.16.zip_archive.torrent)       | [Download](https://archive.org/compress/nvgpu_NVIDIA-GRID-AHV-5.x-410.92-410.91-412.16.zip) | [View Page](https://archive.org/details/nvgpu_NVIDIA-GRID-AHV-5.x-410.92-410.91-412.16.zip)       |
+| 816.59 MB |  [Download](https://archive.org/download/nvgpu_NVIDIA-GRID-AHV-5.x-410.92-410.91-412.16.zip/nvgpu_NVIDIA-GRID-AHV-5.x-410.92-410.91-412.16.zip_archive.torrent)       | [Download](https://archive.org/download/nvgpu_NVIDIA-GRID-AHV-5.x-410.92-410.91-412.16.zip/NVIDIA-GRID-AHV-5.x-410.92-410.91-412.16.zip) | [View Page](https://archive.org/details/nvgpu_NVIDIA-GRID-AHV-5.x-410.92-410.91-412.16.zip)       |
 
 #### Meta
 
 <table>
 <tr><td><strong>Name</strong></td><td>vGPU Driver</td></tr>
-<tr><td><strong>Releasedate</strong></td><td>2018-12-28</td></tr>
+<tr><td><strong>Release Date</strong></td><td>2018-12-28</td></tr>
 <tr><td><strong>Version</strong></td><td>7.1</td></tr>
-<tr><td><strong>Downloadtype</strong></td><td>Image</td></tr>
-<tr><td><strong>Linktype</strong></td><td>Current</td></tr>
-<tr><td><strong>Platformname</strong></td><td>Nutanix AHV</td></tr>
-<tr><td><strong>Platformversion</strong></td><td>5.9</td></tr>
-<tr><td><strong>Productname</strong></td><td>vGPU</td></tr>
+<tr><td><strong>Download Type</strong></td><td>Image</td></tr>
+<tr><td><strong>Link Type</strong></td><td>Current</td></tr>
+<tr><td><strong>Platform Name</strong></td><td>Nutanix AHV</td></tr>
+<tr><td><strong>Platform Version</strong></td><td>5.9</td></tr>
+<tr><td><strong>Product Name</strong></td><td>vGPU</td></tr>
 <tr><td><strong>Category</strong></td><td>Driver</td></tr>
-<tr><td><strong>Productfamilies</strong></td><td><code>['vGPU']</code></td></tr>
+<tr><td><strong>Product Families</strong></td><td><code>['vGPU']</code></td></tr>
 </table>
 
 #### Zip Content
@@ -40,3 +40,5 @@
 NVIDIA-Linux-x86_64-410.92-grid.run
 NVIDIA-vGPU-nutanix-5.x-410.91.x86_64.rpm
 ```
+
+<sub>Also in: [简体中文](/i18n/zh-CN/details/509774_NVIDIA_vGPU_for_AHV_5.9.md) · [Français](/i18n/fr/details/509774_NVIDIA_vGPU_for_AHV_5.9.md) · [Español](/i18n/es/details/509774_NVIDIA_vGPU_for_AHV_5.9.md) · [Русский](/i18n/ru/details/509774_NVIDIA_vGPU_for_AHV_5.9.md)</sub>

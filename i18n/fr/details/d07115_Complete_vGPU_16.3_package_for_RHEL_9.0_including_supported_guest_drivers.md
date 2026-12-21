@@ -1,0 +1,47 @@
+
+[Driver](/README.fr.md)  >  [Red Hat Enterprise Linux KVM](/i18n/fr/index/Driver/Red_Hat_Enterprise_Linux_KVM.md)  >  [Version de la plateforme : 9.0](/i18n/fr/index/Driver/Red_Hat_Enterprise_Linux_KVM/9.0.md)  >  **Complete vGPU 16.3 package for RHEL 9.0 including supported guest drivers**
+
+
+### NVIDIA-GRID-RHEL-9.0-535.154.02-535.154.05-538.15.zip
+
+| **Taille du fichier** | **Torrent**  | **Lien HTTP** | **Internet Archive** |
+|:-------------:|:------------:|:-------------:|:--------------------:|
+| 1.38 GB |  [Télécharger](https://archive.org/download/nvgpu_NVIDIA-GRID-RHEL-9.0-535.154.02-535.154.05-538.15.zip/nvgpu_NVIDIA-GRID-RHEL-9.0-535.154.02-535.154.05-538.15.zip_archive.torrent)       | [Télécharger](https://archive.org/download/nvgpu_NVIDIA-GRID-RHEL-9.0-535.154.02-535.154.05-538.15.zip/NVIDIA-GRID-RHEL-9.0-535.154.02-535.154.05-538.15.zip) | [Voir la page](https://archive.org/details/nvgpu_NVIDIA-GRID-RHEL-9.0-535.154.02-535.154.05-538.15.zip)       |
+
+#### Métadonnées
+
+<table>
+<tr><td><strong>Nom</strong></td><td>vGPU Driver</td></tr>
+<tr><td><strong>Date de publication</strong></td><td>2024-01-16</td></tr>
+<tr><td><strong>Version</strong></td><td>16.3</td></tr>
+<tr><td><strong>Type de téléchargement</strong></td><td>Image</td></tr>
+<tr><td><strong>Type de lien</strong></td><td>Preferred</td></tr>
+<tr><td><strong>Plateforme</strong></td><td>Red Hat Enterprise Linux KVM</td></tr>
+<tr><td><strong>Version de la plateforme</strong></td><td>9.0</td></tr>
+<tr><td><strong>Nom du produit</strong></td><td>vGPU</td></tr>
+<tr><td><strong>Catégorie</strong></td><td>Driver</td></tr>
+<tr><td><strong>Familles de produits</strong></td><td><code>['vGPU']</code></td></tr>
+</table>
+
+#### Contenu du zip
+
+*Somme de contrôle MD5: `bc688e5d260b108c2b0d486fe2ce780e`*
+
+```text
+535.154.02-535.154.05-538.15-grid-gpumodeswitch-user-guide.pdf
+535.154.02-535.154.05-538.15-grid-licensing-user-guide.pdf
+535.154.02-535.154.05-538.15-grid-software-quick-start-guide.pdf
+535.154.02-535.154.05-538.15-grid-vgpu-release-notes-red-hat-el-kvm.pdf
+535.154.02-535.154.05-538.15-grid-vgpu-user-guide.pdf
+535.154.02-535.154.05-538.15-whats-new-vgpu.pdf
+Guest_Drivers/
+Guest_Drivers/538.15_grid_win10_win11_server2019_server2022_dch_64bit_international.exe
+Guest_Drivers/nvidia-linux-grid-535-535.154.05-1.x86_64.rpm
+Guest_Drivers/NVIDIA-Linux-x86_64-535.154.05-grid.run
+Host_Drivers/
+Host_Drivers/NVIDIA-vGPU-rhel-9.0-535.154.02.x86_64.rpm
+Signing_Keys/
+Signing_Keys/vgpu_rpm_publickey.pub
+```
+
+<sub>Également en : [English](/details/d07115_Complete_vGPU_16.3_package_for_RHEL_9.0_including_supported_guest_drivers.md) · [简体中文](/i18n/zh-CN/details/d07115_Complete_vGPU_16.3_package_for_RHEL_9.0_including_supported_guest_drivers.md) · [Español](/i18n/es/details/d07115_Complete_vGPU_16.3_package_for_RHEL_9.0_including_supported_guest_drivers.md) · [Русский](/i18n/ru/details/d07115_Complete_vGPU_16.3_package_for_RHEL_9.0_including_supported_guest_drivers.md)</sub>

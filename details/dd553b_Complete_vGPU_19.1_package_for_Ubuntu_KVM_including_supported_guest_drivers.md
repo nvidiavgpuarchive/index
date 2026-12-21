@@ -6,22 +6,22 @@
 
 | **File Size** | **Torrent**  | **HTTP Link** | **Internet Archive** |
 |:-------------:|:------------:|:-------------:|:--------------------:|
-| 1.66 GB |  [Download](https://archive.org/download/nvgpu_NVIDIA-GRID-Ubuntu-KVM-580.82.02-580.82.07-581.15.zip_p5fdq7qq/nvgpu_NVIDIA-GRID-Ubuntu-KVM-580.82.02-580.82.07-581.15.zip_p5fdq7qq_archive.torrent)       | [Download](https://archive.org/compress/nvgpu_NVIDIA-GRID-Ubuntu-KVM-580.82.02-580.82.07-581.15.zip_p5fdq7qq) | [View Page](https://archive.org/details/nvgpu_NVIDIA-GRID-Ubuntu-KVM-580.82.02-580.82.07-581.15.zip_p5fdq7qq)       |
+| 1.66 GB |  [Download](https://archive.org/download/nvgpu_NVIDIA-GRID-Ubuntu-KVM-580.82.02-580.82.07-581.15.zip_p5fdq7qq/nvgpu_NVIDIA-GRID-Ubuntu-KVM-580.82.02-580.82.07-581.15.zip_p5fdq7qq_archive.torrent)       | [Download](https://archive.org/download/nvgpu_NVIDIA-GRID-Ubuntu-KVM-580.82.02-580.82.07-581.15.zip_p5fdq7qq/NVIDIA-GRID-Ubuntu-KVM-580.82.02-580.82.07-581.15.zip) | [View Page](https://archive.org/details/nvgpu_NVIDIA-GRID-Ubuntu-KVM-580.82.02-580.82.07-581.15.zip_p5fdq7qq)       |
 
 #### Meta
 
 <table>
 <tr><td><strong>Name</strong></td><td>vGPU Driver</td></tr>
-<tr><td><strong>Releasedate</strong></td><td>2025-09-02</td></tr>
+<tr><td><strong>Release Date</strong></td><td>2025-09-02</td></tr>
 <tr><td><strong>Version</strong></td><td>19.1</td></tr>
-<tr><td><strong>Downloadtype</strong></td><td>Image</td></tr>
-<tr><td><strong>Linktype</strong></td><td>Preferred</td></tr>
-<tr><td><strong>Platformname</strong></td><td>Ubuntu KVM</td></tr>
-<tr><td><strong>Platformversion</strong></td><td>All Supported</td></tr>
-<tr><td><strong>Productname</strong></td><td>vGPU</td></tr>
+<tr><td><strong>Download Type</strong></td><td>Image</td></tr>
+<tr><td><strong>Link Type</strong></td><td>Preferred</td></tr>
+<tr><td><strong>Platform Name</strong></td><td>Ubuntu KVM</td></tr>
+<tr><td><strong>Platform Version</strong></td><td>All Supported</td></tr>
+<tr><td><strong>Product Name</strong></td><td>vGPU</td></tr>
 <tr><td><strong>Category</strong></td><td>Driver</td></tr>
-<tr><td><strong>Checksumformat</strong></td><td>SHA256</td></tr>
-<tr><td><strong>Productfamilies</strong></td><td><code>['vGPU']</code></td></tr>
+<tr><td><strong>Checksum Format</strong></td><td>SHA256</td></tr>
+<tr><td><strong>Product Families</strong></td><td><code>['vGPU']</code></td></tr>
 </table>
 
 #### Zip Content
@@ -44,3 +44,5 @@ Host_Drivers/nvidia-vgpu-ubuntu-580_580.82.02_amd64.deb
 Signing_Keys/
 Signing_Keys/vgpu_debian_publickey.pub
 ```
+
+<sub>Also in: [简体中文](/i18n/zh-CN/details/dd553b_Complete_vGPU_19.1_package_for_Ubuntu_KVM_including_supported_guest_drivers.md) · [Français](/i18n/fr/details/dd553b_Complete_vGPU_19.1_package_for_Ubuntu_KVM_including_supported_guest_drivers.md) · [Español](/i18n/es/details/dd553b_Complete_vGPU_19.1_package_for_Ubuntu_KVM_including_supported_guest_drivers.md) · [Русский](/i18n/ru/details/dd553b_Complete_vGPU_19.1_package_for_Ubuntu_KVM_including_supported_guest_drivers.md)</sub>

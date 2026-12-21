@@ -6,18 +6,18 @@
 
 | **File Size** | **Torrent**  | **HTTP Link** | **Internet Archive** |
 |:-------------:|:------------:|:-------------:|:--------------------:|
-| 666.82 MB |  [Download](https://archive.org/download/nvgpu_nls-3.5.1-bios.zip_i4yud9ul/nvgpu_nls-3.5.1-bios.zip_i4yud9ul_archive.torrent)       | [Download](https://archive.org/compress/nvgpu_nls-3.5.1-bios.zip_i4yud9ul) | [View Page](https://archive.org/details/nvgpu_nls-3.5.1-bios.zip_i4yud9ul)       |
+| 666.82 MB |  [Download](https://archive.org/download/nvgpu_nls-3.5.1-bios.zip_i4yud9ul/nvgpu_nls-3.5.1-bios.zip_i4yud9ul_archive.torrent)       | [Download](https://archive.org/download/nvgpu_nls-3.5.1-bios.zip_i4yud9ul/nls-3.5.1-bios.zip) | [View Page](https://archive.org/details/nvgpu_nls-3.5.1-bios.zip_i4yud9ul)       |
 
 #### Meta
 
 <table>
 <tr><td><strong>Name</strong></td><td>DLS 3.5.1 for Containers</td></tr>
-<tr><td><strong>Releasedate</strong></td><td>2025-08-22</td></tr>
-<tr><td><strong>Downloadtype</strong></td><td>Image</td></tr>
-<tr><td><strong>Linktype</strong></td><td>Preferred</td></tr>
-<tr><td><strong>Platformname</strong></td><td>Container</td></tr>
+<tr><td><strong>Release Date</strong></td><td>2025-08-22</td></tr>
+<tr><td><strong>Download Type</strong></td><td>Image</td></tr>
+<tr><td><strong>Link Type</strong></td><td>Preferred</td></tr>
+<tr><td><strong>Platform Name</strong></td><td>Container</td></tr>
 <tr><td><strong>Category</strong></td><td>NonDriver</td></tr>
-<tr><td><strong>Checksumformat</strong></td><td>MD5</td></tr>
+<tr><td><strong>Checksum Format</strong></td><td>MD5</td></tr>
 </table>
 
 #### Zip Content
@@ -104,3 +104,5 @@ nls-3.5.1-bios/tanzu/components/logs-persistentvolumeclaim.yaml
 nls-3.5.1-bios/tanzu/components/nls-si-0-service.yaml
 nls-3.5.1-bios/dls_appliance_3.5.1.tar.gz
 ```
+
+<sub>Also in: [简体中文](/i18n/zh-CN/details/07a8ce_NLS_License_Server_(DLS)_3.5.1_for_Container_Platforms_and_In-Place_Upgrades.md) · [Français](/i18n/fr/details/07a8ce_NLS_License_Server_(DLS)_3.5.1_for_Container_Platforms_and_In-Place_Upgrades.md) · [Español](/i18n/es/details/07a8ce_NLS_License_Server_(DLS)_3.5.1_for_Container_Platforms_and_In-Place_Upgrades.md) · [Русский](/i18n/ru/details/07a8ce_NLS_License_Server_(DLS)_3.5.1_for_Container_Platforms_and_In-Place_Upgrades.md)</sub>

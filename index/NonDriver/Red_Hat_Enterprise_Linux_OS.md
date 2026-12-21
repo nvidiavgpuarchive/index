@@ -3,7 +3,7 @@
 
 
 
-| Description | Platform | Release Date | Actions |
+| Description | Platform Name | Release Date | Actions |
 | --- | --- | --- | :---: |
 | NLS License Server (DLS) 4.0.0 - Container with Orchestrator Platform for Red Hat Enterprise Linux 9 OS | Red Hat Enterprise Linux OS | 2026-10-12 | [View Details](/details/5397e5_NLS_License_Server_(DLS)_4.0.0_-_Container_with_Orchestrator_Platform_for_Red_Hat_Enterprise_Linux_9_OS.md) |
 | NLS License Server (DLS) 4.0.0 - Container with Orchestrator Platform for Red Hat Enterprise Linux 8 OS | Red Hat Enterprise Linux OS | 2026-10-12 | [View Details](/details/b5f443_NLS_License_Server_(DLS)_4.0.0_-_Container_with_Orchestrator_Platform_for_Red_Hat_Enterprise_Linux_8_OS.md) |
@@ -25,3 +25,7 @@
 | NLS License Server (DLS) 3.3 - Container with Orchestrator Platform for Red Hat Enterprise Linux 8 OS | Red Hat Enterprise Linux OS | 2024-03-21 | [View Details](/details/9d8311_NLS_License_Server_(DLS)_3.3_-_Container_with_Orchestrator_Platform_for_Red_Hat_Enterprise_Linux_8_OS.md) |
 | NLS License Server (DLS) 3.2 - Container with Orchestrator Platform for Red Hat Enterprise Linux 9 OS | Red Hat Enterprise Linux OS | 2023-10-20 | [View Details](/details/4c2f0d_NLS_License_Server_(DLS)_3.2_-_Container_with_Orchestrator_Platform_for_Red_Hat_Enterprise_Linux_9_OS.md) |
 | NLS License Server (DLS) 3.2 - Container with Orchestrator Platform for Red Hat Enterprise Linux 8 OS | Red Hat Enterprise Linux OS | 2023-10-27 | [View Details](/details/2d808c_NLS_License_Server_(DLS)_3.2_-_Container_with_Orchestrator_Platform_for_Red_Hat_Enterprise_Linux_8_OS.md) |
+
+
+
+<sub>Also in: [简体中文](/i18n/zh-CN/index/NonDriver/Red_Hat_Enterprise_Linux_OS.md) · [Français](/i18n/fr/index/NonDriver/Red_Hat_Enterprise_Linux_OS.md) · [Español](/i18n/es/index/NonDriver/Red_Hat_Enterprise_Linux_OS.md) · [Русский](/i18n/ru/index/NonDriver/Red_Hat_Enterprise_Linux_OS.md)</sub>

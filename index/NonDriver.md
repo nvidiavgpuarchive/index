@@ -3,7 +3,7 @@
 
 
 
-| Platformname | Last Updated |  Count | | 
+| Platform Name | Last Updated |  Count | | 
 |---|:-------:|:-------:|:----:| 
 | vGPU Driver Catalog | 2025-05-28|   1 |  [Browse](/index/NonDriver/vGPU_Driver_Catalog.md) |
 | Citrix Hypervisor | 2026-10-12|   25 |  [Browse](/index/NonDriver/Citrix_Hypervisor.md) |
@@ -19,3 +19,7 @@
 | VMware vRealize Operations | 2026-06-08|   8 |  [Browse](/index/NonDriver/VMware_vRealize_Operations.md) |
 | VMware vSphere | 2026-10-12|   25 |  [Browse](/index/NonDriver/VMware_vSphere.md) |
 | OTHER | 2020-01-10|   1 |  [Browse](/index/NonDriver/OTHER.md) |
+
+
+
+<sub>Also in: [简体中文](/i18n/zh-CN/index/NonDriver.md) · [Français](/i18n/fr/index/NonDriver.md) · [Español](/i18n/es/index/NonDriver.md) · [Русский](/i18n/ru/index/NonDriver.md)</sub>

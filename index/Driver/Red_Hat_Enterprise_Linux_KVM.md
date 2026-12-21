@@ -3,7 +3,7 @@
 
 
 
-| Platformversion | Last Updated |  Count | | 
+| Platform Version | Last Updated |  Count | | 
 |---|:-------:|:-------:|:----:| 
 | 10.2 | 2026-11-24|   8 |  [Browse](/index/Driver/Red_Hat_Enterprise_Linux_KVM/10.2.md) |
 | 10.1 | 2026-08-03|   7 |  [Browse](/index/Driver/Red_Hat_Enterprise_Linux_KVM/10.1.md) |
@@ -36,3 +36,7 @@
 | 7.4 | 2019-02-22|   2 |  [Browse](/index/Driver/Red_Hat_Enterprise_Linux_KVM/7.4.md) |
 | 7.1 | 2020-01-06|   1 |  [Browse](/index/Driver/Red_Hat_Enterprise_Linux_KVM/7.1.md) |
 | 7.0 | 2019-09-20|   10 |  [Browse](/index/Driver/Red_Hat_Enterprise_Linux_KVM/7.0.md) |
+
+
+
+<sub>Also in: [简体中文](/i18n/zh-CN/index/Driver/Red_Hat_Enterprise_Linux_KVM.md) · [Français](/i18n/fr/index/Driver/Red_Hat_Enterprise_Linux_KVM.md) · [Español](/i18n/es/index/Driver/Red_Hat_Enterprise_Linux_KVM.md) · [Русский](/i18n/ru/index/Driver/Red_Hat_Enterprise_Linux_KVM.md)</sub>

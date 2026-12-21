@@ -1,26 +1,26 @@
 
-[Driver](/README.md)  >  [Citrix Hypervisor](/index/Driver/Citrix_Hypervisor.md)  >  [platformVersion : 7.3](/index/Driver/Citrix_Hypervisor/7.3.md)  >  **NVIDIA vGPU for Citrix Hypervisor 7.3**
+[Driver](/README.md)  >  [Citrix Hypervisor](/index/Driver/Citrix_Hypervisor.md)  >  [Platform Version : 7.3](/index/Driver/Citrix_Hypervisor/7.3.md)  >  **NVIDIA vGPU for Citrix Hypervisor 7.3**
 
 
 ### nvgpu_NVIDIA-GRID-XenServer-7.3-384.99-385.90.zip
 
 | **File Size** | **Torrent**  | **HTTP Link** | **Internet Archive** |
 |:-------------:|:------------:|:-------------:|:--------------------:|
-| 1.02 GB |  [Download](https://archive.org/download/nvgpu_NVIDIA-GRID-XenServer-7.3-384.99-385.90.zip/nvgpu_NVIDIA-GRID-XenServer-7.3-384.99-385.90.zip_archive.torrent)       | [Download](https://archive.org/compress/nvgpu_NVIDIA-GRID-XenServer-7.3-384.99-385.90.zip) | [View Page](https://archive.org/details/nvgpu_NVIDIA-GRID-XenServer-7.3-384.99-385.90.zip)       |
+| 1.02 GB |  [Download](https://archive.org/download/nvgpu_NVIDIA-GRID-XenServer-7.3-384.99-385.90.zip/nvgpu_NVIDIA-GRID-XenServer-7.3-384.99-385.90.zip_archive.torrent)       | [Download](https://archive.org/download/nvgpu_NVIDIA-GRID-XenServer-7.3-384.99-385.90.zip/nvgpu_NVIDIA-GRID-XenServer-7.3-384.99-385.90.zip) | [View Page](https://archive.org/details/nvgpu_NVIDIA-GRID-XenServer-7.3-384.99-385.90.zip)       |
 
 #### Meta
 
 <table>
 <tr><td><strong>Name</strong></td><td>vGPU Driver</td></tr>
-<tr><td><strong>Releasedate</strong></td><td>2017-11-10</td></tr>
+<tr><td><strong>Release Date</strong></td><td>2017-11-10</td></tr>
 <tr><td><strong>Version</strong></td><td>5.1</td></tr>
-<tr><td><strong>Downloadtype</strong></td><td>Image</td></tr>
-<tr><td><strong>Linktype</strong></td><td>Current</td></tr>
-<tr><td><strong>Platformname</strong></td><td>Citrix Hypervisor</td></tr>
-<tr><td><strong>Platformversion</strong></td><td>7.3</td></tr>
-<tr><td><strong>Productname</strong></td><td>vGPU</td></tr>
+<tr><td><strong>Download Type</strong></td><td>Image</td></tr>
+<tr><td><strong>Link Type</strong></td><td>Current</td></tr>
+<tr><td><strong>Platform Name</strong></td><td>Citrix Hypervisor</td></tr>
+<tr><td><strong>Platform Version</strong></td><td>7.3</td></tr>
+<tr><td><strong>Product Name</strong></td><td>vGPU</td></tr>
 <tr><td><strong>Category</strong></td><td>Driver</td></tr>
-<tr><td><strong>Productfamilies</strong></td><td><code>['vGPU']</code></td></tr>
+<tr><td><strong>Product Families</strong></td><td><code>['vGPU']</code></td></tr>
 </table>
 
 #### Zip Content
@@ -43,3 +43,5 @@ NVIDIA-Linux-x86_64-384.99-grid.run
 NVIDIA-vGPU-xenserver-7.3-384.99.x86_64.iso
 NVIDIA-vGPU-xenserver-7.3-384.99.x86_64.rpm
 ```
+
+<sub>Also in: [简体中文](/i18n/zh-CN/details/1c36d6_NVIDIA_vGPU_for_Citrix_Hypervisor_7.3.md) · [Français](/i18n/fr/details/1c36d6_NVIDIA_vGPU_for_Citrix_Hypervisor_7.3.md) · [Español](/i18n/es/details/1c36d6_NVIDIA_vGPU_for_Citrix_Hypervisor_7.3.md) · [Русский](/i18n/ru/details/1c36d6_NVIDIA_vGPU_for_Citrix_Hypervisor_7.3.md)</sub>

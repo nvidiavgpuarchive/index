@@ -6,18 +6,18 @@
 
 | **File Size** | **Torrent**  | **HTTP Link** | **Internet Archive** |
 |:-------------:|:------------:|:-------------:|:--------------------:|
-| 732.21 MB |  [Download](https://archive.org/download/nvgpu_nls-3.6.1-bios.zip_kvipp5jy/nvgpu_nls-3.6.1-bios.zip_kvipp5jy_archive.torrent)       | [Download](https://archive.org/compress/nvgpu_nls-3.6.1-bios.zip_kvipp5jy) | [View Page](https://archive.org/details/nvgpu_nls-3.6.1-bios.zip_kvipp5jy)       |
+| 732.21 MB |  [Download](https://archive.org/download/nvgpu_nls-3.6.1-bios.zip_kvipp5jy/nvgpu_nls-3.6.1-bios.zip_kvipp5jy_archive.torrent)       | [Download](https://archive.org/download/nvgpu_nls-3.6.1-bios.zip_kvipp5jy/nls-3.6.1-bios.zip) | [View Page](https://archive.org/details/nvgpu_nls-3.6.1-bios.zip_kvipp5jy)       |
 
 #### Meta
 
 <table>
 <tr><td><strong>Name</strong></td><td>DLS 3.6.1 for Containers</td></tr>
-<tr><td><strong>Releasedate</strong></td><td>2026-04-29</td></tr>
-<tr><td><strong>Downloadtype</strong></td><td>Image</td></tr>
-<tr><td><strong>Linktype</strong></td><td>Preferred</td></tr>
-<tr><td><strong>Platformname</strong></td><td>Container</td></tr>
+<tr><td><strong>Release Date</strong></td><td>2026-04-29</td></tr>
+<tr><td><strong>Download Type</strong></td><td>Image</td></tr>
+<tr><td><strong>Link Type</strong></td><td>Preferred</td></tr>
+<tr><td><strong>Platform Name</strong></td><td>Container</td></tr>
 <tr><td><strong>Category</strong></td><td>NonDriver</td></tr>
-<tr><td><strong>Checksumformat</strong></td><td>MD5</td></tr>
+<tr><td><strong>Checksum Format</strong></td><td>MD5</td></tr>
 </table>
 
 #### Zip Content
@@ -104,3 +104,5 @@ nls-3.6.1-bios/upgrade/applicationStartup.sh
 nls-3.6.1-bios/upgrade/docker-compose.yml
 nls-3.6.1-bios/upgrade/upgradeContainer.service
 ```
+
+<sub>Also in: [简体中文](/i18n/zh-CN/details/1c56ce_NLS_License_Server_(DLS)_3.6.1_for_Container_Platforms_and_In-Place_Upgrades.md) · [Français](/i18n/fr/details/1c56ce_NLS_License_Server_(DLS)_3.6.1_for_Container_Platforms_and_In-Place_Upgrades.md) · [Español](/i18n/es/details/1c56ce_NLS_License_Server_(DLS)_3.6.1_for_Container_Platforms_and_In-Place_Upgrades.md) · [Русский](/i18n/ru/details/1c56ce_NLS_License_Server_(DLS)_3.6.1_for_Container_Platforms_and_In-Place_Upgrades.md)</sub>

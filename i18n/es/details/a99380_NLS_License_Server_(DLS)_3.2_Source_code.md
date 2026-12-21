@@ -1,0 +1,30 @@
+
+[NonDriver](/README.es.md)  >  [DLS Base OS](/i18n/es/index/NonDriver/DLS_Base_OS.md)  >  **NLS License Server (DLS) 3.2 Source code**
+
+
+### SourceCode.zip
+
+| **Tamaño del archivo** | **Torrent**  | **Enlace HTTP** | **Internet Archive** |
+|:-------------:|:------------:|:-------------:|:--------------------:|
+| 6.46 GB |  [Descargar](https://archive.org/download/nvgpu_SourceCode.zip_k2tdta2w/nvgpu_SourceCode.zip_k2tdta2w_archive.torrent)       | [Descargar](https://archive.org/download/nvgpu_SourceCode.zip_k2tdta2w/SourceCode.zip) | [Ver página](https://archive.org/details/nvgpu_SourceCode.zip_k2tdta2w)       |
+
+#### Metadatos
+
+<table>
+<tr><td><strong>Nombre</strong></td><td>DLS 3.2 Source Code</td></tr>
+<tr><td><strong>Fecha de publicación</strong></td><td>2023-10-20</td></tr>
+<tr><td><strong>Tipo de descarga</strong></td><td>Image</td></tr>
+<tr><td><strong>Tipo de enlace</strong></td><td>Preferred</td></tr>
+<tr><td><strong>Plataforma</strong></td><td>DLS Base OS</td></tr>
+<tr><td><strong>Categoría</strong></td><td>NonDriver</td></tr>
+</table>
+
+#### Contenido del zip
+
+*Suma de verificación MD5: `9479215209dcaafcc913492bc0c70956`*
+
+```text
+ubuntuSourceCode.tar.gz
+```
+
+<sub>También en: [English](/details/a99380_NLS_License_Server_(DLS)_3.2_Source_code.md) · [简体中文](/i18n/zh-CN/details/a99380_NLS_License_Server_(DLS)_3.2_Source_code.md) · [Français](/i18n/fr/details/a99380_NLS_License_Server_(DLS)_3.2_Source_code.md) · [Русский](/i18n/ru/details/a99380_NLS_License_Server_(DLS)_3.2_Source_code.md)</sub>

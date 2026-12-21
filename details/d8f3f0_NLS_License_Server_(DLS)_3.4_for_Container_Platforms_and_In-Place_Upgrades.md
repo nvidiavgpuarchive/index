@@ -6,18 +6,18 @@
 
 | **File Size** | **Torrent**  | **HTTP Link** | **Internet Archive** |
 |:-------------:|:------------:|:-------------:|:--------------------:|
-| 678.19 MB |  [Download](https://archive.org/download/nvgpu_nls-3.4.0-bios.zip/nvgpu_nls-3.4.0-bios.zip_archive.torrent)       | [Download](https://archive.org/compress/nvgpu_nls-3.4.0-bios.zip) | [View Page](https://archive.org/details/nvgpu_nls-3.4.0-bios.zip)       |
+| 678.19 MB |  [Download](https://archive.org/download/nvgpu_nls-3.4.0-bios.zip/nvgpu_nls-3.4.0-bios.zip_archive.torrent)       | [Download](https://archive.org/download/nvgpu_nls-3.4.0-bios.zip/nls-3.4.0-bios.zip) | [View Page](https://archive.org/details/nvgpu_nls-3.4.0-bios.zip)       |
 
 #### Meta
 
 <table>
 <tr><td><strong>Name</strong></td><td>DLS 3.4 for Containers</td></tr>
-<tr><td><strong>Releasedate</strong></td><td>2024-10-16</td></tr>
-<tr><td><strong>Downloadtype</strong></td><td>Image</td></tr>
-<tr><td><strong>Linktype</strong></td><td>Preferred</td></tr>
-<tr><td><strong>Platformname</strong></td><td>Container</td></tr>
+<tr><td><strong>Release Date</strong></td><td>2024-10-16</td></tr>
+<tr><td><strong>Download Type</strong></td><td>Image</td></tr>
+<tr><td><strong>Link Type</strong></td><td>Preferred</td></tr>
+<tr><td><strong>Platform Name</strong></td><td>Container</td></tr>
 <tr><td><strong>Category</strong></td><td>NonDriver</td></tr>
-<tr><td><strong>Checksumformat</strong></td><td>MD5</td></tr>
+<tr><td><strong>Checksum Format</strong></td><td>MD5</td></tr>
 </table>
 
 #### Zip Content
@@ -94,3 +94,5 @@ nls-3.4.0-bios/upgrade/reset_dls_upgrade.sh
 nls-3.4.0-bios/dls_appliance_3.4.0.tar.gz
 nls-3.4.0-bios/dls_upgrade_3.4.0.tar.gz
 ```
+
+<sub>Also in: [简体中文](/i18n/zh-CN/details/d8f3f0_NLS_License_Server_(DLS)_3.4_for_Container_Platforms_and_In-Place_Upgrades.md) · [Français](/i18n/fr/details/d8f3f0_NLS_License_Server_(DLS)_3.4_for_Container_Platforms_and_In-Place_Upgrades.md) · [Español](/i18n/es/details/d8f3f0_NLS_License_Server_(DLS)_3.4_for_Container_Platforms_and_In-Place_Upgrades.md) · [Русский](/i18n/ru/details/d8f3f0_NLS_License_Server_(DLS)_3.4_for_Container_Platforms_and_In-Place_Upgrades.md)</sub>

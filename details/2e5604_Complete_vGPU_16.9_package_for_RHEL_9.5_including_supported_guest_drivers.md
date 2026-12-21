@@ -1,27 +1,27 @@
 
-[Driver](/README.md)  >  [Red Hat Enterprise Linux KVM](/index/Driver/Red_Hat_Enterprise_Linux_KVM.md)  >  [platformVersion : 9.5](/index/Driver/Red_Hat_Enterprise_Linux_KVM/9.5.md)  >  **Complete vGPU 16.9 package for RHEL 9.5 including supported guest drivers**
+[Driver](/README.md)  >  [Red Hat Enterprise Linux KVM](/index/Driver/Red_Hat_Enterprise_Linux_KVM.md)  >  [Platform Version : 9.5](/index/Driver/Red_Hat_Enterprise_Linux_KVM/9.5.md)  >  **Complete vGPU 16.9 package for RHEL 9.5 including supported guest drivers**
 
 
 ### nvgpu_NVIDIA-GRID-RHEL-9.5-535.230.02-539.19.zip
 
 | **File Size** | **Torrent**  | **HTTP Link** | **Internet Archive** |
 |:-------------:|:------------:|:-------------:|:--------------------:|
-| 1.38 GB |  [Download](https://archive.org/download/nvgpu_NVIDIA-GRID-RHEL-9.5-535.230.02-539.19.zip/nvgpu_NVIDIA-GRID-RHEL-9.5-535.230.02-539.19.zip_archive.torrent)       | [Download](https://archive.org/compress/nvgpu_NVIDIA-GRID-RHEL-9.5-535.230.02-539.19.zip) | [View Page](https://archive.org/details/nvgpu_NVIDIA-GRID-RHEL-9.5-535.230.02-539.19.zip)       |
+| 1.38 GB |  [Download](https://archive.org/download/nvgpu_NVIDIA-GRID-RHEL-9.5-535.230.02-539.19.zip/nvgpu_NVIDIA-GRID-RHEL-9.5-535.230.02-539.19.zip_archive.torrent)       | [Download](https://archive.org/download/nvgpu_NVIDIA-GRID-RHEL-9.5-535.230.02-539.19.zip/nvgpu_NVIDIA-GRID-RHEL-9.5-535.230.02-539.19.zip) | [View Page](https://archive.org/details/nvgpu_NVIDIA-GRID-RHEL-9.5-535.230.02-539.19.zip)       |
 
 #### Meta
 
 <table>
 <tr><td><strong>Name</strong></td><td>vGPU Driver</td></tr>
-<tr><td><strong>Releasedate</strong></td><td>2025-01-16</td></tr>
+<tr><td><strong>Release Date</strong></td><td>2025-01-16</td></tr>
 <tr><td><strong>Version</strong></td><td>16.9</td></tr>
-<tr><td><strong>Downloadtype</strong></td><td>Image</td></tr>
-<tr><td><strong>Linktype</strong></td><td>Preferred</td></tr>
-<tr><td><strong>Platformname</strong></td><td>Red Hat Enterprise Linux KVM</td></tr>
-<tr><td><strong>Platformversion</strong></td><td>9.5</td></tr>
-<tr><td><strong>Productname</strong></td><td>vGPU</td></tr>
+<tr><td><strong>Download Type</strong></td><td>Image</td></tr>
+<tr><td><strong>Link Type</strong></td><td>Preferred</td></tr>
+<tr><td><strong>Platform Name</strong></td><td>Red Hat Enterprise Linux KVM</td></tr>
+<tr><td><strong>Platform Version</strong></td><td>9.5</td></tr>
+<tr><td><strong>Product Name</strong></td><td>vGPU</td></tr>
 <tr><td><strong>Category</strong></td><td>Driver</td></tr>
-<tr><td><strong>Checksumformat</strong></td><td>SHA256</td></tr>
-<tr><td><strong>Productfamilies</strong></td><td><code>['vGPU']</code></td></tr>
+<tr><td><strong>Checksum Format</strong></td><td>SHA256</td></tr>
+<tr><td><strong>Product Families</strong></td><td><code>['vGPU']</code></td></tr>
 </table>
 
 #### Zip Content
@@ -44,3 +44,5 @@ Host_Drivers/NVIDIA-vGPU-rhel-9.5-535.230.02.x86_64.rpm
 Signing_Keys/
 Signing_Keys/vgpu_rpm_publickey.pub
 ```
+
+<sub>Also in: [简体中文](/i18n/zh-CN/details/2e5604_Complete_vGPU_16.9_package_for_RHEL_9.5_including_supported_guest_drivers.md) · [Français](/i18n/fr/details/2e5604_Complete_vGPU_16.9_package_for_RHEL_9.5_including_supported_guest_drivers.md) · [Español](/i18n/es/details/2e5604_Complete_vGPU_16.9_package_for_RHEL_9.5_including_supported_guest_drivers.md) · [Русский](/i18n/ru/details/2e5604_Complete_vGPU_16.9_package_for_RHEL_9.5_including_supported_guest_drivers.md)</sub>

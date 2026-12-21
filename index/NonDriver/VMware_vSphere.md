@@ -3,7 +3,7 @@
 
 
 
-| Description | Platform | Release Date | Actions |
+| Description | Platform Name | Release Date | Actions |
 | --- | --- | --- | :---: |
 | NLS License Server (DLS) 4.0.0 for VMware vSphere | VMware vSphere | 2026-10-12 | [View Details](/details/4f9d1c_NLS_License_Server_(DLS)_4.0.0_for_VMware_vSphere.md) |
 | NLS License Server (DLS) 3.6.1 for VMware vSphere | VMware vSphere | 2026-04-29 | [View Details](/details/0bc48f_NLS_License_Server_(DLS)_3.6.1_for_VMware_vSphere.md) |
@@ -30,3 +30,7 @@
 | NLS License Server (DLS) 2.0.1 for VMware vSphere | VMware vSphere | 2022-08-29 | [View Details](/details/11e888_NLS_License_Server_(DLS)_2.0.1_for_VMware_vSphere.md) |
 | NLS License Server (DLS) 1.1 for VMware vSphere | VMware vSphere | 2022-02-14 | [View Details](/details/b89fa5_NLS_License_Server_(DLS)_1.1_for_VMware_vSphere.md) |
 | NLS License Server (DLS) 1.0 for VMware vSphere | VMware vSphere | 2021-08-24 | [View Details](/details/74c6f0_NLS_License_Server_(DLS)_1.0_for_VMware_vSphere.md) |
+
+
+
+<sub>Also in: [简体中文](/i18n/zh-CN/index/NonDriver/VMware_vSphere.md) · [Français](/i18n/fr/index/NonDriver/VMware_vSphere.md) · [Español](/i18n/es/index/NonDriver/VMware_vSphere.md) · [Русский](/i18n/ru/index/NonDriver/VMware_vSphere.md)</sub>

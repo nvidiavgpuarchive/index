@@ -1,26 +1,26 @@
 
-[Driver](/README.md)  >  [Red Hat Enterprise Linux KVM](/index/Driver/Red_Hat_Enterprise_Linux_KVM.md)  >  [platformVersion : 7.7](/index/Driver/Red_Hat_Enterprise_Linux_KVM/7.7.md)  >  **NVIDIA vGPU for RHEL KVM 7.7**
+[Driver](/README.md)  >  [Red Hat Enterprise Linux KVM](/index/Driver/Red_Hat_Enterprise_Linux_KVM.md)  >  [Platform Version : 7.7](/index/Driver/Red_Hat_Enterprise_Linux_KVM/7.7.md)  >  **NVIDIA vGPU for RHEL KVM 7.7**
 
 
 ### NVIDIA-GRID-RHEL-7.7-450.102-450.102.04-452.77.zip
 
 | **File Size** | **Torrent**  | **HTTP Link** | **Internet Archive** |
 |:-------------:|:------------:|:-------------:|:--------------------:|
-| 858.74 MB |  [Download](https://archive.org/download/nvgpu_NVIDIA-GRID-RHEL-7.7-450.102-450.102.04-452.77.zip/nvgpu_NVIDIA-GRID-RHEL-7.7-450.102-450.102.04-452.77.zip_archive.torrent)       | [Download](https://archive.org/compress/nvgpu_NVIDIA-GRID-RHEL-7.7-450.102-450.102.04-452.77.zip) | [View Page](https://archive.org/details/nvgpu_NVIDIA-GRID-RHEL-7.7-450.102-450.102.04-452.77.zip)       |
+| 858.74 MB |  [Download](https://archive.org/download/nvgpu_NVIDIA-GRID-RHEL-7.7-450.102-450.102.04-452.77.zip/nvgpu_NVIDIA-GRID-RHEL-7.7-450.102-450.102.04-452.77.zip_archive.torrent)       | [Download](https://archive.org/download/nvgpu_NVIDIA-GRID-RHEL-7.7-450.102-450.102.04-452.77.zip/NVIDIA-GRID-RHEL-7.7-450.102-450.102.04-452.77.zip) | [View Page](https://archive.org/details/nvgpu_NVIDIA-GRID-RHEL-7.7-450.102-450.102.04-452.77.zip)       |
 
 #### Meta
 
 <table>
 <tr><td><strong>Name</strong></td><td>vGPU Driver</td></tr>
-<tr><td><strong>Releasedate</strong></td><td>2021-01-07</td></tr>
+<tr><td><strong>Release Date</strong></td><td>2021-01-07</td></tr>
 <tr><td><strong>Version</strong></td><td>11.3</td></tr>
-<tr><td><strong>Downloadtype</strong></td><td>Image</td></tr>
-<tr><td><strong>Linktype</strong></td><td>Current</td></tr>
-<tr><td><strong>Platformname</strong></td><td>Red Hat Enterprise Linux KVM</td></tr>
-<tr><td><strong>Platformversion</strong></td><td>7.7</td></tr>
-<tr><td><strong>Productname</strong></td><td>vGPU</td></tr>
+<tr><td><strong>Download Type</strong></td><td>Image</td></tr>
+<tr><td><strong>Link Type</strong></td><td>Current</td></tr>
+<tr><td><strong>Platform Name</strong></td><td>Red Hat Enterprise Linux KVM</td></tr>
+<tr><td><strong>Platform Version</strong></td><td>7.7</td></tr>
+<tr><td><strong>Product Name</strong></td><td>vGPU</td></tr>
 <tr><td><strong>Category</strong></td><td>Driver</td></tr>
-<tr><td><strong>Productfamilies</strong></td><td><code>['vGPU']</code></td></tr>
+<tr><td><strong>Product Families</strong></td><td><code>['vGPU']</code></td></tr>
 </table>
 
 #### Zip Content
@@ -39,3 +39,5 @@
 NVIDIA-Linux-x86_64-450.102.04-grid.run
 NVIDIA-vGPU-rhel-7.7-450.102.x86_64.rpm
 ```
+
+<sub>Also in: [简体中文](/i18n/zh-CN/details/023040_NVIDIA_vGPU_for_RHEL_KVM_7.7.md) · [Français](/i18n/fr/details/023040_NVIDIA_vGPU_for_RHEL_KVM_7.7.md) · [Español](/i18n/es/details/023040_NVIDIA_vGPU_for_RHEL_KVM_7.7.md) · [Русский](/i18n/ru/details/023040_NVIDIA_vGPU_for_RHEL_KVM_7.7.md)</sub>

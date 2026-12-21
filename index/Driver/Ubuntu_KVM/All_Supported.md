@@ -3,7 +3,7 @@
 
 
 
-| Description | Product Version | Platform | Platform Version | Release Date | Actions |
+| Description | Version | Platform Name | Platform Version | Release Date | Actions |
 | --- | --- | --- | --- | --- | :---: |
 | Complete vGPU 21.1 package for Ubuntu KVM including supported guest drivers | 21.1 | Ubuntu KVM | All Supported | 2026-11-24 | [View Details](/details/e3efb6_Complete_vGPU_21.1_package_for_Ubuntu_KVM_including_supported_guest_drivers.md) |
 | Complete vGPU 21.0 package for Ubuntu KVM including supported guest drivers | 21.0 | Ubuntu KVM | All Supported | 2026-11-05 | [View Details](/details/dcbeb9_Complete_vGPU_21.0_package_for_Ubuntu_KVM_including_supported_guest_drivers.md) |
@@ -72,3 +72,7 @@
 | Complete vGPU 13.3 package for Ubuntu KVM ALL including supported guest drivers | 13.3 | Ubuntu KVM | All Supported | 2022-05-16 | [View Details](/details/31fbea_Complete_vGPU_13.3_package_for_Ubuntu_KVM_ALL_including_supported_guest_drivers.md) |
 | NVIDIA vGPU for Ubuntu KVM ALL | 13.2 | Ubuntu KVM | All Supported | 2022-02-01 | [View Details](/details/2d8997_NVIDIA_vGPU_for_Ubuntu_KVM_ALL.md) |
 | NVIDIA vGPU for Ubuntu KVM ALL | 13.1 | Ubuntu KVM | All Supported | 2021-11-02 | [View Details](/details/89861e_NVIDIA_vGPU_for_Ubuntu_KVM_ALL.md) |
+
+
+
+<sub>Also in: [简体中文](/i18n/zh-CN/index/Driver/Ubuntu_KVM/All_Supported.md) · [Français](/i18n/fr/index/Driver/Ubuntu_KVM/All_Supported.md) · [Español](/i18n/es/index/Driver/Ubuntu_KVM/All_Supported.md) · [Русский](/i18n/ru/index/Driver/Ubuntu_KVM/All_Supported.md)</sub>

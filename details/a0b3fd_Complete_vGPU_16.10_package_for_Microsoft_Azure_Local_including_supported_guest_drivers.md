@@ -6,22 +6,22 @@
 
 | **File Size** | **Torrent**  | **HTTP Link** | **Internet Archive** |
 |:-------------:|:------------:|:-------------:|:--------------------:|
-| 1.76 GB |  [Download](https://archive.org/download/nvgpu_NVIDIA-GRID-Azure_Local-535.247.01-539.28.zip/nvgpu_NVIDIA-GRID-Azure_Local-535.247.01-539.28.zip_archive.torrent)       | [Download](https://archive.org/compress/nvgpu_NVIDIA-GRID-Azure_Local-535.247.01-539.28.zip) | [View Page](https://archive.org/details/nvgpu_NVIDIA-GRID-Azure_Local-535.247.01-539.28.zip)       |
+| 1.76 GB |  [Download](https://archive.org/download/nvgpu_NVIDIA-GRID-Azure_Local-535.247.01-539.28.zip/nvgpu_NVIDIA-GRID-Azure_Local-535.247.01-539.28.zip_archive.torrent)       | [Download](https://archive.org/download/nvgpu_NVIDIA-GRID-Azure_Local-535.247.01-539.28.zip/NVIDIA-GRID-Azure_Local-535.247.01-539.28.zip) | [View Page](https://archive.org/details/nvgpu_NVIDIA-GRID-Azure_Local-535.247.01-539.28.zip)       |
 
 #### Meta
 
 <table>
 <tr><td><strong>Name</strong></td><td>vGPU Driver</td></tr>
-<tr><td><strong>Releasedate</strong></td><td>2025-04-17</td></tr>
+<tr><td><strong>Release Date</strong></td><td>2025-04-17</td></tr>
 <tr><td><strong>Version</strong></td><td>16.10</td></tr>
-<tr><td><strong>Downloadtype</strong></td><td>Image</td></tr>
-<tr><td><strong>Linktype</strong></td><td>Preferred</td></tr>
-<tr><td><strong>Platformname</strong></td><td>Microsoft Azure Local</td></tr>
-<tr><td><strong>Platformversion</strong></td><td>All Supported</td></tr>
-<tr><td><strong>Productname</strong></td><td>vGPU</td></tr>
+<tr><td><strong>Download Type</strong></td><td>Image</td></tr>
+<tr><td><strong>Link Type</strong></td><td>Preferred</td></tr>
+<tr><td><strong>Platform Name</strong></td><td>Microsoft Azure Local</td></tr>
+<tr><td><strong>Platform Version</strong></td><td>All Supported</td></tr>
+<tr><td><strong>Product Name</strong></td><td>vGPU</td></tr>
 <tr><td><strong>Category</strong></td><td>Driver</td></tr>
-<tr><td><strong>Checksumformat</strong></td><td>SHA256</td></tr>
-<tr><td><strong>Productfamilies</strong></td><td><code>['vGPU']</code></td></tr>
+<tr><td><strong>Checksum Format</strong></td><td>SHA256</td></tr>
+<tr><td><strong>Product Families</strong></td><td><code>['vGPU']</code></td></tr>
 </table>
 
 #### Zip Content
@@ -67,3 +67,5 @@ Signing_Keys/
 Signing_Keys/vgpu_debian_publickey.pub
 Signing_Keys/vgpu_rpm_publickey.pub
 ```
+
+<sub>Also in: [简体中文](/i18n/zh-CN/details/a0b3fd_Complete_vGPU_16.10_package_for_Microsoft_Azure_Local_including_supported_guest_drivers.md) · [Français](/i18n/fr/details/a0b3fd_Complete_vGPU_16.10_package_for_Microsoft_Azure_Local_including_supported_guest_drivers.md) · [Español](/i18n/es/details/a0b3fd_Complete_vGPU_16.10_package_for_Microsoft_Azure_Local_including_supported_guest_drivers.md) · [Русский](/i18n/ru/details/a0b3fd_Complete_vGPU_16.10_package_for_Microsoft_Azure_Local_including_supported_guest_drivers.md)</sub>

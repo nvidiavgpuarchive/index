@@ -1,0 +1,51 @@
+
+[Driver](/README.es.md)  >  [XenServer](/i18n/es/index/Driver/XenServer.md)  >  [Versión de la plataforma : 8](/i18n/es/index/Driver/XenServer/8.md)  >  **Complete vGPU 18.6 package for XenServer 8 including supported guest drivers**
+
+
+### NVIDIA-GRID-XenServer-8-570.211.01-573.96.zip
+
+| **Tamaño del archivo** | **Torrent**  | **Enlace HTTP** | **Internet Archive** |
+|:-------------:|:------------:|:-------------:|:--------------------:|
+| 2.27 GB |  [Descargar](https://archive.org/download/nvgpu_NVIDIA-GRID-XenServer-8-570.211.01-573.96.zip_k2nrps0v/nvgpu_NVIDIA-GRID-XenServer-8-570.211.01-573.96.zip_k2nrps0v_archive.torrent)       | [Descargar](https://archive.org/download/nvgpu_NVIDIA-GRID-XenServer-8-570.211.01-573.96.zip_k2nrps0v/NVIDIA-GRID-XenServer-8-570.211.01-573.96.zip) | [Ver página](https://archive.org/details/nvgpu_NVIDIA-GRID-XenServer-8-570.211.01-573.96.zip_k2nrps0v)       |
+
+#### Metadatos
+
+<table>
+<tr><td><strong>Nombre</strong></td><td>vGPU Driver</td></tr>
+<tr><td><strong>Fecha de publicación</strong></td><td>2026-01-13</td></tr>
+<tr><td><strong>Versión</strong></td><td>18.6</td></tr>
+<tr><td><strong>Tipo de descarga</strong></td><td>Image</td></tr>
+<tr><td><strong>Tipo de enlace</strong></td><td>Preferred</td></tr>
+<tr><td><strong>Plataforma</strong></td><td>XenServer</td></tr>
+<tr><td><strong>Versión de la plataforma</strong></td><td>8</td></tr>
+<tr><td><strong>Nombre del producto</strong></td><td>vGPU</td></tr>
+<tr><td><strong>Categoría</strong></td><td>Driver</td></tr>
+<tr><td><strong>Formato de suma de verificación</strong></td><td>SHA256</td></tr>
+<tr><td><strong>Familias de productos</strong></td><td><code>['vGPU']</code></td></tr>
+</table>
+
+#### Contenido del zip
+
+*Suma de verificación MD5: `72f7c9b99119708e982afd470bcd05b3`*
+
+```text
+570.211.01-573.96-grid-gpumodeswitch-user-guide.pdf
+570.211.01-573.96-grid-licensing-user-guide.pdf
+570.211.01-573.96-grid-software-quick-start-guide.pdf
+570.211.01-573.96-grid-vgpu-release-notes-citrix-xenserver.pdf
+570.211.01-573.96-grid-vgpu-user-guide.pdf
+570.211.01-573.96-whats-new-vgpu.pdf
+Guest_Drivers/
+Guest_Drivers/NVIDIA-Linux-x86_64-570.211.01-grid.run
+Guest_Drivers/nvidia-linux-grid-570-570.211.01-1.x86_64.rpm
+Guest_Drivers/nvidia-linux-grid-570_570.211.01_amd64.deb
+Guest_Drivers/573.96_grid_win10_win11_server2022_server2025_dch_64bit_international.exe
+Host_Drivers/
+Host_Drivers/NVIDIA-vGPU-xenserver-8-570.211.01.x86_64.rpm
+Host_Drivers/NVIDIA-vGPU-xenserver-8-570.211.01.x86_64.iso
+Signing_Keys/
+Signing_Keys/vgpu_debian_publickey.pub
+Signing_Keys/vgpu_rpm_publickey.pub
+```
+
+<sub>También en: [English](/details/c8d6d7_Complete_vGPU_18.6_package_for_XenServer_8_including_supported_guest_drivers.md) · [简体中文](/i18n/zh-CN/details/c8d6d7_Complete_vGPU_18.6_package_for_XenServer_8_including_supported_guest_drivers.md) · [Français](/i18n/fr/details/c8d6d7_Complete_vGPU_18.6_package_for_XenServer_8_including_supported_guest_drivers.md) · [Русский](/i18n/ru/details/c8d6d7_Complete_vGPU_18.6_package_for_XenServer_8_including_supported_guest_drivers.md)</sub>

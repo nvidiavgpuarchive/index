@@ -3,7 +3,7 @@
 
 
 
-| Description | Platform | Release Date | Actions |
+| Description | Platform Name | Release Date | Actions |
 | --- | --- | --- | :---: |
 | NLS License Server (DLS) 4.0.0 for Container Platforms | Container | 2026-10-12 | [View Details](/details/c691b5_NLS_License_Server_(DLS)_4.0.0_for_Container_Platforms.md) |
 | NLS License Server (DLS) 3.6.1 for Container Platforms and In-Place Upgrades | Container | 2026-04-29 | [View Details](/details/1c56ce_NLS_License_Server_(DLS)_3.6.1_for_Container_Platforms_and_In-Place_Upgrades.md) |
@@ -27,3 +27,7 @@
 | NLS License Server Security Patch  (DLS) 3.1.1 for Container Platforms and In-Place Upgrades | Container | 2023-10-18 | [View Details](/details/3c261d_NLS_License_Server_Security_Patch__(DLS)_3.1.1_for_Container_Platforms_and_In-Place_Upgrades.md) |
 | NLS License Server (DLS) 3.1 for Container Platforms | Container | 2023-06-21 | [View Details](/details/24ebb4_NLS_License_Server_(DLS)_3.1_for_Container_Platforms.md) |
 | NLS License Server (DLS) 2.1 for Container Platforms | Container | 2023-01-04 | [View Details](/details/eb9783_NLS_License_Server_(DLS)_2.1_for_Container_Platforms.md) |
+
+
+
+<sub>Also in: [简体中文](/i18n/zh-CN/index/NonDriver/Container.md) · [Français](/i18n/fr/index/NonDriver/Container.md) · [Español](/i18n/es/index/NonDriver/Container.md) · [Русский](/i18n/ru/index/NonDriver/Container.md)</sub>

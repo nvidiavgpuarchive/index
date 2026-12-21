@@ -3,7 +3,7 @@
 
 
 
-| Description | Platform | Release Date | Actions |
+| Description | Platform Name | Release Date | Actions |
 | --- | --- | --- | :---: |
 | vGPUSW-495.50-Nov2021-vGaming-Linux-Guest-Drivers.zip | Linux | 2022-04-06 | [View Details](/details/7c2cc5_vGPUSW-495.50-Nov2021-vGaming-Linux-Guest-Drivers.zip.md) |
 | vGPUSW-470.65-August2021-vGaming-Linux-Guest-Drivers.zip | Linux | 2021-12-01 | [View Details](/details/762149_vGPUSW-470.65-August2021-vGaming-Linux-Guest-Drivers.zip.md) |
@@ -66,3 +66,7 @@
 | 510.60.02-March2022-Cloud_Gaming-Linux-Guest-Drivers.zip | Linux | 2022-05-02 | [View Details](/details/080657_510.60.02-March2022-Cloud_Gaming-Linux-Guest-Drivers.zip.md) |
 | 441.66-440.43-grid-vgaming-applicaton-note.pdf | Linux | 2020-01-06 | [View Details](/details/f842c6_441.66-440.43-grid-vgaming-applicaton-note.pdf.md) |
 | 440.48-441.87-grid-vgaming-jan2020-applicaton-note.pdf | Linux | 2020-02-07 | [View Details](/details/84d1e0_440.48-441.87-grid-vgaming-jan2020-applicaton-note.pdf.md) |
+
+
+
+<sub>Also in: [简体中文](/i18n/zh-CN/index/GamingDriver/Linux.md) · [Français](/i18n/fr/index/GamingDriver/Linux.md) · [Español](/i18n/es/index/GamingDriver/Linux.md) · [Русский](/i18n/ru/index/GamingDriver/Linux.md)</sub>

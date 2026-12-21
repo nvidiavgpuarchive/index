@@ -6,22 +6,22 @@
 
 | **File Size** | **Torrent**  | **HTTP Link** | **Internet Archive** |
 |:-------------:|:------------:|:-------------:|:--------------------:|
-| 1.96 GB |  [Download](https://archive.org/download/nvgpu_NVIDIA-GRID-Windows-570.133.20-572.83.zip/nvgpu_NVIDIA-GRID-Windows-570.133.20-572.83.zip_archive.torrent)       | [Download](https://archive.org/compress/nvgpu_NVIDIA-GRID-Windows-570.133.20-572.83.zip) | [View Page](https://archive.org/details/nvgpu_NVIDIA-GRID-Windows-570.133.20-572.83.zip)       |
+| 1.96 GB |  [Download](https://archive.org/download/nvgpu_NVIDIA-GRID-Windows-570.133.20-572.83.zip/nvgpu_NVIDIA-GRID-Windows-570.133.20-572.83.zip_archive.torrent)       | [Download](https://archive.org/download/nvgpu_NVIDIA-GRID-Windows-570.133.20-572.83.zip/nvgpu_NVIDIA-GRID-Windows-570.133.20-572.83.zip) | [View Page](https://archive.org/details/nvgpu_NVIDIA-GRID-Windows-570.133.20-572.83.zip)       |
 
 #### Meta
 
 <table>
 <tr><td><strong>Name</strong></td><td>vGPU Driver</td></tr>
-<tr><td><strong>Releasedate</strong></td><td>2025-04-17</td></tr>
+<tr><td><strong>Release Date</strong></td><td>2025-04-17</td></tr>
 <tr><td><strong>Version</strong></td><td>18.1</td></tr>
-<tr><td><strong>Downloadtype</strong></td><td>Image</td></tr>
-<tr><td><strong>Linktype</strong></td><td>Preferred</td></tr>
-<tr><td><strong>Platformname</strong></td><td>Microsoft Hyper-V Server</td></tr>
-<tr><td><strong>Platformversion</strong></td><td>All Supported</td></tr>
-<tr><td><strong>Productname</strong></td><td>vGPU</td></tr>
+<tr><td><strong>Download Type</strong></td><td>Image</td></tr>
+<tr><td><strong>Link Type</strong></td><td>Preferred</td></tr>
+<tr><td><strong>Platform Name</strong></td><td>Microsoft Hyper-V Server</td></tr>
+<tr><td><strong>Platform Version</strong></td><td>All Supported</td></tr>
+<tr><td><strong>Product Name</strong></td><td>vGPU</td></tr>
 <tr><td><strong>Category</strong></td><td>Driver</td></tr>
-<tr><td><strong>Checksumformat</strong></td><td>SHA256</td></tr>
-<tr><td><strong>Productfamilies</strong></td><td><code>['vGPU']</code></td></tr>
+<tr><td><strong>Checksum Format</strong></td><td>SHA256</td></tr>
+<tr><td><strong>Product Families</strong></td><td><code>['vGPU']</code></td></tr>
 </table>
 
 #### Zip Content
@@ -44,3 +44,5 @@ Signing_Keys/
 Signing_Keys/vgpu_debian_publickey.pub
 Signing_Keys/vgpu_rpm_publickey.pub
 ```
+
+<sub>Also in: [简体中文](/i18n/zh-CN/details/e8b8de_DDA_(GPU_Passthrough)_driver_package_with_vGPU_18.1_for_Microsoft_platforms.md) · [Français](/i18n/fr/details/e8b8de_DDA_(GPU_Passthrough)_driver_package_with_vGPU_18.1_for_Microsoft_platforms.md) · [Español](/i18n/es/details/e8b8de_DDA_(GPU_Passthrough)_driver_package_with_vGPU_18.1_for_Microsoft_platforms.md) · [Русский](/i18n/ru/details/e8b8de_DDA_(GPU_Passthrough)_driver_package_with_vGPU_18.1_for_Microsoft_platforms.md)</sub>

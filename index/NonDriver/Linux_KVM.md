@@ -3,7 +3,7 @@
 
 
 
-| Description | Product Version | Platform | Platform Version | Release Date | Actions |
+| Description | Version | Platform Name | Platform Version | Release Date | Actions |
 | --- | --- | --- | --- | --- | :---: |
 | NVIDIA vGPU for Linux KVM 8.2 | 11.0 | Linux KVM | 8.2 | 2020-07-08 | [View Details](/details/e0668a_NVIDIA_vGPU_for_Linux_KVM_8.2.md) |
 | NLS License Server (DLS) 4.0.0 for Linux KVM |  | Linux KVM |  | 2026-10-12 | [View Details](/details/9a070f_NLS_License_Server_(DLS)_4.0.0_for_Linux_KVM.md) |
@@ -31,3 +31,7 @@
 | NLS License Server (DLS) 2.0.1 for Linux KVM |  | Linux KVM |  | 2022-08-29 | [View Details](/details/3e2942_NLS_License_Server_(DLS)_2.0.1_for_Linux_KVM.md) |
 | NLS License Server (DLS) 1.1 for Linux KVM |  | Linux KVM |  | 2022-02-14 | [View Details](/details/0342ed_NLS_License_Server_(DLS)_1.1_for_Linux_KVM.md) |
 | NLS License Server (DLS) 1.0 for Linux KVM |  | Linux KVM |  | 2021-08-24 | [View Details](/details/0c501d_NLS_License_Server_(DLS)_1.0_for_Linux_KVM.md) |
+
+
+
+<sub>Also in: [简体中文](/i18n/zh-CN/index/NonDriver/Linux_KVM.md) · [Français](/i18n/fr/index/NonDriver/Linux_KVM.md) · [Español](/i18n/es/index/NonDriver/Linux_KVM.md) · [Русский](/i18n/ru/index/NonDriver/Linux_KVM.md)</sub>

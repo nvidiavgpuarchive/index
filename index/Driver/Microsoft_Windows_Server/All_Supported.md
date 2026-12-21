@@ -3,7 +3,7 @@
 
 
 
-| Description | Product Version | Platform | Platform Version | Release Date | Actions |
+| Description | Version | Platform Name | Platform Version | Release Date | Actions |
 | --- | --- | --- | --- | --- | :---: |
 | Complete vGPU 21.1 package for Microsoft Windows Server including supported guest drivers | 21.1 | Microsoft Windows Server | All Supported | 2026-11-24 | [View Details](/details/3d9706_Complete_vGPU_21.1_package_for_Microsoft_Windows_Server_including_supported_guest_drivers.md) |
 | Complete vGPU 21.0 package for Microsoft Windows Server including supported guest drivers | 21.0 | Microsoft Windows Server | All Supported | 2026-11-05 | [View Details](/details/58b04f_Complete_vGPU_21.0_package_for_Microsoft_Windows_Server_including_supported_guest_drivers.md) |
@@ -26,3 +26,7 @@
 | Complete vGPU 18.4 package for Microsoft Windows Server including supported guest drivers | 18.4 | Microsoft Windows Server | All Supported | 2025-07-17 | [View Details](/details/fa3c23_Complete_vGPU_18.4_package_for_Microsoft_Windows_Server_including_supported_guest_drivers.md) |
 | Complete vGPU 18.3 package for Microsoft Windows Server including supported guest drivers | 18.3 | Microsoft Windows Server | All Supported | 2025-06-17 | [View Details](/details/f6e112_Complete_vGPU_18.3_package_for_Microsoft_Windows_Server_including_supported_guest_drivers.md) |
 | Complete vGPU 18.2 package for Microsoft Windows Server including supported guest drivers | 18.2 | Microsoft Windows Server | All Supported | 2025-05-27 | [View Details](/details/609c27_Complete_vGPU_18.2_package_for_Microsoft_Windows_Server_including_supported_guest_drivers.md) |
+
+
+
+<sub>Also in: [简体中文](/i18n/zh-CN/index/Driver/Microsoft_Windows_Server/All_Supported.md) · [Français](/i18n/fr/index/Driver/Microsoft_Windows_Server/All_Supported.md) · [Español](/i18n/es/index/Driver/Microsoft_Windows_Server/All_Supported.md) · [Русский](/i18n/ru/index/Driver/Microsoft_Windows_Server/All_Supported.md)</sub>

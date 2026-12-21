@@ -3,7 +3,7 @@
 
 
 
-| Description | Product Version | Platform | Platform Version | Release Date | Actions |
+| Description | Version | Platform Name | Platform Version | Release Date | Actions |
 | --- | --- | --- | --- | --- | :---: |
 | NVIDIA Virtual GPU Management Pack For VRealize Operations 4.0 | 4.0 | VMware vRealize Operations | vRealize Operations | 2026-06-08 | [View Details](/details/004360_NVIDIA_Virtual_GPU_Management_Pack_For_VRealize_Operations_4.0.md) |
 | NVIDIA Virtual GPU Management Pack For VRealize Operations 3.3 | 3.3 | VMware vRealize Operations | vRealize Operations | 2024-09-19 | [View Details](/details/235063_NVIDIA_Virtual_GPU_Management_Pack_For_VRealize_Operations_3.3.md) |
@@ -13,3 +13,7 @@
 | NVIDIA Virtual GPU Management Pack For VRealize Operations 3.1 | 3.1 | VMware vRealize Operations | vRealize Operations | 2023-01-26 | [View Details](/details/d373c3_NVIDIA_Virtual_GPU_Management_Pack_For_VRealize_Operations_3.1.md) |
 | NVIDIA Virtual GPU Management Pack For VRealize Operations 2.2 | 2.2 | VMware vRealize Operations | vRealize Operations | 2022-09-20 | [View Details](/details/a0d786_NVIDIA_Virtual_GPU_Management_Pack_For_VRealize_Operations_2.2.md) |
 | NVIDIA Virtual GPU Management Pack for vRealize Operations 2.1 | 2.1 | VMware vRealize Operations | vRealize Operations | 2022-06-06 | [View Details](/details/9717f3_NVIDIA_Virtual_GPU_Management_Pack_for_vRealize_Operations_2.1.md) |
+
+
+
+<sub>Also in: [简体中文](/i18n/zh-CN/index/NonDriver/VMware_vRealize_Operations.md) · [Français](/i18n/fr/index/NonDriver/VMware_vRealize_Operations.md) · [Español](/i18n/es/index/NonDriver/VMware_vRealize_Operations.md) · [Русский](/i18n/ru/index/NonDriver/VMware_vRealize_Operations.md)</sub>

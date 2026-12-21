@@ -1,27 +1,27 @@
 
-[Driver](/README.md)  >  [Microsoft Windows Server](/index/Driver/Microsoft_Windows_Server.md)  >  [platformVersion : 2025](/index/Driver/Microsoft_Windows_Server/2025.md)  >  **Complete vGPU 18.1 package for Microsoft Windows Server including supported guest drivers**
+[Driver](/README.md)  >  [Microsoft Windows Server](/index/Driver/Microsoft_Windows_Server.md)  >  [Platform Version : 2025](/index/Driver/Microsoft_Windows_Server/2025.md)  >  **Complete vGPU 18.1 package for Microsoft Windows Server including supported guest drivers**
 
 
 ### nvgpu_NVIDIA-GRID-Windows_Server_Host-570.133.20-572.83.zip
 
 | **File Size** | **Torrent**  | **HTTP Link** | **Internet Archive** |
 |:-------------:|:------------:|:-------------:|:--------------------:|
-| 2.12 GB |  [Download](https://archive.org/download/nvgpu_NVIDIA-GRID-Windows_Server_Host-570.133.20-572.83.zip/nvgpu_NVIDIA-GRID-Windows_Server_Host-570.133.20-572.83.zip_archive.torrent)       | [Download](https://archive.org/compress/nvgpu_NVIDIA-GRID-Windows_Server_Host-570.133.20-572.83.zip) | [View Page](https://archive.org/details/nvgpu_NVIDIA-GRID-Windows_Server_Host-570.133.20-572.83.zip)       |
+| 2.12 GB |  [Download](https://archive.org/download/nvgpu_NVIDIA-GRID-Windows_Server_Host-570.133.20-572.83.zip/nvgpu_NVIDIA-GRID-Windows_Server_Host-570.133.20-572.83.zip_archive.torrent)       | [Download](https://archive.org/download/nvgpu_NVIDIA-GRID-Windows_Server_Host-570.133.20-572.83.zip/nvgpu_NVIDIA-GRID-Windows_Server_Host-570.133.20-572.83.zip) | [View Page](https://archive.org/details/nvgpu_NVIDIA-GRID-Windows_Server_Host-570.133.20-572.83.zip)       |
 
 #### Meta
 
 <table>
 <tr><td><strong>Name</strong></td><td>vGPU Driver</td></tr>
-<tr><td><strong>Releasedate</strong></td><td>2025-04-17</td></tr>
+<tr><td><strong>Release Date</strong></td><td>2025-04-17</td></tr>
 <tr><td><strong>Version</strong></td><td>18.1</td></tr>
-<tr><td><strong>Downloadtype</strong></td><td>Image</td></tr>
-<tr><td><strong>Linktype</strong></td><td>Preferred</td></tr>
-<tr><td><strong>Platformname</strong></td><td>Microsoft Windows Server</td></tr>
-<tr><td><strong>Platformversion</strong></td><td>2025</td></tr>
-<tr><td><strong>Productname</strong></td><td>vGPU</td></tr>
+<tr><td><strong>Download Type</strong></td><td>Image</td></tr>
+<tr><td><strong>Link Type</strong></td><td>Preferred</td></tr>
+<tr><td><strong>Platform Name</strong></td><td>Microsoft Windows Server</td></tr>
+<tr><td><strong>Platform Version</strong></td><td>2025</td></tr>
+<tr><td><strong>Product Name</strong></td><td>vGPU</td></tr>
 <tr><td><strong>Category</strong></td><td>Driver</td></tr>
-<tr><td><strong>Checksumformat</strong></td><td>SHA256</td></tr>
-<tr><td><strong>Productfamilies</strong></td><td><code>['vGPU']</code></td></tr>
+<tr><td><strong>Checksum Format</strong></td><td>SHA256</td></tr>
+<tr><td><strong>Product Families</strong></td><td><code>['vGPU']</code></td></tr>
 </table>
 
 #### Zip Content
@@ -68,3 +68,5 @@ Signing_Keys/
 Signing_Keys/vgpu_debian_publickey.pub
 Signing_Keys/vgpu_rpm_publickey.pub
 ```
+
+<sub>Also in: [简体中文](/i18n/zh-CN/details/c44acb_Complete_vGPU_18.1_package_for_Microsoft_Windows_Server_including_supported_guest_drivers.md) · [Français](/i18n/fr/details/c44acb_Complete_vGPU_18.1_package_for_Microsoft_Windows_Server_including_supported_guest_drivers.md) · [Español](/i18n/es/details/c44acb_Complete_vGPU_18.1_package_for_Microsoft_Windows_Server_including_supported_guest_drivers.md) · [Русский](/i18n/ru/details/c44acb_Complete_vGPU_18.1_package_for_Microsoft_Windows_Server_including_supported_guest_drivers.md)</sub>

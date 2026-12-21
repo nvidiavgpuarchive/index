@@ -3,7 +3,7 @@
 
 
 
-| Description | Product Version | Platform | Platform Version | Release Date | Actions |
+| Description | Version | Platform Name | Platform Version | Release Date | Actions |
 | --- | --- | --- | --- | --- | :---: |
 | Complete vGPU 21.1 DDA GPU driver package for Microsoft platforms | 21.1 | Microsoft Hyper-V Server | All Supported | 2026-11-24 | [View Details](/details/a617f7_Complete_vGPU_21.1_DDA_GPU_driver_package_for_Microsoft_platforms.md) |
 | Complete vGPU 21.0 DDA GPU driver package for Microsoft platforms | 21.0 | Microsoft Hyper-V Server | All Supported | 2026-11-05 | [View Details](/details/9989e2_Complete_vGPU_21.0_DDA_GPU_driver_package_for_Microsoft_platforms.md) |
@@ -61,3 +61,7 @@
 | Complete vGPU 13.7 DDA GPU driver package for Microsoft platforms | 13.7 | Microsoft Hyper-V Server | All Supported | 2023-03-30 | [View Details](/details/880655_Complete_vGPU_13.7_DDA_GPU_driver_package_for_Microsoft_platforms.md) |
 | Complete DDA GPU driver package for Microsoft platforms | 11.13 | Microsoft Hyper-V Server | All Supported | 2023-06-26 | [View Details](/details/3210a7_Complete_DDA_GPU_driver_package_for_Microsoft_platforms.md) |
 | Complete vGPU 11.12 DDA GPU driver package for Microsoft platforms | 11.12 | Microsoft Hyper-V Server | All Supported | 2023-03-30 | [View Details](/details/625873_Complete_vGPU_11.12_DDA_GPU_driver_package_for_Microsoft_platforms.md) |
+
+
+
+<sub>Also in: [简体中文](/i18n/zh-CN/index/Driver/Microsoft_Hyper-V_Server/All_Supported.md) · [Français](/i18n/fr/index/Driver/Microsoft_Hyper-V_Server/All_Supported.md) · [Español](/i18n/es/index/Driver/Microsoft_Hyper-V_Server/All_Supported.md) · [Русский](/i18n/ru/index/Driver/Microsoft_Hyper-V_Server/All_Supported.md)</sub>

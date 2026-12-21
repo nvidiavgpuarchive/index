@@ -6,6 +6,8 @@
 <img src="https://flat.badgen.net/static/Last Updated/2026-12-04/green" /> <img src="https://flat.badgen.net/static/Total Size/2.75 TB/red" /> <img src="https://flat.badgen.net/static/Duplicate Ratio/10.44%25/orange" />  
 <img src="https://flat.badgen.net/static/Driver Counts/1726/blue" /> <img src="https://flat.badgen.net/static/Cloud Gaming Driver Count/123/purple" /> <img src="https://flat.badgen.net/static/Non-Driver Count/192/black" /> 
 
+**English** · [简体中文](/README.zh-CN.md) · [Français](/README.fr.md) · [Español](/README.es.md) · [Русский](/README.ru.md)
+
 </div>
 
 ## About
@@ -18,7 +20,7 @@ The index is generated from the archive database and updated periodically after 
 
 For faster search and filtering, use the web interface:
 
-> [Enter Web Search](https://nvidiavgpuarchive.github.io)
+> [Enter Web Search](https://nvidiavgpuarchive.github.io/)
 
 You can also browse the Markdown index below.
 
@@ -78,3 +80,4 @@ These drivers are indexed from NVIDIA's public [AWS S3 gaming driver listing](ht
 |---|:-------:|:-------:|:----:|:---:|  
 | Linux | 2026-05-29|    [View Latest](/details/3ec58f_610.43.02-May2026-Cloud_Gaming-Linux-Guest-Drivers.zip.md) |  61 |  [Browse](/index/GamingDriver/Linux.md) |
 | Windows | 2026-05-29|    [View Latest](/details/495e94_610.47_Cloud_Gaming_win10_win11_server2022_dch_64bit_international.exe.md) |  62 |  [Browse](/index/GamingDriver/Windows.md) |
+

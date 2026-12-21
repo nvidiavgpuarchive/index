@@ -1,0 +1,49 @@
+
+[Driver](/README.fr.md)  >  [Linux KVM](/i18n/fr/index/Driver/Linux_KVM.md)  >  [All Supported](/i18n/fr/index/Driver/Linux_KVM/All_Supported.md)  >  **Complete vGPU 20.2 package for Linux KVM including supported guest drivers**
+
+
+### NVIDIA-GRID-Linux-KVM-595.91.04-595.91.07-596.86.zip
+
+| **Taille du fichier** | **Torrent**  | **Lien HTTP** | **Internet Archive** |
+|:-------------:|:------------:|:-------------:|:--------------------:|
+| 2.28 GB |  [Télécharger](https://archive.org/download/nvgpu_NVIDIA-GRID-Linux-KVM-595.91.04-595.91.07-596.86.zip_9egvbmol/nvgpu_NVIDIA-GRID-Linux-KVM-595.91.04-595.91.07-596.86.zip_9egvbmol_archive.torrent)       | [Télécharger](https://archive.org/download/nvgpu_NVIDIA-GRID-Linux-KVM-595.91.04-595.91.07-596.86.zip_9egvbmol/NVIDIA-GRID-Linux-KVM-595.91.04-595.91.07-596.86.zip) | [Voir la page](https://archive.org/details/nvgpu_NVIDIA-GRID-Linux-KVM-595.91.04-595.91.07-596.86.zip_9egvbmol)       |
+
+#### Métadonnées
+
+<table>
+<tr><td><strong>Nom</strong></td><td>vGPU Driver</td></tr>
+<tr><td><strong>Date de publication</strong></td><td>2026-08-03</td></tr>
+<tr><td><strong>Version</strong></td><td>20.2</td></tr>
+<tr><td><strong>Type de téléchargement</strong></td><td>Image</td></tr>
+<tr><td><strong>Type de lien</strong></td><td>Preferred</td></tr>
+<tr><td><strong>Plateforme</strong></td><td>Linux KVM</td></tr>
+<tr><td><strong>Version de la plateforme</strong></td><td>All Supported</td></tr>
+<tr><td><strong>Nom du produit</strong></td><td>vGPU</td></tr>
+<tr><td><strong>Catégorie</strong></td><td>Driver</td></tr>
+<tr><td><strong>Format de somme de contrôle</strong></td><td>SHA256</td></tr>
+<tr><td><strong>Familles de produits</strong></td><td><code>['vGPU']</code></td></tr>
+</table>
+
+#### Contenu du zip
+
+*Somme de contrôle MD5: `3261e0f9a62f1eaf3ee56ca719bc0f85`*
+
+```text
+595.91.04-595.91.07-596.86-grid-licensing-user-guide.pdf
+595.91.04-595.91.07-596.86-grid-software-quick-start-guide.pdf
+595.91.04-595.91.07-596.86-grid-vgpu-release-notes-generic-linux-kvm.pdf
+595.91.04-595.91.07-596.86-grid-vgpu-user-guide.pdf
+595.91.04-595.91.07-596.86-whats-new-vgpu.pdf
+Guest_Drivers/
+Guest_Drivers/nvidia-linux-grid-595-595.91.07-1.x86_64.rpm
+Guest_Drivers/596.86_grid_win10_win11_server2022_server_2025_dch_64bit_international.exe
+Guest_Drivers/nvidia-linux-grid-595_595.91.07_amd64.deb
+Guest_Drivers/NVIDIA-Linux-x86_64-595.91.07-grid.run
+Host_Drivers/
+Host_Drivers/NVIDIA-Linux-x86_64-595.91.04-vgpu-kvm.run
+Signing_Keys/
+Signing_Keys/vgpu_debian_publickey.pub
+Signing_Keys/vgpu_rpm_publickey.pub
+```
+
+<sub>Également en : [English](/details/e05432_Complete_vGPU_20.2_package_for_Linux_KVM_including_supported_guest_drivers.md) · [简体中文](/i18n/zh-CN/details/e05432_Complete_vGPU_20.2_package_for_Linux_KVM_including_supported_guest_drivers.md) · [Español](/i18n/es/details/e05432_Complete_vGPU_20.2_package_for_Linux_KVM_including_supported_guest_drivers.md) · [Русский](/i18n/ru/details/e05432_Complete_vGPU_20.2_package_for_Linux_KVM_including_supported_guest_drivers.md)</sub>

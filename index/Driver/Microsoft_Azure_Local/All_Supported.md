@@ -3,7 +3,7 @@
 
 
 
-| Description | Product Version | Platform | Platform Version | Release Date | Actions |
+| Description | Version | Platform Name | Platform Version | Release Date | Actions |
 | --- | --- | --- | --- | --- | :---: |
 | Complete vGPU 21.1 package for Microsoft Azure Local including supported guest drivers | 21.1 | Microsoft Azure Local | All Supported | 2026-11-24 | [View Details](/details/8afb56_Complete_vGPU_21.1_package_for_Microsoft_Azure_Local_including_supported_guest_drivers.md) |
 | Complete vGPU 21.0 package for Microsoft Azure Local including supported guest drivers | 21.0 | Microsoft Azure Local | All Supported | 2026-11-05 | [View Details](/details/4213f4_Complete_vGPU_21.0_package_for_Microsoft_Azure_Local_including_supported_guest_drivers.md) |
@@ -35,3 +35,7 @@
 | Complete vGPU 16.11 package for Microsoft Azure Local including supported guest drivers | 16.11 | Microsoft Azure Local | All Supported | 2025-07-17 | [View Details](/details/6db1f5_Complete_vGPU_16.11_package_for_Microsoft_Azure_Local_including_supported_guest_drivers.md) |
 | Complete vGPU 16.10 package for Microsoft Azure Local including supported guest drivers | 16.10 | Microsoft Azure Local | All Supported | 2025-04-17 | [View Details](/details/a0b3fd_Complete_vGPU_16.10_package_for_Microsoft_Azure_Local_including_supported_guest_drivers.md) |
 | Complete vGPU 16.9 package for Microsoft Azure Local including supported guest drivers | 16.9 | Microsoft Azure Local | All Supported | 2025-01-16 | [View Details](/details/25258b_Complete_vGPU_16.9_package_for_Microsoft_Azure_Local_including_supported_guest_drivers.md) |
+
+
+
+<sub>Also in: [简体中文](/i18n/zh-CN/index/Driver/Microsoft_Azure_Local/All_Supported.md) · [Français](/i18n/fr/index/Driver/Microsoft_Azure_Local/All_Supported.md) · [Español](/i18n/es/index/Driver/Microsoft_Azure_Local/All_Supported.md) · [Русский](/i18n/ru/index/Driver/Microsoft_Azure_Local/All_Supported.md)</sub>

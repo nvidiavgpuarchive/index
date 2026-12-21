@@ -6,18 +6,18 @@
 
 | **File Size** | **Torrent**  | **HTTP Link** | **Internet Archive** |
 |:-------------:|:------------:|:-------------:|:--------------------:|
-| 627.62 MB |  [Download](https://archive.org/download/nvgpu_nls-4.0.0-bios-Hybrid.zip_0ybuo8t0/nvgpu_nls-4.0.0-bios-Hybrid.zip_0ybuo8t0_archive.torrent)       | [Download](https://archive.org/compress/nvgpu_nls-4.0.0-bios-Hybrid.zip_0ybuo8t0) | [View Page](https://archive.org/details/nvgpu_nls-4.0.0-bios-Hybrid.zip_0ybuo8t0)       |
+| 627.62 MB |  [Download](https://archive.org/download/nvgpu_nls-4.0.0-bios-Hybrid.zip_0ybuo8t0/nvgpu_nls-4.0.0-bios-Hybrid.zip_0ybuo8t0_archive.torrent)       | [Download](https://archive.org/download/nvgpu_nls-4.0.0-bios-Hybrid.zip_0ybuo8t0/nls-4.0.0-bios-Hybrid.zip) | [View Page](https://archive.org/details/nvgpu_nls-4.0.0-bios-Hybrid.zip_0ybuo8t0)       |
 
 #### Meta
 
 <table>
 <tr><td><strong>Name</strong></td><td>DLS 4.0.0 Appliance as a Container for RHEL 9 OS</td></tr>
-<tr><td><strong>Releasedate</strong></td><td>2026-10-12</td></tr>
-<tr><td><strong>Downloadtype</strong></td><td>Image</td></tr>
-<tr><td><strong>Linktype</strong></td><td>Preferred</td></tr>
-<tr><td><strong>Platformname</strong></td><td>Red Hat Enterprise Linux OS</td></tr>
+<tr><td><strong>Release Date</strong></td><td>2026-10-12</td></tr>
+<tr><td><strong>Download Type</strong></td><td>Image</td></tr>
+<tr><td><strong>Link Type</strong></td><td>Preferred</td></tr>
+<tr><td><strong>Platform Name</strong></td><td>Red Hat Enterprise Linux OS</td></tr>
 <tr><td><strong>Category</strong></td><td>NonDriver</td></tr>
-<tr><td><strong>Checksumformat</strong></td><td>MD5</td></tr>
+<tr><td><strong>Checksum Format</strong></td><td>MD5</td></tr>
 </table>
 
 #### Zip Content
@@ -46,3 +46,5 @@ nls-4.0.0-bios-Hybrid/installAppliance.sh
 nls-4.0.0-bios-Hybrid/Readme.MD
 nls-4.0.0-bios-Hybrid/applicationStartup.sh
 ```
+
+<sub>Also in: [简体中文](/i18n/zh-CN/details/5397e5_NLS_License_Server_(DLS)_4.0.0_-_Container_with_Orchestrator_Platform_for_Red_Hat_Enterprise_Linux_9_OS.md) · [Français](/i18n/fr/details/5397e5_NLS_License_Server_(DLS)_4.0.0_-_Container_with_Orchestrator_Platform_for_Red_Hat_Enterprise_Linux_9_OS.md) · [Español](/i18n/es/details/5397e5_NLS_License_Server_(DLS)_4.0.0_-_Container_with_Orchestrator_Platform_for_Red_Hat_Enterprise_Linux_9_OS.md) · [Русский](/i18n/ru/details/5397e5_NLS_License_Server_(DLS)_4.0.0_-_Container_with_Orchestrator_Platform_for_Red_Hat_Enterprise_Linux_9_OS.md)</sub>

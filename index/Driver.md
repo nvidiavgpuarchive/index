@@ -3,7 +3,7 @@
 
 
 
-| Platformname | Last Updated |  Count | | 
+| Platform Name | Last Updated |  Count | | 
 |---|:-------:|:-------:|:----:| 
 | Citrix Hypervisor | 2025-06-17|   229 |  [Browse](/index/Driver/Citrix_Hypervisor.md) |
 | Citrix XenServer | 2025-01-16|   22 |  [Browse](/index/Driver/Citrix_XenServer.md) |
@@ -19,3 +19,7 @@
 | Ubuntu KVM | 2026-11-24|   67 |  [Browse](/index/Driver/Ubuntu_KVM.md) |
 | VMware vSphere | 2026-11-24|   276 |  [Browse](/index/Driver/VMware_vSphere.md) |
 | XenServer | 2026-11-24|   35 |  [Browse](/index/Driver/XenServer.md) |
+
+
+
+<sub>Also in: [简体中文](/i18n/zh-CN/index/Driver.md) · [Français](/i18n/fr/index/Driver.md) · [Español](/i18n/es/index/Driver.md) · [Русский](/i18n/ru/index/Driver.md)</sub>
